@@ -15,8 +15,8 @@ A3310050227225003_peak_consumption_kw,A3310050227225003,331005,Adak,2026-08-01,2
 A3310050327225003_fuel_used_gallons,A3310050327225003,331005,Adak,2026-09-01,2026,9,fuel_used_gallons,0,outlier_check,7927,8008,8003,12711,NA,carry_forward,NA,TRUE
 A3310050327225003_diesel_kwh_generated,A3310050327225003,331005,Adak,2026-09-01,2026,9,diesel_kwh_generated,0,outlier_check,88069,97628,88069,151653,NA,carry_forward,NA,TRUE
 A3310050327225003_peak_consumption_kw,A3310050327225003,331005,Adak,2026-09-01,2026,9,peak_consumption_kw,0,outlier_check,150,176,150,250,NA,carry_forward,NA,TRUE
-A3310050427225003_diesel_kwh_generated,A3310050427225003,331005,Adak,2026-10-01,2026,10,diesel_kwh_generated,0,outlier_check,88069,97628,88069,154403,NA,NA,NA,FALSE
-A3310050427225003_peak_consumption_kw,A3310050427225003,331005,Adak,2026-10-01,2026,10,peak_consumption_kw,0,outlier_check,150,176,150,254,NA,NA,NA,FALSE
+A3310050427225003_diesel_kwh_generated,A3310050427225003,331005,Adak,2026-10-01,2026,10,diesel_kwh_generated,0,outlier_check,88069,97628,88069,154403,NA,carry_forward,NA,TRUE
+A3310050427225003_peak_consumption_kw,A3310050427225003,331005,Adak,2026-10-01,2026,10,peak_consumption_kw,0,outlier_check,150,176,150,254,NA,carry_forward,NA,TRUE
 A3310100819225003_residential_sold_to,A3310100819225003,331010,Akhiok,2019-02-01,2019,2,residential_sold_to,18895,outlier_check,7452,6822,7584,6749,NA,avg_preceding_proceeding,NA,TRUE
 A3310100821225003_fuel_used_gallons,A3310100821225003,331010,Akhiok,2021-02-01,2021,2,fuel_used_gallons,0,outlier_check,2235,2316,2235,2591,NA,avg_same_month_other_years,NA,TRUE
 A3310100921225003_fuel_used_gallons,A3310100921225003,331010,Akhiok,2021-03-01,2021,3,fuel_used_gallons,4473,outlier_check,2235,2316,1960,2584,NA,raw_value,NA,TRUE
@@ -69,7 +69,7 @@ A3310201226225003_wind_kwh_generated,A3310201226225003,331020,Akiachak,2026-06-0
 A3310200127225003_wind_kwh_generated,A3310200127225003,331020,Akiachak,2026-07-01,2026,7,wind_kwh_generated,17278,outlier_check,4601,4601,4601,0,NA,raw_value,NA,TRUE
 A3310200227225003_wind_kwh_generated,A3310200227225003,331020,Akiachak,2026-08-01,2026,8,wind_kwh_generated,13634,outlier_check,4601,4601,4601,0,NA,raw_value,NA,TRUE
 A3310200327225003_wind_kwh_generated,A3310200327225003,331020,Akiachak,2026-09-01,2026,9,wind_kwh_generated,10437,outlier_check,4601,4601,4601,0,NA,raw_value,NA,TRUE
-A3310200427225003_wind_kwh_generated,A3310200427225003,331020,Akiachak,2026-10-01,2026,10,wind_kwh_generated,10808,outlier_check,4601,4601,4601,2799,NA,NA,NA,FALSE
+A3310200427225003_wind_kwh_generated,A3310200427225003,331020,Akiachak,2026-10-01,2026,10,wind_kwh_generated,10808,outlier_check,4601,4601,4601,2799,NA,raw_value,NA,TRUE
 A3310300818225003_fuel_used_gallons,A3310300818225003,331030,Akiak,2018-02-01,2018,2,fuel_used_gallons,17318,outlier_check,9243,7772,8862,8188,NA,avg_preceding_proceeding,NA,TRUE
 A3310300818225003_powerhouse_consumption_kwh,A3310300818225003,331030,Akiak,2018-02-01,2018,2,powerhouse_consumption_kwh,5126,outlier_check,2571,2731,2596,2425,NA,avg_preceding_proceeding,NA,TRUE
 A3310301018225003_pce_eligible_community_kwh,A3310301018225003,331030,Akiak,2018-04-01,2018,4,pce_eligible_community_kwh,13983,outlier_check,3502,2212,3502,2978,NA,avg_same_month_other_years,NA,TRUE
@@ -149,7 +149,7 @@ A3310300726225003_diesel_kwh_generated,A3310300726225003,331030,Akiak,2026-01-01
 A3310300726225003_powerhouse_consumption_kwh,A3310300726225003,331030,Akiak,2026-01-01,2026,1,powerhouse_consumption_kwh,5645,outlier_check,3493,2813,3020,2550,NA,raw_value,NA,TRUE
 A3310300726225003_residential_sold_to,A3310300726225003,331030,Akiak,2026-01-01,2026,1,residential_sold_to,76581,outlier_check,41223,37749,41223,40507,NA,raw_value,NA,TRUE
 A3310300726225003_fuel_cost,A3310300726225003,331030,Akiak,2026-01-01,2026,1,fuel_cost,162535.5,outlier_check,66129.5,64771,65132,39729,NA,raw_value,NA,TRUE
-A3310300826225003_pce_eligible_residential_kwh,A3310300826225003,331030,Akiak,2026-02-01,2026,2,pce_eligible_residential_kwh,49374,outlier_check,36420,31648,34422,28532,NA,NA,NA,FALSE
+A3310300826225003_pce_eligible_residential_kwh,A3310300826225003,331030,Akiak,2026-02-01,2026,2,pce_eligible_residential_kwh,49374,outlier_check,36420,31648,34422,28532,NA,raw_value,NA,TRUE
 A3310300826225003_pce_eligible_community_kwh,A3310300826225003,331030,Akiak,2026-02-01,2026,2,pce_eligible_community_kwh,29928,outlier_check,843,2423,843,2634,NA,raw_value,NA,TRUE
 A3310300826225003_amount,A3310300826225003,331030,Akiak,2026-02-01,2026,2,amount,33798.51,outlier_check,17771.36,14933,17920,8831,NA,raw_value,NA,TRUE
 A3310300826225003_residential_sold_to,A3310300826225003,331030,Akiak,2026-02-01,2026,2,residential_sold_to,86604,outlier_check,41223,37749,47470,31174,NA,raw_value,NA,TRUE
@@ -161,8 +161,8 @@ A3310300127225003_amount,A3310300127225003,331030,Akiak,2026-07-01,2026,7,amount
 A3310300327225003_pce_eligible_community_kwh,A3310300327225003,331030,Akiak,2026-09-01,2026,9,pce_eligible_community_kwh,21745,outlier_check,0,2423,0,2168,NA,raw_value,NA,TRUE
 A3310300327225003_amount,A3310300327225003,331030,Akiak,2026-09-01,2026,9,amount,21223.11,outlier_check,11743.39,14933,11743,8800,NA,raw_value,NA,TRUE
 A3310300327225003_commercial_sold_to,A3310300327225003,331030,Akiak,2026-09-01,2026,9,commercial_sold_to,142984,outlier_check,0,19928,11026,39584,NA,avg_same_month_other_years,NA,TRUE
-A3310300427225003_pce_eligible_community_kwh,A3310300427225003,331030,Akiak,2026-10-01,2026,10,pce_eligible_community_kwh,13053,outlier_check,0,2423,0,1966,NA,NA,NA,FALSE
-A3310300427225003_amount,A3310300427225003,331030,Akiak,2026-10-01,2026,10,amount,21538.73,outlier_check,11743.39,14933,11743,8978,NA,NA,NA,FALSE
+A3310300427225003_pce_eligible_community_kwh,A3310300427225003,331030,Akiak,2026-10-01,2026,10,pce_eligible_community_kwh,13053,outlier_check,0,2423,0,1966,NA,raw_value,NA,TRUE
+A3310300427225003_amount,A3310300427225003,331030,Akiak,2026-10-01,2026,10,amount,21538.73,outlier_check,11743.39,14933,11743,8978,NA,raw_value,NA,TRUE
 A3310400816225003_govt_facil_sold_to,A3310400816225003,331040,Akutan,2016-02-01,2016,2,govt_facil_sold_to,812,outlier_check,216,316,340,251,NA,raw_value,NA,TRUE
 A3310401116225003_govt_facil_sold_to,A3310401116225003,331040,Akutan,2016-05-01,2016,5,govt_facil_sold_to,925,outlier_check,64,316,64,269,NA,raw_value,NA,TRUE
 A3310401216225003_govt_facil_sold_to,A3310401216225003,331040,Akutan,2016-06-01,2016,6,govt_facil_sold_to,942,outlier_check,64,316,64,208,NA,raw_value,NA,TRUE
@@ -358,11 +358,11 @@ A3312501222225003_most_recent_fuel_purch_price,A3312501222225003,331250,Ambler,2
 A3312500123225003_most_recent_fuel_purch_price,A3312500123225003,331250,Ambler,2022-07-01,2022,7,most_recent_fuel_purch_price,0,quality_check,4.5614,6,5,5,NA,carry_forward,NA,TRUE
 A3312500223225003_most_recent_fuel_purch_price,A3312500223225003,331250,Ambler,2022-08-01,2022,8,most_recent_fuel_purch_price,0,quality_check,4.5614,6,5,5,NA,carry_forward,NA,TRUE
 A3312501223225003_fuel_used_gallons,A3312501223225003,331250,Ambler,2023-06-01,2023,6,fuel_used_gallons,0,outlier_check,8425,8020,7826,6097,NA,avg_same_month_other_years,NA,TRUE
-A3312500724225003_pce_eligible_residential_kwh,A3312500724225003,331250,Ambler,2024-01-01,2024,1,pce_eligible_residential_kwh,42470,outlier_check,38819,33551,38504,32028,NA,NA,NA,FALSE
+A3312500724225003_pce_eligible_residential_kwh,A3312500724225003,331250,Ambler,2024-01-01,2024,1,pce_eligible_residential_kwh,42470,outlier_check,38819,33551,38504,32028,NA,raw_value,NA,TRUE
 A3312500825225003_com_facil_sold_to,A3312500825225003,331250,Ambler,2025-02-01,2025,2,com_facil_sold_to,55826,outlier_check,26824,23406,27539,25071,NA,avg_preceding_proceeding,NA,TRUE
-A3312500426225003_commercial_sold_to,A3312500426225003,331250,Ambler,2025-10-01,2025,10,commercial_sold_to,11573,outlier_check,3222,3389,3222,3107,NA,NA,NA,FALSE
+A3312500426225003_commercial_sold_to,A3312500426225003,331250,Ambler,2025-10-01,2025,10,commercial_sold_to,11573,outlier_check,3222,3389,3222,3107,NA,raw_value,NA,TRUE
 A3312500426225003_most_recent_fuel_purch_price,A3312500426225003,331250,Ambler,2025-10-01,2025,10,most_recent_fuel_purch_price,0,quality_check,5.5348,6,6,5,NA,carry_forward,NA,TRUE
-A3312500526225003_pce_eligible_residential_kwh,A3312500526225003,331250,Ambler,2025-11-01,2025,11,pce_eligible_residential_kwh,42119,outlier_check,39973,35582,39973,31760,NA,NA,NA,FALSE
+A3312500526225003_pce_eligible_residential_kwh,A3312500526225003,331250,Ambler,2025-11-01,2025,11,pce_eligible_residential_kwh,42119,outlier_check,39973,35582,39973,31760,NA,raw_value,NA,TRUE
 A3312500526225003_commercial_sold_to,A3312500526225003,331250,Ambler,2025-11-01,2025,11,commercial_sold_to,12709,outlier_check,3222,3389,3222,3156,NA,raw_value,NA,TRUE
 A3312500526225003_most_recent_fuel_purch_price,A3312500526225003,331250,Ambler,2025-11-01,2025,11,most_recent_fuel_purch_price,0,quality_check,5.5348,6,6,5,NA,carry_forward,NA,TRUE
 A3312500626225003_pce_eligible_residential_kwh,A3312500626225003,331250,Ambler,2025-12-01,2025,12,pce_eligible_residential_kwh,44405,outlier_check,39973,35582,39973,32679,NA,raw_value,NA,TRUE
@@ -379,13 +379,13 @@ A3312500926225003_commercial_sold_to,A3312500926225003,331250,Ambler,2026-03-01,
 A3312500926225003_most_recent_fuel_purch_price,A3312500926225003,331250,Ambler,2026-03-01,2026,3,most_recent_fuel_purch_price,0,quality_check,5.5348,NA,6,5,NA,carry_forward,NA,TRUE
 A3312501026225003_commercial_sold_to,A3312501026225003,331250,Ambler,2026-04-01,2026,4,commercial_sold_to,11701,outlier_check,3222,NA,3222,3206,NA,raw_value,NA,TRUE
 A3312501026225003_most_recent_fuel_purch_price,A3312501026225003,331250,Ambler,2026-04-01,2026,4,most_recent_fuel_purch_price,0,quality_check,5.5348,NA,6,5,NA,carry_forward,NA,TRUE
-A3312501126225003_commercial_sold_to,A3312501126225003,331250,Ambler,2026-05-01,2026,5,commercial_sold_to,12499,outlier_check,3222,NA,3222,3189,NA,avg_same_month_other_years,NA,TRUE
+A3312501126225003_commercial_sold_to,A3312501126225003,331250,Ambler,2026-05-01,2026,5,commercial_sold_to,12499,outlier_check,3222,NA,3222,3189,NA,raw_value,NA,TRUE
 A3312501126225003_most_recent_fuel_purch_price,A3312501126225003,331250,Ambler,2026-05-01,2026,5,most_recent_fuel_purch_price,0,quality_check,5.5348,NA,6,5,NA,carry_forward,NA,TRUE
 A3312501226225003_commercial_sold_to,A3312501226225003,331250,Ambler,2026-06-01,2026,6,commercial_sold_to,14962,outlier_check,3222,NA,3222,3390,NA,raw_value,NA,TRUE
 A3312501226225003_most_recent_fuel_purch_price,A3312501226225003,331250,Ambler,2026-06-01,2026,6,most_recent_fuel_purch_price,0,quality_check,5.5348,NA,6,5,NA,carry_forward,NA,TRUE
 A3312500127225003_commercial_sold_to,A3312500127225003,331250,Ambler,2026-07-01,2026,7,commercial_sold_to,15025,outlier_check,3222,NA,3222,3683,NA,raw_value,NA,TRUE
 A3312500127225003_most_recent_fuel_purch_price,A3312500127225003,331250,Ambler,2026-07-01,2026,7,most_recent_fuel_purch_price,0,quality_check,5.5348,NA,6,5,NA,carry_forward,NA,TRUE
-A3312500227225003_commercial_sold_to,A3312500227225003,331250,Ambler,2026-08-01,2026,8,commercial_sold_to,14058,outlier_check,3222,NA,3222,3516,NA,NA,NA,FALSE
+A3312500227225003_commercial_sold_to,A3312500227225003,331250,Ambler,2026-08-01,2026,8,commercial_sold_to,14058,outlier_check,3222,NA,3222,3516,NA,raw_value,NA,TRUE
 A3312500227225003_most_recent_fuel_purch_price,A3312500227225003,331250,Ambler,2026-08-01,2026,8,most_recent_fuel_purch_price,0,quality_check,5.5348,NA,6,5,NA,carry_forward,NA,TRUE
 A3323500916225003_peak_consumption_kw,A3323500916225003,332350,Anaktuvuk Pass,2016-03-01,2016,3,peak_consumption_kw,1070,outlier_check,590,564,570,676,NA,raw_value,NA,TRUE
 A3323500617225003_peak_consumption_kw,A3323500617225003,332350,Anaktuvuk Pass,2016-12-01,2016,12,peak_consumption_kw,1134,outlier_check,628,564,658,654,NA,raw_value,NA,TRUE
@@ -484,7 +484,7 @@ A3312600223225003_most_recent_fuel_purch_price,A3312600223225003,331260,Anvik,20
 A3312600623225003_fuel_used_gallons,A3312600623225003,331260,Anvik,2022-12-01,2022,12,fuel_used_gallons,-3228,outlier_check,2922,2840,3245,2684,NA,avg_preceding_proceeding,NA,TRUE
 A3312600623225003_fuel_cost,A3312600623225003,331260,Anvik,2022-12-01,2022,12,fuel_cost,-13229.96,outlier_check,11975.82,9340,13300,4113,NA,avg_preceding_proceeding,NA,TRUE
 A3312601223225003_fuel_used_gallons,A3312601223225003,331260,Anvik,2023-06-01,2023,6,fuel_used_gallons,0,outlier_check,2928,2956,2814,2462,NA,avg_preceding_proceeding,NA,TRUE
-A3312600426225003_com_facil_sold_to,A3312600426225003,331260,Anvik,2025-10-01,2025,10,com_facil_sold_to,3757,outlier_check,10257,10438,10257,11179,NA,NA,NA,FALSE
+A3312600426225003_com_facil_sold_to,A3312600426225003,331260,Anvik,2025-10-01,2025,10,com_facil_sold_to,3757,outlier_check,10257,10438,10257,11179,NA,raw_value,NA,TRUE
 A3312600426225003_most_recent_fuel_purch_price,A3312600426225003,331260,Anvik,2025-10-01,2025,10,most_recent_fuel_purch_price,0,quality_check,3.7431,4,4,3,NA,carry_forward,NA,TRUE
 A3312600526225003_wind_kwh_generated,A3312600526225003,331260,Anvik,2025-11-01,2025,11,wind_kwh_generated,190906,outlier_check,0,NA,0,0,0,manual_override,NA,TRUE
 A3312600526225003_commercial_sold_to,A3312600526225003,331260,Anvik,2025-11-01,2025,11,commercial_sold_to,10073,outlier_check,7180,1559,8577,927,NA,raw_value,NA,TRUE
@@ -501,13 +501,13 @@ A3312600926225003_com_facil_sold_to,A3312600926225003,331260,Anvik,2026-03-01,20
 A3312600926225003_most_recent_fuel_purch_price,A3312600926225003,331260,Anvik,2026-03-01,2026,3,most_recent_fuel_purch_price,0,quality_check,3.7431,NA,4,3,NA,carry_forward,NA,TRUE
 A3312601026225003_com_facil_sold_to,A3312601026225003,331260,Anvik,2026-04-01,2026,4,com_facil_sold_to,3859,outlier_check,10257,NA,10257,11407,NA,raw_value,NA,TRUE
 A3312601026225003_most_recent_fuel_purch_price,A3312601026225003,331260,Anvik,2026-04-01,2026,4,most_recent_fuel_purch_price,0,quality_check,3.7431,NA,4,3,NA,carry_forward,NA,TRUE
-A3312601126225003_com_facil_sold_to,A3312601126225003,331260,Anvik,2026-05-01,2026,5,com_facil_sold_to,2950,outlier_check,10257,NA,10257,10535,4000,manual_override,NA,TRUE
+A3312601126225003_com_facil_sold_to,A3312601126225003,331260,Anvik,2026-05-01,2026,5,com_facil_sold_to,2950,outlier_check,10257,NA,10257,10535,NA,raw_value,NA,TRUE
 A3312601126225003_most_recent_fuel_purch_price,A3312601126225003,331260,Anvik,2026-05-01,2026,5,most_recent_fuel_purch_price,0,quality_check,3.7431,NA,4,3,NA,carry_forward,NA,TRUE
 A3312601226225003_com_facil_sold_to,A3312601226225003,331260,Anvik,2026-06-01,2026,6,com_facil_sold_to,2933,outlier_check,10257,NA,10257,10329,NA,raw_value,NA,TRUE
 A3312601226225003_most_recent_fuel_purch_price,A3312601226225003,331260,Anvik,2026-06-01,2026,6,most_recent_fuel_purch_price,0,quality_check,3.7431,NA,4,3,NA,carry_forward,NA,TRUE
 A3312600127225003_com_facil_sold_to,A3312600127225003,331260,Anvik,2026-07-01,2026,7,com_facil_sold_to,2958,outlier_check,10257,NA,10257,10738,NA,raw_value,NA,TRUE
 A3312600127225003_most_recent_fuel_purch_price,A3312600127225003,331260,Anvik,2026-07-01,2026,7,most_recent_fuel_purch_price,0,quality_check,3.7431,NA,4,3,NA,carry_forward,NA,TRUE
-A3312600227225003_com_facil_sold_to,A3312600227225003,331260,Anvik,2026-08-01,2026,8,com_facil_sold_to,3061,outlier_check,10257,NA,10257,10564,NA,NA,NA,FALSE
+A3312600227225003_com_facil_sold_to,A3312600227225003,331260,Anvik,2026-08-01,2026,8,com_facil_sold_to,3061,outlier_check,10257,NA,10257,10564,NA,raw_value,NA,TRUE
 A3312600227225003_most_recent_fuel_purch_price,A3312600227225003,331260,Anvik,2026-08-01,2026,8,most_recent_fuel_purch_price,0,quality_check,3.7431,NA,4,3,NA,carry_forward,NA,TRUE
 A3317700117225003_most_recent_fuel_purch_price,A3317700117225003,331770,Arctic Village,2016-07-01,2016,7,most_recent_fuel_purch_price,0,quality_check,4.7493,5,5,6,NA,carry_forward,NA,TRUE
 A3317700217225003_most_recent_fuel_purch_price,A3317700217225003,331770,Arctic Village,2016-08-01,2016,8,most_recent_fuel_purch_price,0,quality_check,4.7493,5,5,6,NA,carry_forward,NA,TRUE
@@ -694,7 +694,7 @@ A3318001026225003_most_recent_fuel_purch_price,A3318001026225003,331800,"Bethel,
 A3318001126225003_most_recent_fuel_purch_price,A3318001126225003,331800,"Bethel, Oscarville",2026-05-01,2026,5,most_recent_fuel_purch_price,0,quality_check,4.2832,NA,4,4,NA,carry_forward,NA,TRUE
 A3318001226225003_most_recent_fuel_purch_price,A3318001226225003,331800,"Bethel, Oscarville",2026-06-01,2026,6,most_recent_fuel_purch_price,0,quality_check,4.2832,NA,4,4,NA,carry_forward,NA,TRUE
 A3318000127225003_most_recent_fuel_purch_price,A3318000127225003,331800,"Bethel, Oscarville",2026-07-01,2026,7,most_recent_fuel_purch_price,0,quality_check,4.2832,NA,4,4,NA,carry_forward,NA,TRUE
-A3318000227225003_fuel_used_gallons,A3318000227225003,331800,"Bethel, Oscarville",2026-08-01,2026,8,fuel_used_gallons,83256,outlier_check,231616,262023,231616,236438,NA,NA,NA,FALSE
+A3318000227225003_fuel_used_gallons,A3318000227225003,331800,"Bethel, Oscarville",2026-08-01,2026,8,fuel_used_gallons,83256,outlier_check,231616,262023,231616,236438,NA,avg_preceding_proceeding,NA,TRUE
 A3318000227225003_most_recent_fuel_purch_price,A3318000227225003,331800,"Bethel, Oscarville",2026-08-01,2026,8,most_recent_fuel_purch_price,0,quality_check,4.2832,NA,4,4,NA,carry_forward,NA,TRUE
 A3310600220225003_peak_consumption_kw,A3310600220225003,331060,"Bettles, Evansville",2019-08-01,2019,8,peak_consumption_kw,0,outlier_check,104,105,102,97,NA,avg_same_month_other_years,NA,TRUE
 A3310600420225003_amount,A3310600420225003,331060,"Bettles, Evansville",2019-10-01,2019,10,amount,7595.57,outlier_check,3530.64,2916,3580,3506,NA,avg_preceding_proceeding,NA,TRUE
@@ -822,8 +822,8 @@ A3312700824225003_amount,A3312700824225003,331270,Brevig Mission,2024-02-01,2024
 A3312700924225003_amount,A3312700924225003,331270,Brevig Mission,2024-03-01,2024,3,amount,26976.6,outlier_check,16099.81,22154,16100,16037,NA,raw_value,NA,TRUE
 A3312700924225003_fuel_cost,A3312700924225003,331270,Brevig Mission,2024-03-01,2024,3,fuel_cost,57652.08,outlier_check,47198.89,35963,47410,23207,NA,raw_value,NA,TRUE
 A3312701024225003_amount,A3312701024225003,331270,Brevig Mission,2024-04-01,2024,4,amount,29173.74,outlier_check,16099.81,22154,21220,14927,NA,raw_value,NA,TRUE
-A3312700426225003_commercial_sold_to,A3312700426225003,331270,Brevig Mission,2025-10-01,2025,10,commercial_sold_to,32804,outlier_check,5619,4542,5619,4244,NA,NA,NA,FALSE
-A3312700426225003_com_facil_sold_to,A3312700426225003,331270,Brevig Mission,2025-10-01,2025,10,com_facil_sold_to,760,outlier_check,24427,25634,24427,22688,NA,NA,NA,FALSE
+A3312700426225003_commercial_sold_to,A3312700426225003,331270,Brevig Mission,2025-10-01,2025,10,commercial_sold_to,32804,outlier_check,5619,4542,5619,4244,NA,raw_value,NA,TRUE
+A3312700426225003_com_facil_sold_to,A3312700426225003,331270,Brevig Mission,2025-10-01,2025,10,com_facil_sold_to,760,outlier_check,24427,25634,24427,22688,NA,raw_value,NA,TRUE
 A3312700426225003_most_recent_fuel_purch_price,A3312700426225003,331270,Brevig Mission,2025-10-01,2025,10,most_recent_fuel_purch_price,0,quality_check,4.1905,5,4,3,NA,carry_forward,NA,TRUE
 A3312700526225003_commercial_sold_to,A3312700526225003,331270,Brevig Mission,2025-11-01,2025,11,commercial_sold_to,32361,outlier_check,5619,4542,5619,4499,NA,raw_value,NA,TRUE
 A3312700526225003_com_facil_sold_to,A3312700526225003,331270,Brevig Mission,2025-11-01,2025,11,com_facil_sold_to,762,outlier_check,24427,25634,24427,24051,NA,raw_value,NA,TRUE
@@ -843,7 +843,7 @@ A3312700926225003_most_recent_fuel_purch_price,A3312700926225003,331270,Brevig M
 A3312701026225003_commercial_sold_to,A3312701026225003,331270,Brevig Mission,2026-04-01,2026,4,commercial_sold_to,31486,outlier_check,5619,NA,5619,3426,NA,raw_value,NA,TRUE
 A3312701026225003_com_facil_sold_to,A3312701026225003,331270,Brevig Mission,2026-04-01,2026,4,com_facil_sold_to,529,outlier_check,24427,NA,24427,26213,NA,raw_value,NA,TRUE
 A3312701026225003_most_recent_fuel_purch_price,A3312701026225003,331270,Brevig Mission,2026-04-01,2026,4,most_recent_fuel_purch_price,0,quality_check,4.1905,NA,4,4,NA,carry_forward,NA,TRUE
-A3312701126225003_commercial_sold_to,A3312701126225003,331270,Brevig Mission,2026-05-01,2026,5,commercial_sold_to,27468,outlier_check,5619,NA,5619,3353,NA,NA,NA,FALSE
+A3312701126225003_commercial_sold_to,A3312701126225003,331270,Brevig Mission,2026-05-01,2026,5,commercial_sold_to,27468,outlier_check,5619,NA,5619,3353,NA,raw_value,NA,TRUE
 A3312701126225003_com_facil_sold_to,A3312701126225003,331270,Brevig Mission,2026-05-01,2026,5,com_facil_sold_to,621,outlier_check,24427,NA,24427,23728,NA,raw_value,NA,TRUE
 A3312701126225003_most_recent_fuel_purch_price,A3312701126225003,331270,Brevig Mission,2026-05-01,2026,5,most_recent_fuel_purch_price,0,quality_check,4.1905,NA,4,4,NA,carry_forward,NA,TRUE
 A3312701226225003_commercial_sold_to,A3312701226225003,331270,Brevig Mission,2026-06-01,2026,6,commercial_sold_to,23939,outlier_check,5619,NA,5619,3257,NA,raw_value,NA,TRUE
@@ -852,8 +852,8 @@ A3312701226225003_most_recent_fuel_purch_price,A3312701226225003,331270,Brevig M
 A3312700127225003_commercial_sold_to,A3312700127225003,331270,Brevig Mission,2026-07-01,2026,7,commercial_sold_to,24732,outlier_check,5619,NA,5619,3418,NA,raw_value,NA,TRUE
 A3312700127225003_com_facil_sold_to,A3312700127225003,331270,Brevig Mission,2026-07-01,2026,7,com_facil_sold_to,736,outlier_check,24427,NA,24427,19191,NA,raw_value,NA,TRUE
 A3312700127225003_most_recent_fuel_purch_price,A3312700127225003,331270,Brevig Mission,2026-07-01,2026,7,most_recent_fuel_purch_price,0,quality_check,4.1905,NA,4,4,NA,carry_forward,NA,TRUE
-A3312700227225003_commercial_sold_to,A3312700227225003,331270,Brevig Mission,2026-08-01,2026,8,commercial_sold_to,24058,outlier_check,5619,NA,5619,3556,NA,NA,NA,FALSE
-A3312700227225003_com_facil_sold_to,A3312700227225003,331270,Brevig Mission,2026-08-01,2026,8,com_facil_sold_to,717,outlier_check,24427,NA,24427,19659,NA,NA,NA,FALSE
+A3312700227225003_commercial_sold_to,A3312700227225003,331270,Brevig Mission,2026-08-01,2026,8,commercial_sold_to,24058,outlier_check,5619,NA,5619,3556,NA,raw_value,NA,TRUE
+A3312700227225003_com_facil_sold_to,A3312700227225003,331270,Brevig Mission,2026-08-01,2026,8,com_facil_sold_to,717,outlier_check,24427,NA,24427,19659,NA,raw_value,NA,TRUE
 A3312700227225003_most_recent_fuel_purch_price,A3312700227225003,331270,Brevig Mission,2026-08-01,2026,8,most_recent_fuel_purch_price,0,quality_check,4.1905,NA,4,4,NA,carry_forward,NA,TRUE
 A3318200921225003_fuel_used_gallons,A3318200921225003,331820,Buckland,2021-03-01,2021,3,fuel_used_gallons,25444,outlier_check,13226,10932,13226,9893,NA,raw_value,NA,TRUE
 A3318201021225003_fuel_used_gallons,A3318201021225003,331820,Buckland,2021-04-01,2021,4,fuel_used_gallons,25444,outlier_check,13226,10932,12133,12330,NA,raw_value,NA,TRUE
@@ -870,7 +870,7 @@ A3318200925225003_solar_kwh_generated,A3318200925225003,331820,Buckland,2025-03-
 A3318200826225003_total_kwh_purchased,A3318200826225003,331820,Buckland,2026-02-01,2026,2,total_kwh_purchased,100179,outlier_check,0,0,0,0,NA,carry_forward,NA,TRUE
 A3318201026225003_com_facil_sold_to,A3318201026225003,331820,Buckland,2026-04-01,2026,4,com_facil_sold_to,23558,outlier_check,12412,12197,10672,10420,NA,raw_value,NA,TRUE
 A3318201126225003_govt_facil_sold_to,A3318201126225003,331820,Buckland,2026-05-01,2026,5,govt_facil_sold_to,32390,outlier_check,11769,9637,10344,6872,NA,avg_preceding_proceeding,NA,TRUE
-A3318200527225003_com_facil_sold_to,A3318200527225003,331820,Buckland,2026-11-01,2026,11,com_facil_sold_to,30680,outlier_check,10101,12197,10101,10469,NA,NA,NA,FALSE
+A3318200527225003_com_facil_sold_to,A3318200527225003,331820,Buckland,2026-11-01,2026,11,com_facil_sold_to,30680,outlier_check,10101,12197,10101,10469,NA,raw_value,NA,TRUE
 A3318301118225003_peak_consumption_kw,A3318301118225003,331830,Central,2018-05-01,2018,5,peak_consumption_kw,250,outlier_check,128,110,124,81,NA,raw_value,NA,TRUE
 A3318300219225003_peak_consumption_kw,A3318300219225003,331830,Central,2018-08-01,2018,8,peak_consumption_kw,180,outlier_check,92,110,96,102,NA,raw_value,NA,TRUE
 A3318300621225003_powerhouse_consumption_kwh,A3318300621225003,331830,Central,2020-12-01,2020,12,powerhouse_consumption_kwh,2081,outlier_check,1846,1403,1894,1321,NA,raw_value,NA,TRUE
@@ -1055,7 +1055,7 @@ A3312800223225003_most_recent_fuel_purch_price,A3312800223225003,331280,Chevak,2
 A3312800623225003_fuel_used_gallons,A3312800623225003,331280,Chevak,2022-12-01,2022,12,fuel_used_gallons,-35982,outlier_check,14005,14196,16756,8573,NA,avg_preceding_proceeding,NA,TRUE
 A3312800623225003_fuel_cost,A3312800623225003,331280,Chevak,2022-12-01,2022,12,fuel_cost,-144890.33,outlier_check,56393.93,41252,69961,15158,NA,avg_preceding_proceeding,NA,TRUE
 A3312800724225003_fuel_cost,A3312800724225003,331280,Chevak,2024-01-01,2024,1,fuel_cost,88252.25,outlier_check,7894.93,48249,35311,43827,NA,avg_preceding_proceeding,NA,TRUE
-A3312800426225003_commercial_sold_to,A3312800426225003,331280,Chevak,2025-10-01,2025,10,commercial_sold_to,33187,outlier_check,11568,11860,11568,16101,NA,NA,NA,FALSE
+A3312800426225003_commercial_sold_to,A3312800426225003,331280,Chevak,2025-10-01,2025,10,commercial_sold_to,33187,outlier_check,11568,11860,11568,16101,NA,raw_value,NA,TRUE
 A3312800426225003_most_recent_fuel_purch_price,A3312800426225003,331280,Chevak,2025-10-01,2025,10,most_recent_fuel_purch_price,0,quality_check,4.152,4,4,3,NA,carry_forward,NA,TRUE
 A3312800526225003_commercial_sold_to,A3312800526225003,331280,Chevak,2025-11-01,2025,11,commercial_sold_to,33365,outlier_check,11568,11860,11568,16094,NA,raw_value,NA,TRUE
 A3312800526225003_most_recent_fuel_purch_price,A3312800526225003,331280,Chevak,2025-11-01,2025,11,most_recent_fuel_purch_price,0,quality_check,4.152,4,4,3,NA,carry_forward,NA,TRUE
@@ -1069,13 +1069,13 @@ A3312800926225003_commercial_sold_to,A3312800926225003,331280,Chevak,2026-03-01,
 A3312800926225003_most_recent_fuel_purch_price,A3312800926225003,331280,Chevak,2026-03-01,2026,3,most_recent_fuel_purch_price,0,quality_check,4.152,NA,4,4,NA,carry_forward,NA,TRUE
 A3312801026225003_commercial_sold_to,A3312801026225003,331280,Chevak,2026-04-01,2026,4,commercial_sold_to,31015,outlier_check,11568,NA,11568,15965,NA,raw_value,NA,TRUE
 A3312801026225003_most_recent_fuel_purch_price,A3312801026225003,331280,Chevak,2026-04-01,2026,4,most_recent_fuel_purch_price,0,quality_check,4.152,NA,4,4,NA,carry_forward,NA,TRUE
-A3312801126225003_commercial_sold_to,A3312801126225003,331280,Chevak,2026-05-01,2026,5,commercial_sold_to,31885,outlier_check,11568,NA,11568,15560,NA,avg_preceding_proceeding,NA,TRUE
+A3312801126225003_commercial_sold_to,A3312801126225003,331280,Chevak,2026-05-01,2026,5,commercial_sold_to,31885,outlier_check,11568,NA,11568,15560,NA,raw_value,NA,TRUE
 A3312801126225003_most_recent_fuel_purch_price,A3312801126225003,331280,Chevak,2026-05-01,2026,5,most_recent_fuel_purch_price,0,quality_check,4.152,NA,4,4,NA,carry_forward,NA,TRUE
 A3312801226225003_commercial_sold_to,A3312801226225003,331280,Chevak,2026-06-01,2026,6,commercial_sold_to,28799,outlier_check,11568,NA,11568,14903,NA,raw_value,NA,TRUE
 A3312801226225003_most_recent_fuel_purch_price,A3312801226225003,331280,Chevak,2026-06-01,2026,6,most_recent_fuel_purch_price,0,quality_check,4.152,NA,4,4,NA,carry_forward,NA,TRUE
 A3312800127225003_commercial_sold_to,A3312800127225003,331280,Chevak,2026-07-01,2026,7,commercial_sold_to,30612,outlier_check,11568,NA,11568,15309,NA,raw_value,NA,TRUE
 A3312800127225003_most_recent_fuel_purch_price,A3312800127225003,331280,Chevak,2026-07-01,2026,7,most_recent_fuel_purch_price,0,quality_check,4.152,NA,4,4,NA,carry_forward,NA,TRUE
-A3312800227225003_commercial_sold_to,A3312800227225003,331280,Chevak,2026-08-01,2026,8,commercial_sold_to,30813,outlier_check,11568,NA,11568,15409,NA,NA,NA,FALSE
+A3312800227225003_commercial_sold_to,A3312800227225003,331280,Chevak,2026-08-01,2026,8,commercial_sold_to,30813,outlier_check,11568,NA,11568,15409,NA,raw_value,NA,TRUE
 A3312800227225003_most_recent_fuel_purch_price,A3312800227225003,331280,Chevak,2026-08-01,2026,8,most_recent_fuel_purch_price,0,quality_check,4.152,NA,4,4,NA,carry_forward,NA,TRUE
 A3318600216225003_fuel_used_gallons,A3318600216225003,331860,Chignik,2015-08-01,2015,8,fuel_used_gallons,8245,outlier_check,NA,4198,5074,4899,NA,raw_value,NA,TRUE
 A3318600216225003_diesel_kwh_generated,A3318600216225003,331860,Chignik,2015-08-01,2015,8,diesel_kwh_generated,113561,outlier_check,NA,55599,68956,71682,NA,raw_value,NA,TRUE
@@ -1335,8 +1335,8 @@ A3318900227225003_pce_eligible_community_kwh,A3318900227225003,331890,Chitina,20
 A3318900227225003_com_facil_sold_to,A3318900227225003,331890,Chitina,2026-08-01,2026,8,com_facil_sold_to,2969,outlier_check,2528,2391,2528,1095,NA,raw_value,NA,TRUE
 A3318900327225003_pce_eligible_community_kwh,A3318900327225003,331890,Chitina,2026-09-01,2026,9,pce_eligible_community_kwh,3247,outlier_check,2528,2391,2528,1142,NA,raw_value,NA,TRUE
 A3318900327225003_com_facil_sold_to,A3318900327225003,331890,Chitina,2026-09-01,2026,9,com_facil_sold_to,3247,outlier_check,2528,2391,2528,1142,NA,raw_value,NA,TRUE
-A3318900427225003_pce_eligible_community_kwh,A3318900427225003,331890,Chitina,2026-10-01,2026,10,pce_eligible_community_kwh,3958,outlier_check,2528,2391,2528,1166,NA,NA,NA,FALSE
-A3318900427225003_com_facil_sold_to,A3318900427225003,331890,Chitina,2026-10-01,2026,10,com_facil_sold_to,3958,outlier_check,2528,2391,2528,1166,NA,NA,NA,FALSE
+A3318900427225003_pce_eligible_community_kwh,A3318900427225003,331890,Chitina,2026-10-01,2026,10,pce_eligible_community_kwh,3958,outlier_check,2528,2391,2528,1166,NA,raw_value,NA,TRUE
+A3318900427225003_com_facil_sold_to,A3318900427225003,331890,Chitina,2026-10-01,2026,10,com_facil_sold_to,3958,outlier_check,2528,2391,2528,1166,NA,raw_value,NA,TRUE
 A3322300716225003_peak_consumption_kw,A3322300716225003,332230,Chuathbaluk,2016-01-01,2016,1,peak_consumption_kw,0,outlier_check,68,55,66,60,NA,avg_preceding_proceeding,NA,TRUE
 A3322300918225003_peak_consumption_kw,A3322300918225003,332230,Chuathbaluk,2018-03-01,2018,3,peak_consumption_kw,0,outlier_check,58,52,58,57,NA,avg_preceding_proceeding,NA,TRUE
 A3322301018225003_peak_consumption_kw,A3322301018225003,332230,Chuathbaluk,2018-04-01,2018,4,peak_consumption_kw,652,outlier_check,58,52,54,55,NA,avg_preceding_proceeding,NA,TRUE
@@ -1393,7 +1393,7 @@ A3310801125225003_amount,A3310801125225003,331080,Coffman Cove,2025-05-01,2025,5
 A3319800717225003_govt_facil_sold_to,A3319800717225003,331980,Cold Bay,2017-01-01,2017,1,govt_facil_sold_to,120710,outlier_check,116393,85413,116393,64607,NA,raw_value,NA,TRUE
 A3319800917225003_govt_facil_sold_to,A3319800917225003,331980,Cold Bay,2017-03-01,2017,3,govt_facil_sold_to,133575,outlier_check,116393,85413,105545,64752,NA,raw_value,NA,TRUE
 A3319800522225003_peak_consumption_kw,A3319800522225003,331980,Cold Bay,2021-11-01,2021,11,peak_consumption_kw,16700,outlier_check,271,271,271,264,NA,avg_preceding_proceeding,NA,TRUE
-A3319800327225003_residential_customers,A3319800327225003,331980,Cold Bay,2026-09-01,2026,9,residential_customers,92,outlier_check,46,45,46,41,NA,NA,NA,FALSE
+A3319800327225003_residential_customers,A3319800327225003,331980,Cold Bay,2026-09-01,2026,9,residential_customers,92,outlier_check,46,45,46,41,NA,carry_forward,NA,TRUE
 A3319200117225003_peak_consumption_kw,A3319200117225003,331920,"Cordova, Eyak",2016-07-01,2016,7,peak_consumption_kw,8776,outlier_check,7341,4110,7341,5437,NA,raw_value,NA,TRUE
 A3319200117225003_commercial_sold_to,A3319200117225003,331920,"Cordova, Eyak",2016-07-01,2016,7,commercial_sold_to,2412164,outlier_check,1610670,1006342,1610670,1212494,NA,raw_value,NA,TRUE
 A3319200117225003_residential_customers,A3319200117225003,331920,"Cordova, Eyak",2016-07-01,2016,7,residential_customers,706,outlier_check,962,952,962,981,NA,raw_value,NA,TRUE
@@ -1627,9 +1627,9 @@ A3320600426225003_unbilled_sold_to,A3320600426225003,332060,Deering,2025-10-01,2
 A3320600626225003_unbilled_sold_to,A3320600626225003,332060,Deering,2025-12-01,2025,12,unbilled_sold_to,1465,outlier_check,531,107,532,248,NA,raw_value,NA,TRUE
 A3320600127225003_residential_rate,A3320600127225003,332060,Deering,2026-07-01,2026,7,residential_rate,99.99,outlier_check,0.7127,1,1,1,NA,carry_forward,NA,TRUE
 A3320600127225003_effective_residential_rate,A3320600127225003,332060,Deering,2026-07-01,2026,7,effective_residential_rate,99.4811,outlier_check,0.2038,0,0,0,NA,carry_forward,NA,TRUE
-A3320600427225003_commercial_sold_to,A3320600427225003,332060,Deering,2026-10-01,2026,10,commercial_sold_to,62236,outlier_check,44015,31486,44015,26287,NA,NA,NA,FALSE
-A3320600427225003_unbilled_sold_to,A3320600427225003,332060,Deering,2026-10-01,2026,10,unbilled_sold_to,986,outlier_check,640,375,640,122,NA,NA,NA,FALSE
-A3320600427225003_fuel_cost,A3320600427225003,332060,Deering,2026-10-01,2026,10,fuel_cost,56595.66,outlier_check,31818.05,27261,31818,15930,NA,NA,NA,FALSE
+A3320600427225003_commercial_sold_to,A3320600427225003,332060,Deering,2026-10-01,2026,10,commercial_sold_to,62236,outlier_check,44015,31486,44015,26287,NA,raw_value,NA,TRUE
+A3320600427225003_unbilled_sold_to,A3320600427225003,332060,Deering,2026-10-01,2026,10,unbilled_sold_to,986,outlier_check,640,375,640,122,NA,raw_value,NA,TRUE
+A3320600427225003_fuel_cost,A3320600427225003,332060,Deering,2026-10-01,2026,10,fuel_cost,56595.66,outlier_check,31818.05,27261,31818,15930,NA,raw_value,NA,TRUE
 A3324300117225003_diesel_kwh_generated,A3324300117225003,332430,"Dillingham, Aleknagik",2016-07-01,2016,7,diesel_kwh_generated,2275400,outlier_check,1539000,1473073,1798700,NA,NA,raw_value,NA,TRUE
 A3324300117225003_peak_consumption_kw,A3324300117225003,332430,"Dillingham, Aleknagik",2016-07-01,2016,7,peak_consumption_kw,4240,outlier_check,2770,2485,2770,NA,NA,raw_value,NA,TRUE
 A3324300117225003_commercial_sold_to,A3324300117225003,332430,"Dillingham, Aleknagik",2016-07-01,2016,7,commercial_sold_to,1682902,outlier_check,893206,738589,893206,NA,NA,raw_value,NA,TRUE
@@ -1856,7 +1856,7 @@ A3312900126225003_powerhouse_consumption_kwh,A3312900126225003,331290,Eek,2025-0
 A3312900226225003_powerhouse_consumption_kwh,A3312900226225003,331290,Eek,2025-08-01,2025,8,powerhouse_consumption_kwh,6197,outlier_check,4106,3564,4106,1730,NA,raw_value,NA,TRUE
 A3312900326225003_powerhouse_consumption_kwh,A3312900326225003,331290,Eek,2025-09-01,2025,9,powerhouse_consumption_kwh,7362,outlier_check,4106,3564,4106,1570,NA,raw_value,NA,TRUE
 A3312900426225003_powerhouse_consumption_kwh,A3312900426225003,331290,Eek,2025-10-01,2025,10,powerhouse_consumption_kwh,5116,outlier_check,4106,3564,4071,1690,NA,raw_value,NA,TRUE
-A3312900426225003_commercial_sold_to,A3312900426225003,331290,Eek,2025-10-01,2025,10,commercial_sold_to,27374,outlier_check,11432,12324,11432,9958,NA,NA,NA,FALSE
+A3312900426225003_commercial_sold_to,A3312900426225003,331290,Eek,2025-10-01,2025,10,commercial_sold_to,27374,outlier_check,11432,12324,11432,9958,NA,raw_value,NA,TRUE
 A3312900426225003_most_recent_fuel_purch_price,A3312900426225003,331290,Eek,2025-10-01,2025,10,most_recent_fuel_purch_price,0,quality_check,4.2196,5,4,4,NA,carry_forward,NA,TRUE
 A3312900526225003_commercial_sold_to,A3312900526225003,331290,Eek,2025-11-01,2025,11,commercial_sold_to,32472,outlier_check,11432,12324,11432,9925,NA,raw_value,NA,TRUE
 A3312900526225003_most_recent_fuel_purch_price,A3312900526225003,331290,Eek,2025-11-01,2025,11,most_recent_fuel_purch_price,0,quality_check,4.2196,5,4,4,NA,carry_forward,NA,TRUE
@@ -1870,7 +1870,7 @@ A3312900926225003_commercial_sold_to,A3312900926225003,331290,Eek,2026-03-01,202
 A3312900926225003_most_recent_fuel_purch_price,A3312900926225003,331290,Eek,2026-03-01,2026,3,most_recent_fuel_purch_price,0,quality_check,4.2196,NA,4,4,NA,carry_forward,NA,TRUE
 A3312901026225003_commercial_sold_to,A3312901026225003,331290,Eek,2026-04-01,2026,4,commercial_sold_to,31471,outlier_check,11432,21906,11432,11199,NA,raw_value,NA,TRUE
 A3312901026225003_most_recent_fuel_purch_price,A3312901026225003,331290,Eek,2026-04-01,2026,4,most_recent_fuel_purch_price,0,quality_check,4.2196,NA,4,4,NA,carry_forward,NA,TRUE
-A3312901126225003_commercial_sold_to,A3312901126225003,331290,Eek,2026-05-01,2026,5,commercial_sold_to,29041,outlier_check,11432,21906,17480,10178,NA,NA,NA,FALSE
+A3312901126225003_commercial_sold_to,A3312901126225003,331290,Eek,2026-05-01,2026,5,commercial_sold_to,29041,outlier_check,11432,21906,17480,10178,NA,raw_value,NA,TRUE
 A3312901126225003_most_recent_fuel_purch_price,A3312901126225003,331290,Eek,2026-05-01,2026,5,most_recent_fuel_purch_price,0,quality_check,4.2196,NA,4,4,NA,carry_forward,NA,TRUE
 A3312901226225003_most_recent_fuel_purch_price,A3312901226225003,331290,Eek,2026-06-01,2026,6,most_recent_fuel_purch_price,0,quality_check,4.2196,NA,4,4,NA,carry_forward,NA,TRUE
 A3312900127225003_most_recent_fuel_purch_price,A3312900127225003,331290,Eek,2026-07-01,2026,7,most_recent_fuel_purch_price,0,quality_check,4.2196,NA,4,4,NA,carry_forward,NA,TRUE
@@ -2085,7 +2085,7 @@ A3319501222225003_most_recent_fuel_purch_price,A3319501222225003,331950,Ekwok,20
 A3319500123225003_most_recent_fuel_purch_price,A3319500123225003,331950,Ekwok,2022-07-01,2022,7,most_recent_fuel_purch_price,0,quality_check,3.7009,4,4,4,NA,carry_forward,NA,TRUE
 A3319500223225003_most_recent_fuel_purch_price,A3319500223225003,331950,Ekwok,2022-08-01,2022,8,most_recent_fuel_purch_price,0,quality_check,3.7009,4,4,4,NA,carry_forward,NA,TRUE
 A3319500125225003_govt_facil_sold_to,A3319500125225003,331950,Ekwok,2024-07-01,2024,7,govt_facil_sold_to,298,outlier_check,6062,7254,5494,3993,NA,raw_value,NA,TRUE
-A3319500426225003_commercial_sold_to,A3319500426225003,331950,Ekwok,2025-10-01,2025,10,commercial_sold_to,10042,outlier_check,0,1713,4578,650,NA,NA,NA,FALSE
+A3319500426225003_commercial_sold_to,A3319500426225003,331950,Ekwok,2025-10-01,2025,10,commercial_sold_to,10042,outlier_check,0,1713,4578,650,NA,raw_value,NA,TRUE
 A3319500426225003_most_recent_fuel_purch_price,A3319500426225003,331950,Ekwok,2025-10-01,2025,10,most_recent_fuel_purch_price,0,quality_check,4.7911,5,5,4,NA,carry_forward,NA,TRUE
 A3319500526225003_most_recent_fuel_purch_price,A3319500526225003,331950,Ekwok,2025-11-01,2025,11,most_recent_fuel_purch_price,0,quality_check,4.7911,5,5,4,NA,carry_forward,NA,TRUE
 A3319500626225003_most_recent_fuel_purch_price,A3319500626225003,331950,Ekwok,2025-12-01,2025,12,most_recent_fuel_purch_price,0,quality_check,4.7911,5,5,4,NA,carry_forward,NA,TRUE
@@ -2221,7 +2221,7 @@ A3313000516225003_pce_eligible_community_kwh,A3313000516225003,331300,Elim,2015-
 A3313000616225003_pce_eligible_community_kwh,A3313000616225003,331300,Elim,2015-12-01,2015,12,pce_eligible_community_kwh,5703,outlier_check,4978,4916,4978,4147,NA,raw_value,NA,TRUE
 A3313000716225003_pce_eligible_community_kwh,A3313000716225003,331300,Elim,2016-01-01,2016,1,pce_eligible_community_kwh,5680,outlier_check,4978,4976,5091,4267,NA,raw_value,NA,TRUE
 A3313000916225003_pce_eligible_community_kwh,A3313000916225003,331300,Elim,2016-03-01,2016,3,pce_eligible_community_kwh,5857,outlier_check,5204,4976,5204,4242,NA,raw_value,NA,TRUE
-A3313001016225003_pce_eligible_community_kwh,A3313001016225003,331300,Elim,2016-04-01,2016,4,pce_eligible_community_kwh,5427,outlier_check,5204,4976,5091,4036,NA,NA,NA,FALSE
+A3313001016225003_pce_eligible_community_kwh,A3313001016225003,331300,Elim,2016-04-01,2016,4,pce_eligible_community_kwh,5427,outlier_check,5204,4976,5091,4036,NA,raw_value,NA,TRUE
 A3313000217225003_residential_customers,A3313000217225003,331300,Elim,2016-08-01,2016,8,residential_customers,170,outlier_check,89,96,89,90,NA,carry_forward,NA,TRUE
 A3313000517225003_pce_eligible_community_kwh,A3313000517225003,331300,Elim,2016-11-01,2016,11,pce_eligible_community_kwh,5820,outlier_check,5070,4976,5070,4091,NA,raw_value,NA,TRUE
 A3313000617225003_pce_eligible_community_kwh,A3313000617225003,331300,Elim,2016-12-01,2016,12,pce_eligible_community_kwh,6165,outlier_check,5070,4976,5070,4147,NA,raw_value,NA,TRUE
@@ -2285,7 +2285,7 @@ A3313001026225003_most_recent_fuel_purch_price,A3313001026225003,331300,Elim,202
 A3313001126225003_most_recent_fuel_purch_price,A3313001126225003,331300,Elim,2026-05-01,2026,5,most_recent_fuel_purch_price,0,quality_check,4.3115,NA,4,4,NA,carry_forward,NA,TRUE
 A3313001226225003_most_recent_fuel_purch_price,A3313001226225003,331300,Elim,2026-06-01,2026,6,most_recent_fuel_purch_price,0,quality_check,4.3115,NA,4,4,NA,carry_forward,NA,TRUE
 A3313000127225003_most_recent_fuel_purch_price,A3313000127225003,331300,Elim,2026-07-01,2026,7,most_recent_fuel_purch_price,0,quality_check,4.3115,NA,4,4,NA,carry_forward,NA,TRUE
-A3313000227225003_fuel_used_gallons,A3313000227225003,331300,Elim,2026-08-01,2026,8,fuel_used_gallons,1546,outlier_check,7464,8202,7464,7216,NA,NA,NA,FALSE
+A3313000227225003_fuel_used_gallons,A3313000227225003,331300,Elim,2026-08-01,2026,8,fuel_used_gallons,1546,outlier_check,7464,8202,7464,7216,NA,avg_preceding_proceeding,NA,TRUE
 A3313000227225003_most_recent_fuel_purch_price,A3313000227225003,331300,Elim,2026-08-01,2026,8,most_recent_fuel_purch_price,0,quality_check,4.3115,NA,4,4,NA,carry_forward,NA,TRUE
 A3313100116225003_commercial_sold_to,A3313100116225003,331310,Emmonak,2015-07-01,2015,7,commercial_sold_to,191364,outlier_check,NA,78370,NA,84220,NA,raw_value,NA,TRUE
 A3313100216225003_commercial_sold_to,A3313100216225003,331310,Emmonak,2015-08-01,2015,8,commercial_sold_to,221463,outlier_check,NA,78370,102319,88578,NA,raw_value,NA,TRUE
@@ -2352,7 +2352,7 @@ A3313101126225003_most_recent_fuel_purch_price,A3313101126225003,331310,Emmonak,
 A3313101226225003_pce_eligible_community_kwh,A3313101226225003,331310,Emmonak,2026-06-01,2026,6,pce_eligible_community_kwh,4581,outlier_check,6750,6830,6703,7150,NA,raw_value,NA,TRUE
 A3313101226225003_most_recent_fuel_purch_price,A3313101226225003,331310,Emmonak,2026-06-01,2026,6,most_recent_fuel_purch_price,0,quality_check,4.3187,NA,4,4,NA,carry_forward,NA,TRUE
 A3313100127225003_most_recent_fuel_purch_price,A3313100127225003,331310,Emmonak,2026-07-01,2026,7,most_recent_fuel_purch_price,0,quality_check,4.3187,NA,4,4,NA,carry_forward,NA,TRUE
-A3313100227225003_fuel_used_gallons,A3313100227225003,331310,Emmonak,2026-08-01,2026,8,fuel_used_gallons,8676,outlier_check,32115,36539,32115,29932,NA,NA,NA,FALSE
+A3313100227225003_fuel_used_gallons,A3313100227225003,331310,Emmonak,2026-08-01,2026,8,fuel_used_gallons,8676,outlier_check,32115,36539,32115,29932,NA,raw_value,NA,TRUE
 A3313100227225003_most_recent_fuel_purch_price,A3313100227225003,331310,Emmonak,2026-08-01,2026,8,most_recent_fuel_purch_price,0,quality_check,4.3187,NA,4,4,NA,carry_forward,NA,TRUE
 A3319700716225003_peak_consumption_kw,A3319700716225003,331970,False Pass,2016-01-01,2016,1,peak_consumption_kw,0,outlier_check,120,105,120,122,NA,avg_preceding_proceeding,NA,TRUE
 A3319701016225003_unbilled_customers,A3319701016225003,331970,False Pass,2016-04-01,2016,4,unbilled_customers,72,outlier_check,0,0,0,1,0,manual_override,NA,TRUE
@@ -2525,9 +2525,9 @@ A3320000624225003_powerhouse_consumption_kwh,A3320000624225003,332000,Golovin,20
 A3320000425225003_fuel_used_gallons,A3320000425225003,332000,Golovin,2024-10-01,2024,10,fuel_used_gallons,12352,outlier_check,6070,6406,6442,5902,NA,raw_value,NA,TRUE
 A3320000926225003_powerhouse_consumption_kwh,A3320000926225003,332000,Golovin,2026-03-01,2026,3,powerhouse_consumption_kwh,5842,outlier_check,2703,3170,2703,2140,NA,raw_value,NA,TRUE
 A3320001026225003_powerhouse_consumption_kwh,A3320001026225003,332000,Golovin,2026-04-01,2026,4,powerhouse_consumption_kwh,8651,outlier_check,2703,3170,2818,1644,NA,raw_value,NA,TRUE
-A3320000227225003_fuel_cost,A3320000227225003,332000,Golovin,2026-08-01,2026,8,fuel_cost,44095.89,outlier_check,20268.78,29054,30196,20647,NA,NA,NA,FALSE
+A3320000227225003_fuel_cost,A3320000227225003,332000,Golovin,2026-08-01,2026,8,fuel_cost,44095.89,outlier_check,20268.78,29054,30196,20647,NA,raw_value,NA,TRUE
 A3320000327225003_powerhouse_consumption_kwh,A3320000327225003,332000,Golovin,2026-09-01,2026,9,powerhouse_consumption_kwh,5576,outlier_check,2771,3170,2862,1991,NA,raw_value,NA,TRUE
-A3320000427225003_fuel_used_gallons,A3320000427225003,332000,Golovin,2026-10-01,2026,10,fuel_used_gallons,11712,outlier_check,10824,7739,10824,5902,NA,NA,NA,FALSE
+A3320000427225003_fuel_used_gallons,A3320000427225003,332000,Golovin,2026-10-01,2026,10,fuel_used_gallons,11712,outlier_check,10824,7739,10824,5902,NA,raw_value,NA,TRUE
 A3313300616225003_commercial_sold_to,A3313300616225003,331330,Goodnews Bay,2015-12-01,2015,12,commercial_sold_to,8844,outlier_check,8550,7747,8550,3871,NA,raw_value,NA,TRUE
 A3313300716225003_commercial_sold_to,A3313300716225003,331330,Goodnews Bay,2016-01-01,2016,1,commercial_sold_to,9856,outlier_check,8550,4520,6608,4014,NA,raw_value,NA,TRUE
 A3313300217225003_residential_customers,A3313300217225003,331330,Goodnews Bay,2016-08-01,2016,8,residential_customers,135,outlier_check,74,76,75,78,75,manual_override,NA,TRUE
@@ -2580,7 +2580,7 @@ A3313300223225003_most_recent_fuel_purch_price,A3313300223225003,331330,Goodnews
 A3313300623225003_fuel_used_gallons,A3313300623225003,331330,Goodnews Bay,2022-12-01,2022,12,fuel_used_gallons,14511,outlier_check,4902,4791,5443,5336,NA,avg_preceding_proceeding,NA,TRUE
 A3313300623225003_fuel_cost,A3313300623225003,331330,Goodnews Bay,2022-12-01,2022,12,fuel_cost,49392.54,outlier_check,16684.94,14249,19413,11140,NA,avg_preceding_proceeding,NA,TRUE
 A3313300624225003_fuel_cost,A3313300624225003,331330,Goodnews Bay,2023-12-01,2023,12,fuel_cost,36527.33,outlier_check,24265.17,16765,26949,11140,NA,raw_value,NA,TRUE
-A3313300426225003_commercial_sold_to,A3313300426225003,331330,Goodnews Bay,2025-10-01,2025,10,commercial_sold_to,9852,outlier_check,2500,2927,2500,4036,NA,NA,NA,FALSE
+A3313300426225003_commercial_sold_to,A3313300426225003,331330,Goodnews Bay,2025-10-01,2025,10,commercial_sold_to,9852,outlier_check,2500,2927,2500,4036,NA,raw_value,NA,TRUE
 A3313300426225003_most_recent_fuel_purch_price,A3313300426225003,331330,Goodnews Bay,2025-10-01,2025,10,most_recent_fuel_purch_price,0,quality_check,4.2706,4,4,4,NA,carry_forward,NA,TRUE
 A3313300526225003_powerhouse_consumption_kwh,A3313300526225003,331330,Goodnews Bay,2025-11-01,2025,11,powerhouse_consumption_kwh,8899,outlier_check,2710,1687,2710,1264,NA,raw_value,NA,TRUE
 A3313300526225003_commercial_sold_to,A3313300526225003,331330,Goodnews Bay,2025-11-01,2025,11,commercial_sold_to,11430,outlier_check,2500,2927,2500,4154,NA,raw_value,NA,TRUE
@@ -2599,13 +2599,13 @@ A3313300926225003_commercial_sold_to,A3313300926225003,331330,Goodnews Bay,2026-
 A3313300926225003_most_recent_fuel_purch_price,A3313300926225003,331330,Goodnews Bay,2026-03-01,2026,3,most_recent_fuel_purch_price,0,quality_check,4.2706,NA,4,4,NA,carry_forward,NA,TRUE
 A3313301026225003_commercial_sold_to,A3313301026225003,331330,Goodnews Bay,2026-04-01,2026,4,commercial_sold_to,12264,outlier_check,2500,NA,2500,4160,NA,raw_value,NA,TRUE
 A3313301026225003_most_recent_fuel_purch_price,A3313301026225003,331330,Goodnews Bay,2026-04-01,2026,4,most_recent_fuel_purch_price,0,quality_check,4.2706,NA,4,4,NA,carry_forward,NA,TRUE
-A3313301126225003_commercial_sold_to,A3313301126225003,331330,Goodnews Bay,2026-05-01,2026,5,commercial_sold_to,11573,outlier_check,2500,NA,2500,3659,NA,NA,NA,FALSE
+A3313301126225003_commercial_sold_to,A3313301126225003,331330,Goodnews Bay,2026-05-01,2026,5,commercial_sold_to,11573,outlier_check,2500,NA,2500,3659,NA,raw_value,NA,TRUE
 A3313301126225003_most_recent_fuel_purch_price,A3313301126225003,331330,Goodnews Bay,2026-05-01,2026,5,most_recent_fuel_purch_price,0,quality_check,4.2706,NA,4,4,NA,carry_forward,NA,TRUE
 A3313301226225003_commercial_sold_to,A3313301226225003,331330,Goodnews Bay,2026-06-01,2026,6,commercial_sold_to,10713,outlier_check,2500,NA,2500,3510,NA,raw_value,NA,TRUE
 A3313301226225003_most_recent_fuel_purch_price,A3313301226225003,331330,Goodnews Bay,2026-06-01,2026,6,most_recent_fuel_purch_price,0,quality_check,4.2706,NA,4,4,NA,carry_forward,NA,TRUE
 A3313300127225003_commercial_sold_to,A3313300127225003,331330,Goodnews Bay,2026-07-01,2026,7,commercial_sold_to,11374,outlier_check,2500,NA,2500,3988,NA,raw_value,NA,TRUE
 A3313300127225003_most_recent_fuel_purch_price,A3313300127225003,331330,Goodnews Bay,2026-07-01,2026,7,most_recent_fuel_purch_price,0,quality_check,4.2706,NA,4,4,NA,carry_forward,NA,TRUE
-A3313300227225003_commercial_sold_to,A3313300227225003,331330,Goodnews Bay,2026-08-01,2026,8,commercial_sold_to,10183,outlier_check,2500,NA,2500,4005,NA,NA,NA,FALSE
+A3313300227225003_commercial_sold_to,A3313300227225003,331330,Goodnews Bay,2026-08-01,2026,8,commercial_sold_to,10183,outlier_check,2500,NA,2500,4005,NA,raw_value,NA,TRUE
 A3313300227225003_most_recent_fuel_purch_price,A3313300227225003,331330,Goodnews Bay,2026-08-01,2026,8,most_recent_fuel_purch_price,0,quality_check,4.2706,NA,4,4,NA,carry_forward,NA,TRUE
 A3313400116225003_commercial_sold_to,A3313400116225003,331340,Grayling,2015-07-01,2015,7,commercial_sold_to,8253,outlier_check,NA,NA,NA,3356,NA,raw_value,NA,TRUE
 A3313400216225003_commercial_sold_to,A3313400216225003,331340,Grayling,2015-08-01,2015,8,commercial_sold_to,8428,outlier_check,NA,NA,NA,3074,NA,raw_value,NA,TRUE
@@ -2672,7 +2672,7 @@ A3313400625225003_powerhouse_consumption_kwh,A3313400625225003,331340,Grayling,2
 A3313400725225003_powerhouse_consumption_kwh,A3313400725225003,331340,Grayling,2025-01-01,2025,1,powerhouse_consumption_kwh,9893,outlier_check,4822,2373,4822,1775,NA,raw_value,NA,TRUE
 A3313400825225003_powerhouse_consumption_kwh,A3313400825225003,331340,Grayling,2025-02-01,2025,2,powerhouse_consumption_kwh,9188,outlier_check,4822,2373,4822,1779,NA,raw_value,NA,TRUE
 A3313400925225003_powerhouse_consumption_kwh,A3313400925225003,331340,Grayling,2025-03-01,2025,3,powerhouse_consumption_kwh,6330,outlier_check,4822,2373,4355,1798,NA,raw_value,NA,TRUE
-A3313400426225003_commercial_sold_to,A3313400426225003,331340,Grayling,2025-10-01,2025,10,commercial_sold_to,9617,outlier_check,2494,2264,2494,2871,NA,NA,NA,FALSE
+A3313400426225003_commercial_sold_to,A3313400426225003,331340,Grayling,2025-10-01,2025,10,commercial_sold_to,9617,outlier_check,2494,2264,2494,2871,NA,raw_value,NA,TRUE
 A3313400426225003_most_recent_fuel_purch_price,A3313400426225003,331340,Grayling,2025-10-01,2025,10,most_recent_fuel_purch_price,0,quality_check,3.5269,4,4,3,NA,carry_forward,NA,TRUE
 A3313400526225003_commercial_sold_to,A3313400526225003,331340,Grayling,2025-11-01,2025,11,commercial_sold_to,8585,outlier_check,2494,2264,2494,2843,NA,raw_value,NA,TRUE
 A3313400526225003_most_recent_fuel_purch_price,A3313400526225003,331340,Grayling,2025-11-01,2025,11,most_recent_fuel_purch_price,0,quality_check,3.5269,4,4,3,NA,carry_forward,NA,TRUE
@@ -2688,13 +2688,13 @@ A3313400926225003_commercial_sold_to,A3313400926225003,331340,Grayling,2026-03-0
 A3313400926225003_most_recent_fuel_purch_price,A3313400926225003,331340,Grayling,2026-03-01,2026,3,most_recent_fuel_purch_price,0,quality_check,3.5269,NA,4,3,NA,carry_forward,NA,TRUE
 A3313401026225003_commercial_sold_to,A3313401026225003,331340,Grayling,2026-04-01,2026,4,commercial_sold_to,9467,outlier_check,2494,NA,2494,2863,NA,raw_value,NA,TRUE
 A3313401026225003_most_recent_fuel_purch_price,A3313401026225003,331340,Grayling,2026-04-01,2026,4,most_recent_fuel_purch_price,0,quality_check,3.5269,NA,4,3,NA,carry_forward,NA,TRUE
-A3313401126225003_commercial_sold_to,A3313401126225003,331340,Grayling,2026-05-01,2026,5,commercial_sold_to,9610,outlier_check,2494,NA,2494,3002,NA,NA,NA,FALSE
+A3313401126225003_commercial_sold_to,A3313401126225003,331340,Grayling,2026-05-01,2026,5,commercial_sold_to,9610,outlier_check,2494,NA,2494,3002,NA,raw_value,NA,TRUE
 A3313401126225003_most_recent_fuel_purch_price,A3313401126225003,331340,Grayling,2026-05-01,2026,5,most_recent_fuel_purch_price,0,quality_check,3.5269,NA,4,3,NA,carry_forward,NA,TRUE
 A3313401226225003_commercial_sold_to,A3313401226225003,331340,Grayling,2026-06-01,2026,6,commercial_sold_to,10982,outlier_check,2494,NA,2494,3179,NA,raw_value,NA,TRUE
 A3313401226225003_most_recent_fuel_purch_price,A3313401226225003,331340,Grayling,2026-06-01,2026,6,most_recent_fuel_purch_price,0,quality_check,3.5269,NA,4,3,NA,carry_forward,NA,TRUE
 A3313400127225003_commercial_sold_to,A3313400127225003,331340,Grayling,2026-07-01,2026,7,commercial_sold_to,11488,outlier_check,2494,NA,2494,3356,NA,raw_value,NA,TRUE
 A3313400127225003_most_recent_fuel_purch_price,A3313400127225003,331340,Grayling,2026-07-01,2026,7,most_recent_fuel_purch_price,0,quality_check,3.5269,NA,4,4,NA,carry_forward,NA,TRUE
-A3313400227225003_commercial_sold_to,A3313400227225003,331340,Grayling,2026-08-01,2026,8,commercial_sold_to,10930,outlier_check,2494,NA,2494,3074,NA,NA,NA,FALSE
+A3313400227225003_commercial_sold_to,A3313400227225003,331340,Grayling,2026-08-01,2026,8,commercial_sold_to,10930,outlier_check,2494,NA,2494,3074,NA,raw_value,NA,TRUE
 A3313400227225003_most_recent_fuel_purch_price,A3313400227225003,331340,Grayling,2026-08-01,2026,8,most_recent_fuel_purch_price,0,quality_check,3.5269,NA,4,4,NA,carry_forward,NA,TRUE
 A3320100919225003_fuel_used_gallons,A3320100919225003,332010,Gustavus,2019-03-01,2019,3,fuel_used_gallons,6235,outlier_check,1526,1015,763,2496,NA,raw_value,NA,TRUE
 A3320100919225003_diesel_kwh_generated,A3320100919225003,332010,Gustavus,2019-03-01,2019,3,diesel_kwh_generated,87922,outlier_check,20035,13825,10018,33183,NA,raw_value,NA,TRUE
@@ -2843,8 +2843,8 @@ A3320100227225003_total_kwh_purchased,A3320100227225003,332010,Gustavus,2026-08-
 A3320100227225003_govt_facil_sold_to,A3320100227225003,332010,Gustavus,2026-08-01,2026,8,govt_facil_sold_to,102369,outlier_check,61932,NA,61932,12314,NA,raw_value,NA,TRUE
 A3320100227225003_residential_customers,A3320100227225003,332010,Gustavus,2026-08-01,2026,8,residential_customers,217,outlier_check,511,487,516,488,NA,carry_forward,NA,TRUE
 A3320100227225003_fuel_cost,A3320100227225003,332010,Gustavus,2026-08-01,2026,8,fuel_cost,26752.33,outlier_check,943.44,2822,751,3945,NA,raw_value,NA,TRUE
-A3320100327225003_total_kwh_purchased,A3320100327225003,332010,Gustavus,2026-09-01,2026,9,total_kwh_purchased,348456,outlier_check,0,NA,0,0,NA,NA,NA,FALSE
-A3320100327225003_govt_facil_sold_to,A3320100327225003,332010,Gustavus,2026-09-01,2026,9,govt_facil_sold_to,96280,outlier_check,61932,NA,61932,15394,NA,NA,NA,FALSE
+A3320100327225003_total_kwh_purchased,A3320100327225003,332010,Gustavus,2026-09-01,2026,9,total_kwh_purchased,348456,outlier_check,0,NA,0,0,NA,raw_value,NA,TRUE
+A3320100327225003_govt_facil_sold_to,A3320100327225003,332010,Gustavus,2026-09-01,2026,9,govt_facil_sold_to,96280,outlier_check,61932,NA,61932,15394,NA,raw_value,NA,TRUE
 A3311200618225003_fuel_used_gallons,A3311200618225003,331120,"Haines, Covenant Life",2017-12-01,2017,12,fuel_used_gallons,10133,outlier_check,677,1071,677,1212,NA,raw_value,NA,TRUE
 A3311200618225003_diesel_kwh_generated,A3311200618225003,331120,"Haines, Covenant Life",2017-12-01,2017,12,diesel_kwh_generated,128942,outlier_check,9000,13500,9000,15522,NA,raw_value,NA,TRUE
 A3311200618225003_fuel_cost,A3311200618225003,331120,"Haines, Covenant Life",2017-12-01,2017,12,fuel_cost,25332.5,outlier_check,1692.5,2723,1692,2967,NA,raw_value,NA,TRUE
@@ -2913,7 +2913,7 @@ A3311200324225003_diesel_kwh_generated,A3311200324225003,331120,"Haines, Covenan
 A3311200324225003_fuel_cost,A3311200324225003,331120,"Haines, Covenant Life",2023-09-01,2023,9,fuel_cost,23263.2,outlier_check,5680.8,3397,4000,2025,NA,raw_value,NA,TRUE
 A3311201025225003_diesel_kwh_generated,A3311201025225003,331120,"Haines, Covenant Life",2025-04-01,2025,4,diesel_kwh_generated,66559,outlier_check,297,16509,7435,18841,NA,raw_value,NA,TRUE
 A3311201025225003_fuel_cost,A3311201025225003,331120,"Haines, Covenant Life",2025-04-01,2025,4,fuel_cost,20593.58,outlier_check,288.74,3994,3980,4501,NA,raw_value,NA,TRUE
-A3311200626225003_fuel_cost,A3311200626225003,331120,"Haines, Covenant Life",2025-12-01,2025,12,fuel_cost,16962.12,outlier_check,16423.85,3994,15345,2967,NA,NA,NA,FALSE
+A3311200626225003_fuel_cost,A3311200626225003,331120,"Haines, Covenant Life",2025-12-01,2025,12,fuel_cost,16962.12,outlier_check,16423.85,3994,15345,2967,NA,raw_value,NA,TRUE
 A3311200726225003_amount,A3311200726225003,331120,"Haines, Covenant Life",2026-01-01,2026,1,amount,60825.82,outlier_check,54982.8,42867,52992,9402,NA,raw_value,NA,TRUE
 A3311200726225003_residential_sold_to,A3311200726225003,331120,"Haines, Covenant Life",2026-01-01,2026,1,residential_sold_to,747617,outlier_check,599655,474308,566292,571224,NA,raw_value,NA,TRUE
 A3311400722225003_powerhouse_consumption_kwh,A3311400722225003,331140,Hollis,2022-01-01,2022,1,powerhouse_consumption_kwh,3165,outlier_check,2768,1640,2769,1514,NA,raw_value,NA,TRUE
@@ -3147,7 +3147,7 @@ A3313700123225003_most_recent_fuel_purch_price,A3313700123225003,331370,Huslia,2
 A3313700223225003_most_recent_fuel_purch_price,A3313700223225003,331370,Huslia,2022-08-01,2022,8,most_recent_fuel_purch_price,0,quality_check,3.2629,5,4,4,NA,carry_forward,NA,TRUE
 A3313701223225003_fuel_used_gallons,A3313701223225003,331370,Huslia,2023-06-01,2023,6,fuel_used_gallons,0,outlier_check,7320,6863,6463,5637,NA,avg_preceding_proceeding,NA,TRUE
 A3313700625225003_fuel_cost,A3313700625225003,331370,Huslia,2024-12-01,2024,12,fuel_cost,65760.75,outlier_check,30103.38,30312,35534,23434,NA,raw_value,NA,TRUE
-A3313700426225003_commercial_sold_to,A3313700426225003,331370,Huslia,2025-10-01,2025,10,commercial_sold_to,10591,outlier_check,0,0,0,424,NA,NA,NA,FALSE
+A3313700426225003_commercial_sold_to,A3313700426225003,331370,Huslia,2025-10-01,2025,10,commercial_sold_to,10591,outlier_check,0,0,0,424,NA,raw_value,NA,TRUE
 A3313700426225003_most_recent_fuel_purch_price,A3313700426225003,331370,Huslia,2025-10-01,2025,10,most_recent_fuel_purch_price,0,quality_check,3.7962,4,4,4,NA,carry_forward,NA,TRUE
 A3313700526225003_commercial_sold_to,A3313700526225003,331370,Huslia,2025-11-01,2025,11,commercial_sold_to,11448,outlier_check,0,0,0,273,NA,raw_value,NA,TRUE
 A3313700526225003_most_recent_fuel_purch_price,A3313700526225003,331370,Huslia,2025-11-01,2025,11,most_recent_fuel_purch_price,0,quality_check,3.7962,4,4,4,NA,carry_forward,NA,TRUE
@@ -3265,10 +3265,10 @@ A3320500826225003_diesel_kwh_generated,A3320500826225003,332050,"Iliamna, Newhal
 A3320500826225003_fuel_cost,A3320500826225003,332050,"Iliamna, Newhalen, Nondalton",2026-02-01,2026,2,fuel_cost,5247.99,outlier_check,3020.46,996,1510,829,NA,raw_value,NA,TRUE
 A3320500127225003_peak_consumption_kw,A3320500127225003,332050,"Iliamna, Newhalen, Nondalton",2026-07-01,2026,7,peak_consumption_kw,1275,outlier_check,554,677,827,580,NA,raw_value,NA,TRUE
 A3320500327225003_peak_consumption_kw,A3320500327225003,332050,"Iliamna, Newhalen, Nondalton",2026-09-01,2026,9,peak_consumption_kw,1275,outlier_check,1100,677,1100,672,NA,raw_value,NA,TRUE
-A3320500427225003_fuel_used_gallons,A3320500427225003,332050,"Iliamna, Newhalen, Nondalton",2026-10-01,2026,10,fuel_used_gallons,1896,outlier_check,340,217,340,268,NA,NA,NA,FALSE
-A3320500427225003_diesel_kwh_generated,A3320500427225003,332050,"Iliamna, Newhalen, Nondalton",2026-10-01,2026,10,diesel_kwh_generated,24231,outlier_check,4554,2799,4554,3436,NA,NA,NA,FALSE
-A3320500427225003_peak_consumption_kw,A3320500427225003,332050,"Iliamna, Newhalen, Nondalton",2026-10-01,2026,10,peak_consumption_kw,1275,outlier_check,1100,677,1100,653,NA,NA,NA,FALSE
-A3320500427225003_fuel_cost,A3320500427225003,332050,"Iliamna, Newhalen, Nondalton",2026-10-01,2026,10,fuel_cost,8690.13,outlier_check,1558.36,996,1558,1198,NA,NA,NA,FALSE
+A3320500427225003_fuel_used_gallons,A3320500427225003,332050,"Iliamna, Newhalen, Nondalton",2026-10-01,2026,10,fuel_used_gallons,1896,outlier_check,340,217,340,268,NA,raw_value,NA,TRUE
+A3320500427225003_diesel_kwh_generated,A3320500427225003,332050,"Iliamna, Newhalen, Nondalton",2026-10-01,2026,10,diesel_kwh_generated,24231,outlier_check,4554,2799,4554,3436,NA,raw_value,NA,TRUE
+A3320500427225003_peak_consumption_kw,A3320500427225003,332050,"Iliamna, Newhalen, Nondalton",2026-10-01,2026,10,peak_consumption_kw,1275,outlier_check,1100,677,1100,653,NA,raw_value,NA,TRUE
+A3320500427225003_fuel_cost,A3320500427225003,332050,"Iliamna, Newhalen, Nondalton",2026-10-01,2026,10,fuel_cost,8690.13,outlier_check,1558.36,996,1558,1198,NA,raw_value,NA,TRUE
 A3326800716225003_powerhouse_consumption_kwh,A3326800716225003,332680,Kake,2016-01-01,2016,1,powerhouse_consumption_kwh,15400,outlier_check,6400,6273,3200,6470,NA,raw_value,NA,TRUE
 A3326800621225003_pce_eligible_community_kwh,A3326800621225003,332680,Kake,2020-12-01,2020,12,pce_eligible_community_kwh,0,outlier_check,17060,15451,17268,18639,NA,avg_preceding_proceeding,NA,TRUE
 A3326800621225003_hydro_kwh_generated,A3326800621225003,332680,Kake,2020-12-01,2020,12,hydro_kwh_generated,72577,outlier_check,40127,5066,40127,15841,NA,raw_value,NA,TRUE
@@ -3414,11 +3414,11 @@ A3317200123225003_most_recent_fuel_purch_price,A3317200123225003,331720,Kalskag,
 A3317200223225003_most_recent_fuel_purch_price,A3317200223225003,331720,Kalskag,2022-08-01,2022,8,most_recent_fuel_purch_price,0,quality_check,2.9657,3,3,4,NA,carry_forward,NA,TRUE
 A3317200923225003_fuel_used_gallons,A3317200923225003,331720,Kalskag,2023-03-01,2023,3,fuel_used_gallons,0,outlier_check,5868,8977,8222,10426,NA,avg_preceding_proceeding,NA,TRUE
 A3317200923225003_powerhouse_consumption_kwh,A3317200923225003,331720,Kalskag,2023-03-01,2023,3,powerhouse_consumption_kwh,0,outlier_check,3071,3119,3482,3350,NA,avg_preceding_proceeding,NA,TRUE
-A3317200923225003_commercial_sold_to,A3317200923225003,331720,Kalskag,2023-03-01,2023,3,commercial_sold_to,0,outlier_check,4860,6060,6120,5540,NA,raw_value,NA,TRUE
+A3317200923225003_commercial_sold_to,A3317200923225003,331720,Kalskag,2023-03-01,2023,3,commercial_sold_to,0,outlier_check,4860,6060,6120,5540,NA,avg_preceding_proceeding,NA,TRUE
 A3317201223225003_fuel_used_gallons,A3317201223225003,331720,Kalskag,2023-06-01,2023,6,fuel_used_gallons,0,outlier_check,9252,8977,8158,7066,NA,avg_preceding_proceeding,NA,TRUE
 A3317200724225003_fuel_cost,A3317200724225003,331720,Kalskag,2024-01-01,2024,1,fuel_cost,62985.24,outlier_check,50589.07,42273,51084,31167,NA,raw_value,NA,TRUE
 A3317200925225003_amount,A3317200925225003,331720,Kalskag,2025-03-01,2025,3,amount,16910.16,outlier_check,15861.49,12107,15200,9052,NA,raw_value,NA,TRUE
-A3317200426225003_commercial_sold_to,A3317200426225003,331720,Kalskag,2025-10-01,2025,10,commercial_sold_to,13518,outlier_check,8700,7633,8700,5620,NA,NA,NA,FALSE
+A3317200426225003_commercial_sold_to,A3317200426225003,331720,Kalskag,2025-10-01,2025,10,commercial_sold_to,13518,outlier_check,8700,7633,8700,5620,NA,raw_value,NA,TRUE
 A3317200426225003_most_recent_fuel_purch_price,A3317200426225003,331720,Kalskag,2025-10-01,2025,10,most_recent_fuel_purch_price,0,quality_check,4.2135,5,4,4,NA,carry_forward,NA,TRUE
 A3317200526225003_commercial_sold_to,A3317200526225003,331720,Kalskag,2025-11-01,2025,11,commercial_sold_to,15729,outlier_check,8700,7633,8700,5533,NA,raw_value,NA,TRUE
 A3317200526225003_most_recent_fuel_purch_price,A3317200526225003,331720,Kalskag,2025-11-01,2025,11,most_recent_fuel_purch_price,0,quality_check,4.2135,5,4,4,NA,carry_forward,NA,TRUE
@@ -3432,13 +3432,13 @@ A3317200926225003_commercial_sold_to,A3317200926225003,331720,Kalskag,2026-03-01
 A3317200926225003_most_recent_fuel_purch_price,A3317200926225003,331720,Kalskag,2026-03-01,2026,3,most_recent_fuel_purch_price,0,quality_check,4.2135,NA,4,4,NA,carry_forward,NA,TRUE
 A3317201026225003_commercial_sold_to,A3317201026225003,331720,Kalskag,2026-04-01,2026,4,commercial_sold_to,13307,outlier_check,8700,NA,8700,5874,NA,raw_value,NA,TRUE
 A3317201026225003_most_recent_fuel_purch_price,A3317201026225003,331720,Kalskag,2026-04-01,2026,4,most_recent_fuel_purch_price,0,quality_check,4.2135,NA,4,4,NA,carry_forward,NA,TRUE
-A3317201126225003_commercial_sold_to,A3317201126225003,331720,Kalskag,2026-05-01,2026,5,commercial_sold_to,12744,outlier_check,8700,NA,8700,5520,NA,avg_preceding_proceeding,NA,TRUE
+A3317201126225003_commercial_sold_to,A3317201126225003,331720,Kalskag,2026-05-01,2026,5,commercial_sold_to,12744,outlier_check,8700,NA,8700,5520,NA,raw_value,NA,TRUE
 A3317201126225003_most_recent_fuel_purch_price,A3317201126225003,331720,Kalskag,2026-05-01,2026,5,most_recent_fuel_purch_price,0,quality_check,4.2135,NA,4,4,NA,carry_forward,NA,TRUE
 A3317201226225003_commercial_sold_to,A3317201226225003,331720,Kalskag,2026-06-01,2026,6,commercial_sold_to,11930,outlier_check,8700,NA,8700,5568,NA,raw_value,NA,TRUE
 A3317201226225003_most_recent_fuel_purch_price,A3317201226225003,331720,Kalskag,2026-06-01,2026,6,most_recent_fuel_purch_price,0,quality_check,4.2135,NA,4,4,NA,carry_forward,NA,TRUE
 A3317200127225003_commercial_sold_to,A3317200127225003,331720,Kalskag,2026-07-01,2026,7,commercial_sold_to,13025,outlier_check,8700,NA,8700,5730,NA,raw_value,NA,TRUE
 A3317200127225003_most_recent_fuel_purch_price,A3317200127225003,331720,Kalskag,2026-07-01,2026,7,most_recent_fuel_purch_price,0,quality_check,4.2135,NA,4,4,NA,carry_forward,NA,TRUE
-A3317200227225003_commercial_sold_to,A3317200227225003,331720,Kalskag,2026-08-01,2026,8,commercial_sold_to,13339,outlier_check,8700,NA,8700,6048,NA,NA,NA,FALSE
+A3317200227225003_commercial_sold_to,A3317200227225003,331720,Kalskag,2026-08-01,2026,8,commercial_sold_to,13339,outlier_check,8700,NA,8700,6048,NA,raw_value,NA,TRUE
 A3317200227225003_most_recent_fuel_purch_price,A3317200227225003,331720,Kalskag,2026-08-01,2026,8,most_recent_fuel_purch_price,0,quality_check,4.2135,NA,4,4,NA,carry_forward,NA,TRUE
 A3313800316225003_com_facil_sold_to,A3313800316225003,331380,Kaltag,2015-09-01,2015,9,com_facil_sold_to,2595,outlier_check,3000,3081,3000,11581,NA,raw_value,NA,TRUE
 A3313800416225003_com_facil_sold_to,A3313800416225003,331380,Kaltag,2015-10-01,2015,10,com_facil_sold_to,2335,outlier_check,3000,3081,3000,11948,NA,raw_value,NA,TRUE
@@ -3512,7 +3512,7 @@ A3313801026225003_most_recent_fuel_purch_price,A3313801026225003,331380,Kaltag,2
 A3313801126225003_most_recent_fuel_purch_price,A3313801126225003,331380,Kaltag,2026-05-01,2026,5,most_recent_fuel_purch_price,0,quality_check,3.5934,NA,4,3,NA,carry_forward,NA,TRUE
 A3313801226225003_most_recent_fuel_purch_price,A3313801226225003,331380,Kaltag,2026-06-01,2026,6,most_recent_fuel_purch_price,0,quality_check,3.5934,NA,4,3,NA,carry_forward,NA,TRUE
 A3313800127225003_most_recent_fuel_purch_price,A3313800127225003,331380,Kaltag,2026-07-01,2026,7,most_recent_fuel_purch_price,0,quality_check,3.5934,NA,4,3,NA,carry_forward,NA,TRUE
-A3313800227225003_fuel_used_gallons,A3313800227225003,331380,Kaltag,2026-08-01,2026,8,fuel_used_gallons,1721,outlier_check,4774,4628,4774,4078,NA,NA,NA,FALSE
+A3313800227225003_fuel_used_gallons,A3313800227225003,331380,Kaltag,2026-08-01,2026,8,fuel_used_gallons,1721,outlier_check,4774,4628,4774,4078,NA,avg_preceding_proceeding,NA,TRUE
 A3313800227225003_most_recent_fuel_purch_price,A3313800227225003,331380,Kaltag,2026-08-01,2026,8,most_recent_fuel_purch_price,0,quality_check,3.5934,NA,4,3,NA,carry_forward,NA,TRUE
 A3317400218225003_powerhouse_consumption_kwh,A3317400218225003,331740,Karluk,2017-08-01,2017,8,powerhouse_consumption_kwh,584,outlier_check,174,191,182,275,NA,raw_value,NA,TRUE
 A3317400621225003_com_facil_sold_to,A3317400621225003,331740,Karluk,2020-12-01,2020,12,com_facil_sold_to,4658,outlier_check,2178,1705,2750,2191,NA,raw_value,NA,TRUE
@@ -3941,7 +3941,7 @@ A3320900223225003_most_recent_fuel_purch_price,A3320900223225003,332090,Kobuk,20
 A3320900723225003_pce_eligible_community_kwh,A3320900723225003,332090,Kobuk,2023-01-01,2023,1,pce_eligible_community_kwh,10384,outlier_check,2390,2336,2413,2421,NA,avg_preceding_proceeding,NA,TRUE
 A3320900724225003_commercial_sold_to,A3320900724225003,332090,Kobuk,2024-01-01,2024,1,commercial_sold_to,3186,outlier_check,8045,7586,8045,8062,NA,avg_same_month_other_years,NA,TRUE
 A3320900824225003_commercial_sold_to,A3320900824225003,332090,Kobuk,2024-02-01,2024,2,commercial_sold_to,15718,outlier_check,8045,7586,8220,7397,NA,avg_preceding_proceeding,NA,TRUE
-A3320900426225003_commercial_sold_to,A3320900426225003,332090,Kobuk,2025-10-01,2025,10,commercial_sold_to,12679,outlier_check,7437,7575,9356,8056,NA,NA,NA,FALSE
+A3320900426225003_commercial_sold_to,A3320900426225003,332090,Kobuk,2025-10-01,2025,10,commercial_sold_to,12679,outlier_check,7437,7575,9356,8056,NA,raw_value,NA,TRUE
 A3320900426225003_most_recent_fuel_purch_price,A3320900426225003,332090,Kobuk,2025-10-01,2025,10,most_recent_fuel_purch_price,0,quality_check,5.6697,8,6,7,NA,carry_forward,NA,TRUE
 A3320900526225003_diesel_kwh_generated,A3320900526225003,332090,Kobuk,2025-11-01,2025,11,diesel_kwh_generated,159295,outlier_check,0,0,0,0,NA,avg_preceding_proceeding,NA,TRUE
 A3320900526225003_most_recent_fuel_purch_price,A3320900526225003,332090,Kobuk,2025-11-01,2025,11,most_recent_fuel_purch_price,0,quality_check,5.6697,8,6,7,NA,carry_forward,NA,TRUE
@@ -3955,13 +3955,13 @@ A3320900826225003_most_recent_fuel_purch_price,A3320900826225003,332090,Kobuk,20
 A3320900926225003_commercial_sold_to,A3320900926225003,332090,Kobuk,2026-03-01,2026,3,commercial_sold_to,13193,outlier_check,11274,11591,11432,7771,NA,raw_value,NA,TRUE
 A3320900926225003_most_recent_fuel_purch_price,A3320900926225003,332090,Kobuk,2026-03-01,2026,3,most_recent_fuel_purch_price,0,quality_check,5.6697,NA,6,7,NA,carry_forward,NA,TRUE
 A3320901026225003_most_recent_fuel_purch_price,A3320901026225003,332090,Kobuk,2026-04-01,2026,4,most_recent_fuel_purch_price,0,quality_check,5.6697,NA,6,7,NA,carry_forward,NA,TRUE
-A3320901126225003_commercial_sold_to,A3320901126225003,332090,Kobuk,2026-05-01,2026,5,commercial_sold_to,12192,outlier_check,11591,11591,11591,6780,NA,avg_preceding_proceeding,NA,TRUE
+A3320901126225003_commercial_sold_to,A3320901126225003,332090,Kobuk,2026-05-01,2026,5,commercial_sold_to,12192,outlier_check,11591,11591,11591,6780,NA,raw_value,NA,TRUE
 A3320901126225003_most_recent_fuel_purch_price,A3320901126225003,332090,Kobuk,2026-05-01,2026,5,most_recent_fuel_purch_price,0,quality_check,5.6697,NA,6,7,NA,carry_forward,NA,TRUE
 A3320901226225003_commercial_sold_to,A3320901226225003,332090,Kobuk,2026-06-01,2026,6,commercial_sold_to,14968,outlier_check,11591,11591,11591,6579,NA,raw_value,NA,TRUE
 A3320901226225003_most_recent_fuel_purch_price,A3320901226225003,332090,Kobuk,2026-06-01,2026,6,most_recent_fuel_purch_price,0,quality_check,5.6697,NA,6,8,NA,carry_forward,NA,TRUE
 A3320900127225003_commercial_sold_to,A3320900127225003,332090,Kobuk,2026-07-01,2026,7,commercial_sold_to,17160,outlier_check,11591,11591,11591,6806,NA,raw_value,NA,TRUE
 A3320900127225003_most_recent_fuel_purch_price,A3320900127225003,332090,Kobuk,2026-07-01,2026,7,most_recent_fuel_purch_price,0,quality_check,5.6697,NA,6,7,NA,carry_forward,NA,TRUE
-A3320900227225003_commercial_sold_to,A3320900227225003,332090,Kobuk,2026-08-01,2026,8,commercial_sold_to,15857,outlier_check,11591,11591,11591,6975,NA,NA,NA,FALSE
+A3320900227225003_commercial_sold_to,A3320900227225003,332090,Kobuk,2026-08-01,2026,8,commercial_sold_to,15857,outlier_check,11591,11591,11591,6975,NA,raw_value,NA,TRUE
 A3320900227225003_most_recent_fuel_purch_price,A3320900227225003,332090,Kobuk,2026-08-01,2026,8,most_recent_fuel_purch_price,0,quality_check,5.6697,NA,6,7,NA,carry_forward,NA,TRUE
 A3321000716225003_com_facil_sold_to,A3321000716225003,332100,Kokhanok,2016-01-01,2016,1,com_facil_sold_to,16312,outlier_check,4666,5140,4737,8407,NA,raw_value,NA,TRUE
 A3321000322225003_fuel_used_gallons,A3321000322225003,332100,Kokhanok,2021-09-01,2021,9,fuel_used_gallons,8526,outlier_check,2852,3290,3188,3377,NA,raw_value,NA,TRUE
@@ -4131,7 +4131,7 @@ A3321201026225003_most_recent_fuel_purch_price,A3321201026225003,332120,Kotlik,2
 A3321201126225003_most_recent_fuel_purch_price,A3321201126225003,332120,Kotlik,2026-05-01,2026,5,most_recent_fuel_purch_price,0,quality_check,4.3286,NA,4,4,NA,carry_forward,NA,TRUE
 A3321201226225003_most_recent_fuel_purch_price,A3321201226225003,332120,Kotlik,2026-06-01,2026,6,most_recent_fuel_purch_price,0,quality_check,4.3286,NA,4,4,NA,carry_forward,NA,TRUE
 A3321200127225003_most_recent_fuel_purch_price,A3321200127225003,332120,Kotlik,2026-07-01,2026,7,most_recent_fuel_purch_price,0,quality_check,4.3286,NA,4,4,NA,carry_forward,NA,TRUE
-A3321200227225003_pce_eligible_residential_kwh,A3321200227225003,332120,Kotlik,2026-08-01,2026,8,pce_eligible_residential_kwh,7000,outlier_check,53085,61320,53085,45377,NA,NA,NA,FALSE
+A3321200227225003_pce_eligible_residential_kwh,A3321200227225003,332120,Kotlik,2026-08-01,2026,8,pce_eligible_residential_kwh,7000,outlier_check,53085,61320,53085,45377,NA,carry_forward,NA,TRUE
 A3321200227225003_most_recent_fuel_purch_price,A3321200227225003,332120,Kotlik,2026-08-01,2026,8,most_recent_fuel_purch_price,0,quality_check,4.3286,NA,4,4,NA,carry_forward,NA,TRUE
 A3321300419225003_diesel_kwh_generated,A3321300419225003,332130,Kotzebue,2018-10-01,2018,10,diesel_kwh_generated,0,outlier_check,1390976,1417295,1305405,1338936,NA,avg_preceding_proceeding,NA,TRUE
 A3321300419225003_powerhouse_consumption_kwh,A3321300419225003,332130,Kotzebue,2018-10-01,2018,10,powerhouse_consumption_kwh,0,outlier_check,35149,37160,34667,35364,NA,avg_preceding_proceeding,NA,TRUE
@@ -4168,7 +4168,7 @@ A3321300127225003_peak_consumption_kw,A3321300127225003,332130,Kotzebue,2026-07-
 A3321300227225003_pce_eligible_community_kwh,A3321300227225003,332130,Kotzebue,2026-08-01,2026,8,pce_eligible_community_kwh,0,outlier_check,156752,NA,156752,125133,NA,raw_value,NA,TRUE
 A3321300227225003_peak_consumption_kw,A3321300227225003,332130,Kotzebue,2026-08-01,2026,8,peak_consumption_kw,0,outlier_check,2885,3050,2714,2882,NA,avg_same_month_other_years,NA,TRUE
 A3321300327225003_pce_eligible_community_kwh,A3321300327225003,332130,Kotzebue,2026-09-01,2026,9,pce_eligible_community_kwh,0,outlier_check,156752,NA,156752,135012,NA,raw_value,NA,TRUE
-A3321300427225003_pce_eligible_community_kwh,A3321300427225003,332130,Kotzebue,2026-10-01,2026,10,pce_eligible_community_kwh,0,outlier_check,156752,NA,156752,133176,NA,NA,NA,FALSE
+A3321300427225003_pce_eligible_community_kwh,A3321300427225003,332130,Kotzebue,2026-10-01,2026,10,pce_eligible_community_kwh,0,outlier_check,156752,NA,156752,133176,NA,raw_value,NA,TRUE
 A3314200118225003_most_recent_fuel_purch_price,A3314200118225003,331420,Koyuk,2017-07-01,2017,7,most_recent_fuel_purch_price,0,quality_check,2.69,3,3,4,NA,carry_forward,NA,TRUE
 A3314200218225003_most_recent_fuel_purch_price,A3314200218225003,331420,Koyuk,2017-08-01,2017,8,most_recent_fuel_purch_price,0,quality_check,2.69,3,3,4,NA,carry_forward,NA,TRUE
 A3314200318225003_most_recent_fuel_purch_price,A3314200318225003,331420,Koyuk,2017-09-01,2017,9,most_recent_fuel_purch_price,0,quality_check,2.69,3,3,4,NA,carry_forward,NA,TRUE
@@ -4211,7 +4211,7 @@ A3314201223225003_fuel_used_gallons,A3314201223225003,331420,Koyuk,2023-06-01,20
 A3314200524225003_residential_customers,A3314200524225003,331420,Koyuk,2023-11-01,2023,11,residential_customers,21,outlier_check,84,84,85,89,NA,avg_preceding_proceeding,NA,TRUE
 A3314200524225003_govt_facil_customers,A3314200524225003,331420,Koyuk,2023-11-01,2023,11,govt_facil_customers,135,outlier_check,18,18,18,18,NA,avg_preceding_proceeding,NA,TRUE
 A3314200724225003_amount,A3314200724225003,331420,Koyuk,2024-01-01,2024,1,amount,33672.33,outlier_check,22818.4,23771,26782,17200,NA,raw_value,NA,TRUE
-A3314200426225003_commercial_sold_to,A3314200426225003,331420,Koyuk,2025-10-01,2025,10,commercial_sold_to,27308,outlier_check,8866,9306,8866,13397,NA,NA,NA,FALSE
+A3314200426225003_commercial_sold_to,A3314200426225003,331420,Koyuk,2025-10-01,2025,10,commercial_sold_to,27308,outlier_check,8866,9306,8866,13397,NA,raw_value,NA,TRUE
 A3314200426225003_most_recent_fuel_purch_price,A3314200426225003,331420,Koyuk,2025-10-01,2025,10,most_recent_fuel_purch_price,0,quality_check,4.1951,5,4,4,NA,carry_forward,NA,TRUE
 A3314200526225003_commercial_sold_to,A3314200526225003,331420,Koyuk,2025-11-01,2025,11,commercial_sold_to,31245,outlier_check,8866,9306,8866,13679,NA,raw_value,NA,TRUE
 A3314200526225003_most_recent_fuel_purch_price,A3314200526225003,331420,Koyuk,2025-11-01,2025,11,most_recent_fuel_purch_price,0,quality_check,4.1951,5,4,4,NA,carry_forward,NA,TRUE
@@ -4554,11 +4554,11 @@ A3314300826225003_most_recent_fuel_purch_price,A3314300826225003,331430,Lower Ka
 A3314300926225003_most_recent_fuel_purch_price,A3314300926225003,331430,Lower Kalskag,2026-03-01,2026,3,most_recent_fuel_purch_price,0,quality_check,4.2135,NA,4,4,NA,carry_forward,NA,TRUE
 A3314301026225003_most_recent_fuel_purch_price,A3314301026225003,331430,Lower Kalskag,2026-04-01,2026,4,most_recent_fuel_purch_price,0,quality_check,4.2135,NA,4,4,NA,carry_forward,NA,TRUE
 A3314301126225003_most_recent_fuel_purch_price,A3314301126225003,331430,Lower Kalskag,2026-05-01,2026,5,most_recent_fuel_purch_price,0,quality_check,4.2135,NA,4,4,NA,carry_forward,NA,TRUE
-A3314301226225003_govt_facil_sold_to,A3314301226225003,331430,Lower Kalskag,2026-06-01,2026,6,govt_facil_sold_to,13210,outlier_check,4858,6681,4858,3453,NA,annual_average,NA,TRUE
+A3314301226225003_govt_facil_sold_to,A3314301226225003,331430,Lower Kalskag,2026-06-01,2026,6,govt_facil_sold_to,13210,outlier_check,4858,6681,4858,3453,NA,raw_value,NA,TRUE
 A3314301226225003_most_recent_fuel_purch_price,A3314301226225003,331430,Lower Kalskag,2026-06-01,2026,6,most_recent_fuel_purch_price,0,quality_check,4.2135,NA,4,4,NA,carry_forward,NA,TRUE
-A3314300127225003_govt_facil_sold_to,A3314300127225003,331430,Lower Kalskag,2026-07-01,2026,7,govt_facil_sold_to,14184,outlier_check,4858,6681,4858,3067,NA,annual_average,NA,TRUE
+A3314300127225003_govt_facil_sold_to,A3314300127225003,331430,Lower Kalskag,2026-07-01,2026,7,govt_facil_sold_to,14184,outlier_check,4858,6681,4858,3067,NA,raw_value,NA,TRUE
 A3314300127225003_most_recent_fuel_purch_price,A3314300127225003,331430,Lower Kalskag,2026-07-01,2026,7,most_recent_fuel_purch_price,0,quality_check,4.2135,NA,4,4,NA,carry_forward,NA,TRUE
-A3314300227225003_govt_facil_sold_to,A3314300227225003,331430,Lower Kalskag,2026-08-01,2026,8,govt_facil_sold_to,17225,outlier_check,4858,6681,4858,3744,NA,NA,NA,FALSE
+A3314300227225003_govt_facil_sold_to,A3314300227225003,331430,Lower Kalskag,2026-08-01,2026,8,govt_facil_sold_to,17225,outlier_check,4858,6681,4858,3744,NA,raw_value,NA,TRUE
 A3314300227225003_most_recent_fuel_purch_price,A3314300227225003,331430,Lower Kalskag,2026-08-01,2026,8,most_recent_fuel_purch_price,0,quality_check,4.2135,NA,4,4,NA,carry_forward,NA,TRUE
 A3322000816225003_peak_consumption_kw,A3322000816225003,332200,Manley Hot Springs,2016-02-01,2016,2,peak_consumption_kw,0,outlier_check,73,97,74,111,NA,avg_preceding_proceeding,NA,TRUE
 A3322000523225003_fuel_cost,A3322000523225003,332200,Manley Hot Springs,2022-11-01,2022,11,fuel_cost,29670.48,outlier_check,12529.44,12907,13711,13205,NA,raw_value,NA,TRUE
@@ -4671,7 +4671,7 @@ A3314400325225003_commercial_sold_to,A3314400325225003,331440,Marshall,2024-09-0
 A3314400425225003_commercial_sold_to,A3314400425225003,331440,Marshall,2024-10-01,2024,10,commercial_sold_to,17527,outlier_check,10795,7274,8628,7835,NA,raw_value,NA,TRUE
 A3314401125225003_commercial_sold_to,A3314401125225003,331440,Marshall,2025-05-01,2025,5,commercial_sold_to,16377,outlier_check,6938,8715,6938,8222,NA,raw_value,NA,TRUE
 A3314401225225003_commercial_sold_to,A3314401225225003,331440,Marshall,2025-06-01,2025,6,commercial_sold_to,15785,outlier_check,6938,8715,9980,8085,NA,raw_value,NA,TRUE
-A3314400426225003_commercial_sold_to,A3314400426225003,331440,Marshall,2025-10-01,2025,10,commercial_sold_to,22875,outlier_check,11494,8715,11494,7835,NA,NA,NA,FALSE
+A3314400426225003_commercial_sold_to,A3314400426225003,331440,Marshall,2025-10-01,2025,10,commercial_sold_to,22875,outlier_check,11494,8715,11494,7835,NA,raw_value,NA,TRUE
 A3314400426225003_most_recent_fuel_purch_price,A3314400426225003,331440,Marshall,2025-10-01,2025,10,most_recent_fuel_purch_price,0,quality_check,3.6144,4,4,3,NA,carry_forward,NA,TRUE
 A3314400526225003_commercial_sold_to,A3314400526225003,331440,Marshall,2025-11-01,2025,11,commercial_sold_to,21900,outlier_check,11494,8715,11494,7414,NA,raw_value,NA,TRUE
 A3314400526225003_most_recent_fuel_purch_price,A3314400526225003,331440,Marshall,2025-11-01,2025,11,most_recent_fuel_purch_price,0,quality_check,3.6144,4,4,3,NA,carry_forward,NA,TRUE
@@ -4688,13 +4688,13 @@ A3314400926225003_commercial_sold_to,A3314400926225003,331440,Marshall,2026-03-0
 A3314400926225003_most_recent_fuel_purch_price,A3314400926225003,331440,Marshall,2026-03-01,2026,3,most_recent_fuel_purch_price,0,quality_check,3.6144,NA,4,3,NA,carry_forward,NA,TRUE
 A3314401026225003_commercial_sold_to,A3314401026225003,331440,Marshall,2026-04-01,2026,4,commercial_sold_to,22455,outlier_check,11494,NA,11494,8114,NA,raw_value,NA,TRUE
 A3314401026225003_most_recent_fuel_purch_price,A3314401026225003,331440,Marshall,2026-04-01,2026,4,most_recent_fuel_purch_price,0,quality_check,3.6144,NA,4,3,NA,carry_forward,NA,TRUE
-A3314401126225003_commercial_sold_to,A3314401126225003,331440,Marshall,2026-05-01,2026,5,commercial_sold_to,23427,outlier_check,11494,NA,11494,8222,NA,avg_same_month_other_years,NA,TRUE
+A3314401126225003_commercial_sold_to,A3314401126225003,331440,Marshall,2026-05-01,2026,5,commercial_sold_to,23427,outlier_check,11494,NA,11494,8222,NA,raw_value,NA,TRUE
 A3314401126225003_most_recent_fuel_purch_price,A3314401126225003,331440,Marshall,2026-05-01,2026,5,most_recent_fuel_purch_price,0,quality_check,3.6144,NA,4,3,NA,carry_forward,NA,TRUE
-A3314401226225003_commercial_sold_to,A3314401226225003,331440,Marshall,2026-06-01,2026,6,commercial_sold_to,22274,outlier_check,11494,NA,11494,8085,NA,avg_same_month_other_years,NA,TRUE
+A3314401226225003_commercial_sold_to,A3314401226225003,331440,Marshall,2026-06-01,2026,6,commercial_sold_to,22274,outlier_check,11494,NA,11494,8085,NA,raw_value,NA,TRUE
 A3314401226225003_most_recent_fuel_purch_price,A3314401226225003,331440,Marshall,2026-06-01,2026,6,most_recent_fuel_purch_price,0,quality_check,3.6144,NA,4,3,NA,carry_forward,NA,TRUE
-A3314400127225003_commercial_sold_to,A3314400127225003,331440,Marshall,2026-07-01,2026,7,commercial_sold_to,22440,outlier_check,11494,NA,11494,8788,NA,avg_same_month_other_years,NA,TRUE
+A3314400127225003_commercial_sold_to,A3314400127225003,331440,Marshall,2026-07-01,2026,7,commercial_sold_to,22440,outlier_check,11494,NA,11494,8788,NA,raw_value,NA,TRUE
 A3314400127225003_most_recent_fuel_purch_price,A3314400127225003,331440,Marshall,2026-07-01,2026,7,most_recent_fuel_purch_price,0,quality_check,3.6144,NA,4,3,NA,carry_forward,NA,TRUE
-A3314400227225003_commercial_sold_to,A3314400227225003,331440,Marshall,2026-08-01,2026,8,commercial_sold_to,20580,outlier_check,11494,NA,11494,8215,NA,NA,NA,FALSE
+A3314400227225003_commercial_sold_to,A3314400227225003,331440,Marshall,2026-08-01,2026,8,commercial_sold_to,20580,outlier_check,11494,NA,11494,8215,NA,raw_value,NA,TRUE
 A3314400227225003_most_recent_fuel_purch_price,A3314400227225003,331440,Marshall,2026-08-01,2026,8,most_recent_fuel_purch_price,0,quality_check,3.6144,NA,4,3,NA,carry_forward,NA,TRUE
 A3322200117225003_peak_consumption_kw,A3322200117225003,332220,McGrath,2016-07-01,2016,7,peak_consumption_kw,734,outlier_check,389,443,519,408,NA,raw_value,NA,TRUE
 A3322200317225003_unbilled_sold_to,A3322200317225003,332220,McGrath,2016-09-01,2016,9,unbilled_sold_to,936,outlier_check,26,274,109,139,NA,avg_preceding_proceeding,NA,TRUE
@@ -4835,7 +4835,7 @@ A3314600623225003_fuel_used_gallons,A3314600623225003,331460,Minto,2022-12-01,20
 A3314600724225003_govt_facil_sold_to,A3314600724225003,331460,Minto,2024-01-01,2024,1,govt_facil_sold_to,32869,outlier_check,19487,8392,20960,11156,NA,raw_value,NA,TRUE
 A3314600724225003_fuel_cost,A3314600724225003,331460,Minto,2024-01-01,2024,1,fuel_cost,35407.03,outlier_check,-5554.96,19122,12268,14157,NA,raw_value,NA,TRUE
 A3314600625225003_govt_facil_sold_to,A3314600625225003,331460,Minto,2024-12-01,2024,12,govt_facil_sold_to,78961,outlier_check,1818,8392,12254,11260,NA,raw_value,NA,TRUE
-A3314600426225003_commercial_sold_to,A3314600426225003,331460,Minto,2025-10-01,2025,10,commercial_sold_to,13980,outlier_check,0,0,0,706,NA,NA,NA,FALSE
+A3314600426225003_commercial_sold_to,A3314600426225003,331460,Minto,2025-10-01,2025,10,commercial_sold_to,13980,outlier_check,0,0,0,706,NA,raw_value,NA,TRUE
 A3314600426225003_most_recent_fuel_purch_price,A3314600426225003,331460,Minto,2025-10-01,2025,10,most_recent_fuel_purch_price,0,quality_check,2.8532,3,3,3,NA,carry_forward,NA,TRUE
 A3314600526225003_powerhouse_consumption_kwh,A3314600526225003,331460,Minto,2025-11-01,2025,11,powerhouse_consumption_kwh,5329,outlier_check,3820,1655,3820,710,NA,raw_value,NA,TRUE
 A3314600526225003_commercial_sold_to,A3314600526225003,331460,Minto,2025-11-01,2025,11,commercial_sold_to,26128,outlier_check,0,0,0,662,NA,raw_value,NA,TRUE
@@ -4858,13 +4858,13 @@ A3314600926225003_govt_facil_sold_to,A3314600926225003,331460,Minto,2026-03-01,2
 A3314600926225003_most_recent_fuel_purch_price,A3314600926225003,331460,Minto,2026-03-01,2026,3,most_recent_fuel_purch_price,0,quality_check,2.8532,NA,3,3,NA,carry_forward,NA,TRUE
 A3314601026225003_commercial_sold_to,A3314601026225003,331460,Minto,2026-04-01,2026,4,commercial_sold_to,15622,outlier_check,0,NA,0,0,NA,raw_value,NA,TRUE
 A3314601026225003_most_recent_fuel_purch_price,A3314601026225003,331460,Minto,2026-04-01,2026,4,most_recent_fuel_purch_price,0,quality_check,2.8532,NA,3,3,NA,carry_forward,NA,TRUE
-A3314601126225003_commercial_sold_to,A3314601126225003,331460,Minto,2026-05-01,2026,5,commercial_sold_to,14413,outlier_check,0,NA,0,0,NA,NA,NA,FALSE
+A3314601126225003_commercial_sold_to,A3314601126225003,331460,Minto,2026-05-01,2026,5,commercial_sold_to,14413,outlier_check,0,NA,0,0,NA,raw_value,NA,TRUE
 A3314601126225003_most_recent_fuel_purch_price,A3314601126225003,331460,Minto,2026-05-01,2026,5,most_recent_fuel_purch_price,0,quality_check,2.8532,NA,3,3,NA,carry_forward,NA,TRUE
 A3314601226225003_commercial_sold_to,A3314601226225003,331460,Minto,2026-06-01,2026,6,commercial_sold_to,14213,outlier_check,0,NA,0,0,NA,raw_value,NA,TRUE
 A3314601226225003_most_recent_fuel_purch_price,A3314601226225003,331460,Minto,2026-06-01,2026,6,most_recent_fuel_purch_price,0,quality_check,2.8532,NA,3,3,NA,carry_forward,NA,TRUE
 A3314600127225003_commercial_sold_to,A3314600127225003,331460,Minto,2026-07-01,2026,7,commercial_sold_to,15440,outlier_check,0,NA,0,746,NA,raw_value,NA,TRUE
 A3314600127225003_most_recent_fuel_purch_price,A3314600127225003,331460,Minto,2026-07-01,2026,7,most_recent_fuel_purch_price,0,quality_check,2.8532,NA,3,3,NA,carry_forward,NA,TRUE
-A3314600227225003_commercial_sold_to,A3314600227225003,331460,Minto,2026-08-01,2026,8,commercial_sold_to,16081,outlier_check,0,NA,0,708,NA,NA,NA,FALSE
+A3314600227225003_commercial_sold_to,A3314600227225003,331460,Minto,2026-08-01,2026,8,commercial_sold_to,16081,outlier_check,0,NA,0,708,NA,raw_value,NA,TRUE
 A3314600227225003_most_recent_fuel_purch_price,A3314600227225003,331460,Minto,2026-08-01,2026,8,most_recent_fuel_purch_price,0,quality_check,2.8532,NA,3,3,NA,carry_forward,NA,TRUE
 A3314700116225003_fuel_used_gallons,A3314700116225003,331470,Mountain Village,2015-07-01,2015,7,fuel_used_gallons,14270,outlier_check,NA,5913,NA,0,NA,raw_value,NA,TRUE
 A3314700116225003_diesel_kwh_generated,A3314700116225003,331470,Mountain Village,2015-07-01,2015,7,diesel_kwh_generated,184820,outlier_check,NA,NA,NA,0,NA,raw_value,NA,TRUE
@@ -4964,7 +4964,7 @@ A3314700519225003_fuel_used_gallons,A3314700519225003,331470,Mountain Village,20
 A3314700519225003_diesel_kwh_generated,A3314700519225003,331470,Mountain Village,2018-11-01,2018,11,diesel_kwh_generated,238739,outlier_check,NA,NA,NA,0,NA,raw_value,NA,TRUE
 A3314700619225003_fuel_used_gallons,A3314700619225003,331470,Mountain Village,2018-12-01,2018,12,fuel_used_gallons,23215,outlier_check,5913,NA,5913,2195,NA,raw_value,NA,TRUE
 A3314700619225003_diesel_kwh_generated,A3314700619225003,331470,Mountain Village,2018-12-01,2018,12,diesel_kwh_generated,272205,outlier_check,NA,NA,NA,0,NA,raw_value,NA,TRUE
-A3314700619225003_fuel_cost,A3314700619225003,331470,Mountain Village,2018-12-01,2018,12,fuel_cost,74431.93,outlier_check,53739.12,47014,56298,20002,NA,NA,NA,FALSE
+A3314700619225003_fuel_cost,A3314700619225003,331470,Mountain Village,2018-12-01,2018,12,fuel_cost,74431.93,outlier_check,53739.12,47014,56298,20002,NA,raw_value,NA,TRUE
 A3314700719225003_fuel_used_gallons,A3314700719225003,331470,Mountain Village,2019-01-01,2019,1,fuel_used_gallons,18357,outlier_check,5913,NA,5913,0,NA,raw_value,NA,TRUE
 A3314700719225003_diesel_kwh_generated,A3314700719225003,331470,Mountain Village,2019-01-01,2019,1,diesel_kwh_generated,267124,outlier_check,NA,NA,NA,0,NA,raw_value,NA,TRUE
 A3314700819225003_fuel_used_gallons,A3314700819225003,331470,Mountain Village,2019-02-01,2019,2,fuel_used_gallons,16496,outlier_check,5913,NA,5913,0,NA,raw_value,NA,TRUE
@@ -5562,11 +5562,11 @@ A3314800924225003_powerhouse_consumption_kwh,A3314800924225003,331480,New Stuyah
 A3314800225225003_powerhouse_consumption_kwh,A3314800225225003,331480,New Stuyahok,2024-08-01,2024,8,powerhouse_consumption_kwh,7738,outlier_check,7159,5844,7159,3340,NA,raw_value,NA,TRUE
 A3314800325225003_powerhouse_consumption_kwh,A3314800325225003,331480,New Stuyahok,2024-09-01,2024,9,powerhouse_consumption_kwh,7730,outlier_check,7159,5844,7159,3169,NA,raw_value,NA,TRUE
 A3314800425225003_powerhouse_consumption_kwh,A3314800425225003,331480,New Stuyahok,2024-10-01,2024,10,powerhouse_consumption_kwh,7534,outlier_check,7159,5844,7190,3502,NA,raw_value,NA,TRUE
-A3314800426225003_commercial_sold_to,A3314800426225003,331480,New Stuyahok,2025-10-01,2025,10,commercial_sold_to,15078,outlier_check,3465,3721,3465,6028,NA,NA,NA,FALSE
+A3314800426225003_commercial_sold_to,A3314800426225003,331480,New Stuyahok,2025-10-01,2025,10,commercial_sold_to,15078,outlier_check,3465,3721,3465,6028,NA,raw_value,NA,TRUE
 A3314800426225003_most_recent_fuel_purch_price,A3314800426225003,331480,New Stuyahok,2025-10-01,2025,10,most_recent_fuel_purch_price,0,quality_check,4.7911,5,5,4,NA,carry_forward,NA,TRUE
-A3314800526225003_commercial_sold_to,A3314800526225003,331480,New Stuyahok,2025-11-01,2025,11,commercial_sold_to,-5399,outlier_check,3465,3721,3465,6004,NA,avg_preceding_proceeding,NA,TRUE
+A3314800526225003_commercial_sold_to,A3314800526225003,331480,New Stuyahok,2025-11-01,2025,11,commercial_sold_to,-5399,outlier_check,3465,3721,3465,6004,24000,manual_override,Average zero value and large outlier,TRUE
 A3314800526225003_most_recent_fuel_purch_price,A3314800526225003,331480,New Stuyahok,2025-11-01,2025,11,most_recent_fuel_purch_price,0,quality_check,4.7911,5,5,4,NA,carry_forward,NA,TRUE
-A3314800626225003_commercial_sold_to,A3314800626225003,331480,New Stuyahok,2025-12-01,2025,12,commercial_sold_to,47865,outlier_check,3465,3721,3465,6361,NA,raw_value,NA,TRUE
+A3314800626225003_commercial_sold_to,A3314800626225003,331480,New Stuyahok,2025-12-01,2025,12,commercial_sold_to,47865,outlier_check,3465,3721,3465,6361,24000,manual_override,Average zero value and large outlier,TRUE
 A3314800626225003_most_recent_fuel_purch_price,A3314800626225003,331480,New Stuyahok,2025-12-01,2025,12,most_recent_fuel_purch_price,0,quality_check,4.7911,5,5,4,NA,carry_forward,NA,TRUE
 A3314800726225003_commercial_sold_to,A3314800726225003,331480,New Stuyahok,2026-01-01,2026,1,commercial_sold_to,26393,outlier_check,3465,NA,3465,6400,NA,raw_value,NA,TRUE
 A3314800726225003_most_recent_fuel_purch_price,A3314800726225003,331480,New Stuyahok,2026-01-01,2026,1,most_recent_fuel_purch_price,0,quality_check,4.7911,NA,5,4,NA,carry_forward,NA,TRUE
@@ -5576,13 +5576,13 @@ A3314800926225003_commercial_sold_to,A3314800926225003,331480,New Stuyahok,2026-
 A3314800926225003_most_recent_fuel_purch_price,A3314800926225003,331480,New Stuyahok,2026-03-01,2026,3,most_recent_fuel_purch_price,0,quality_check,4.7911,NA,5,4,NA,carry_forward,NA,TRUE
 A3314801026225003_commercial_sold_to,A3314801026225003,331480,New Stuyahok,2026-04-01,2026,4,commercial_sold_to,23202,outlier_check,3465,NA,3465,6633,NA,raw_value,NA,TRUE
 A3314801026225003_most_recent_fuel_purch_price,A3314801026225003,331480,New Stuyahok,2026-04-01,2026,4,most_recent_fuel_purch_price,0,quality_check,4.7911,NA,5,4,NA,carry_forward,NA,TRUE
-A3314801126225003_commercial_sold_to,A3314801126225003,331480,New Stuyahok,2026-05-01,2026,5,commercial_sold_to,23319,outlier_check,3465,NA,3465,6584,NA,avg_same_month_other_years,NA,TRUE
+A3314801126225003_commercial_sold_to,A3314801126225003,331480,New Stuyahok,2026-05-01,2026,5,commercial_sold_to,23319,outlier_check,3465,NA,3465,6584,NA,raw_value,NA,TRUE
 A3314801126225003_most_recent_fuel_purch_price,A3314801126225003,331480,New Stuyahok,2026-05-01,2026,5,most_recent_fuel_purch_price,0,quality_check,4.7911,NA,5,4,NA,carry_forward,NA,TRUE
 A3314801226225003_commercial_sold_to,A3314801226225003,331480,New Stuyahok,2026-06-01,2026,6,commercial_sold_to,22155,outlier_check,3465,NA,3465,6694,NA,raw_value,NA,TRUE
 A3314801226225003_most_recent_fuel_purch_price,A3314801226225003,331480,New Stuyahok,2026-06-01,2026,6,most_recent_fuel_purch_price,0,quality_check,4.7911,NA,5,4,NA,carry_forward,NA,TRUE
 A3314800127225003_commercial_sold_to,A3314800127225003,331480,New Stuyahok,2026-07-01,2026,7,commercial_sold_to,21846,outlier_check,3465,NA,3465,6992,NA,raw_value,NA,TRUE
 A3314800127225003_most_recent_fuel_purch_price,A3314800127225003,331480,New Stuyahok,2026-07-01,2026,7,most_recent_fuel_purch_price,0,quality_check,4.7911,NA,5,4,NA,carry_forward,NA,TRUE
-A3314800227225003_commercial_sold_to,A3314800227225003,331480,New Stuyahok,2026-08-01,2026,8,commercial_sold_to,21161,outlier_check,3465,NA,3465,6449,NA,NA,NA,FALSE
+A3314800227225003_commercial_sold_to,A3314800227225003,331480,New Stuyahok,2026-08-01,2026,8,commercial_sold_to,21161,outlier_check,3465,NA,3465,6449,NA,raw_value,NA,TRUE
 A3314800227225003_most_recent_fuel_purch_price,A3314800227225003,331480,New Stuyahok,2026-08-01,2026,8,most_recent_fuel_purch_price,0,quality_check,4.7911,NA,5,4,NA,carry_forward,NA,TRUE
 A3328700716225003_govt_facil_sold_to,A3328700716225003,332870,Newtok,2016-01-01,2016,1,govt_facil_sold_to,1132,outlier_check,489,313,592,307,NA,raw_value,NA,TRUE
 A3328700916225003_unbilled_sold_to,A3328700916225003,332870,Newtok,2016-03-01,2016,3,unbilled_sold_to,1505,outlier_check,1000,686,987,137,NA,raw_value,NA,TRUE
@@ -5787,7 +5787,7 @@ A3314900826225003_most_recent_fuel_purch_price,A3314900826225003,331490,Nightmut
 A3314900926225003_most_recent_fuel_purch_price,A3314900926225003,331490,Nightmute,2026-03-01,2026,3,most_recent_fuel_purch_price,0,quality_check,4.1904,NA,4,4,NA,carry_forward,NA,TRUE
 A3314901026225003_commercial_sold_to,A3314901026225003,331490,Nightmute,2026-04-01,2026,4,commercial_sold_to,18579,outlier_check,5789,4943,5789,3281,NA,raw_value,NA,TRUE
 A3314901026225003_most_recent_fuel_purch_price,A3314901026225003,331490,Nightmute,2026-04-01,2026,4,most_recent_fuel_purch_price,0,quality_check,4.1904,NA,4,4,NA,carry_forward,NA,TRUE
-A3314901126225003_commercial_sold_to,A3314901126225003,331490,Nightmute,2026-05-01,2026,5,commercial_sold_to,8608,outlier_check,5789,4943,5789,2972,NA,NA,NA,FALSE
+A3314901126225003_commercial_sold_to,A3314901126225003,331490,Nightmute,2026-05-01,2026,5,commercial_sold_to,8608,outlier_check,5789,4943,5789,2972,NA,raw_value,NA,TRUE
 A3314901126225003_most_recent_fuel_purch_price,A3314901126225003,331490,Nightmute,2026-05-01,2026,5,most_recent_fuel_purch_price,0,quality_check,4.1904,NA,4,4,NA,carry_forward,NA,TRUE
 A3314901226225003_commercial_sold_to,A3314901226225003,331490,Nightmute,2026-06-01,2026,6,commercial_sold_to,9354,outlier_check,5789,4943,5789,2998,NA,raw_value,NA,TRUE
 A3314901226225003_most_recent_fuel_purch_price,A3314901226225003,331490,Nightmute,2026-06-01,2026,6,most_recent_fuel_purch_price,0,quality_check,4.1904,NA,4,4,NA,carry_forward,NA,TRUE
@@ -5798,13 +5798,13 @@ A3323300318225003_powerhouse_consumption_kwh,A3323300318225003,332330,Nikolai,20
 A3323300719225003_fuel_used_gallons,A3323300719225003,332330,Nikolai,2019-01-01,2019,1,fuel_used_gallons,7597,outlier_check,4056,3653,3746,3580,NA,raw_value,NA,TRUE
 A3323300719225003_residential_sold_to,A3323300719225003,332330,Nikolai,2019-01-01,2019,1,residential_sold_to,27661,outlier_check,14297,12148,12347,13729,NA,raw_value,NA,TRUE
 A3323300220225003_commercial_sold_to,A3323300220225003,332330,Nikolai,2019-08-01,2019,8,commercial_sold_to,26314,outlier_check,17023,13383,13108,10069,NA,raw_value,NA,TRUE
-A3323300520225003_fuel_used_gallons,A3323300520225003,332330,Nikolai,2019-11-01,2019,11,fuel_used_gallons,6396,outlier_check,2997,3653,4328,3713,NA,NA,NA,FALSE
+A3323300520225003_fuel_used_gallons,A3323300520225003,332330,Nikolai,2019-11-01,2019,11,fuel_used_gallons,6396,outlier_check,2997,3653,4328,3713,NA,raw_value,NA,TRUE
 A3323300520225003_residential_sold_to,A3323300520225003,332330,Nikolai,2019-11-01,2019,11,residential_sold_to,23612,outlier_check,9181,12148,10624,13801,NA,raw_value,NA,TRUE
 A3323300521225003_fuel_used_gallons,A3323300521225003,332330,Nikolai,2020-11-01,2020,11,fuel_used_gallons,8000,outlier_check,2956,3049,3191,3713,NA,raw_value,NA,TRUE
 A3323300521225003_residential_sold_to,A3323300521225003,332330,Nikolai,2020-11-01,2020,11,residential_sold_to,35853,outlier_check,14097,12947,12998,13801,NA,raw_value,NA,TRUE
 A3323301021225003_fuel_used_gallons,A3323301021225003,332330,Nikolai,2021-04-01,2021,4,fuel_used_gallons,6644,outlier_check,4256,3711,3751,3481,NA,raw_value,NA,TRUE
 A3323301021225003_residential_sold_to,A3323301021225003,332330,Nikolai,2021-04-01,2021,4,residential_sold_to,28337,outlier_check,17641,14010,14695,12786,NA,raw_value,NA,TRUE
-A3323301021225003_govt_facil_sold_to,A3323301021225003,332330,Nikolai,2021-04-01,2021,4,govt_facil_sold_to,8954,outlier_check,1049,1752,2060,2377,NA,NA,NA,FALSE
+A3323301021225003_govt_facil_sold_to,A3323301021225003,332330,Nikolai,2021-04-01,2021,4,govt_facil_sold_to,8954,outlier_check,1049,1752,2060,2377,NA,raw_value,NA,TRUE
 A3323300122225003_fuel_used_gallons,A3323300122225003,332330,Nikolai,2021-07-01,2021,7,fuel_used_gallons,9079,outlier_check,3246,3711,3246,3069,NA,raw_value,NA,TRUE
 A3323300122225003_powerhouse_consumption_kwh,A3323300122225003,332330,Nikolai,2021-07-01,2021,7,powerhouse_consumption_kwh,5872,outlier_check,0,840,1276,1017,NA,raw_value,NA,TRUE
 A3323300222225003_fuel_used_gallons,A3323300222225003,332330,Nikolai,2021-08-01,2021,8,fuel_used_gallons,8457,outlier_check,3246,3711,3246,3014,NA,raw_value,NA,TRUE
@@ -5929,7 +5929,7 @@ A3315001124225003_solar_kwh_generated,A3315001124225003,331500,Noatak,2024-05-01
 A3315001224225003_solar_kwh_generated,A3315001224225003,331500,Noatak,2024-06-01,2024,6,solar_kwh_generated,36308,outlier_check,9656,4408,9656,NA,NA,raw_value,NA,TRUE
 A3315001125225003_solar_kwh_generated,A3315001125225003,331500,Noatak,2025-05-01,2025,5,solar_kwh_generated,17578,outlier_check,9656,2524,9656,NA,NA,raw_value,NA,TRUE
 A3315000226225003_powerhouse_consumption_kwh,A3315000226225003,331500,Noatak,2025-08-01,2025,8,powerhouse_consumption_kwh,10100,outlier_check,9593,6599,9023,4448,NA,raw_value,NA,TRUE
-A3315000426225003_commercial_sold_to,A3315000426225003,331500,Noatak,2025-10-01,2025,10,commercial_sold_to,18350,outlier_check,10922,11161,10922,11115,NA,NA,NA,FALSE
+A3315000426225003_commercial_sold_to,A3315000426225003,331500,Noatak,2025-10-01,2025,10,commercial_sold_to,18350,outlier_check,10922,11161,10922,11115,NA,raw_value,NA,TRUE
 A3315000426225003_most_recent_fuel_purch_price,A3315000426225003,331500,Noatak,2025-10-01,2025,10,most_recent_fuel_purch_price,0,quality_check,11.729,11,12,8,NA,carry_forward,NA,TRUE
 A3315000526225003_commercial_sold_to,A3315000526225003,331500,Noatak,2025-11-01,2025,11,commercial_sold_to,20925,outlier_check,10922,11161,10922,10932,NA,raw_value,NA,TRUE
 A3315000526225003_most_recent_fuel_purch_price,A3315000526225003,331500,Noatak,2025-11-01,2025,11,most_recent_fuel_purch_price,0,quality_check,11.729,11,12,8,NA,carry_forward,NA,TRUE
@@ -5950,13 +5950,13 @@ A3315000926225003_most_recent_fuel_purch_price,A3315000926225003,331500,Noatak,2
 A3315001026225003_pce_eligible_community_kwh,A3315001026225003,331500,Noatak,2026-04-01,2026,4,pce_eligible_community_kwh,7350,outlier_check,6959,5766,6943,4224,NA,raw_value,NA,TRUE
 A3315001026225003_commercial_sold_to,A3315001026225003,331500,Noatak,2026-04-01,2026,4,commercial_sold_to,20731,outlier_check,10922,NA,10922,10766,NA,raw_value,NA,TRUE
 A3315001026225003_most_recent_fuel_purch_price,A3315001026225003,331500,Noatak,2026-04-01,2026,4,most_recent_fuel_purch_price,0,quality_check,11.729,NA,12,8,NA,carry_forward,NA,TRUE
-A3315001126225003_commercial_sold_to,A3315001126225003,331500,Noatak,2026-05-01,2026,5,commercial_sold_to,18514,outlier_check,10922,NA,10922,10097,NA,avg_same_month_other_years,NA,TRUE
+A3315001126225003_commercial_sold_to,A3315001126225003,331500,Noatak,2026-05-01,2026,5,commercial_sold_to,18514,outlier_check,10922,NA,10922,10097,NA,raw_value,NA,TRUE
 A3315001126225003_most_recent_fuel_purch_price,A3315001126225003,331500,Noatak,2026-05-01,2026,5,most_recent_fuel_purch_price,0,quality_check,11.729,NA,12,8,NA,carry_forward,NA,TRUE
 A3315001226225003_commercial_sold_to,A3315001226225003,331500,Noatak,2026-06-01,2026,6,commercial_sold_to,17893,outlier_check,10922,NA,10922,10462,NA,raw_value,NA,TRUE
 A3315001226225003_most_recent_fuel_purch_price,A3315001226225003,331500,Noatak,2026-06-01,2026,6,most_recent_fuel_purch_price,0,quality_check,11.729,NA,12,8,NA,carry_forward,NA,TRUE
 A3315000127225003_commercial_sold_to,A3315000127225003,331500,Noatak,2026-07-01,2026,7,commercial_sold_to,18914,outlier_check,10922,NA,10922,11182,NA,raw_value,NA,TRUE
 A3315000127225003_most_recent_fuel_purch_price,A3315000127225003,331500,Noatak,2026-07-01,2026,7,most_recent_fuel_purch_price,0,quality_check,11.729,NA,12,8,NA,carry_forward,NA,TRUE
-A3315000227225003_commercial_sold_to,A3315000227225003,331500,Noatak,2026-08-01,2026,8,commercial_sold_to,18292,outlier_check,10922,NA,10922,10916,NA,NA,NA,FALSE
+A3315000227225003_commercial_sold_to,A3315000227225003,331500,Noatak,2026-08-01,2026,8,commercial_sold_to,18292,outlier_check,10922,NA,10922,10916,NA,raw_value,NA,TRUE
 A3315000227225003_most_recent_fuel_purch_price,A3315000227225003,331500,Noatak,2026-08-01,2026,8,most_recent_fuel_purch_price,0,quality_check,11.729,NA,12,8,NA,carry_forward,NA,TRUE
 A3323400121225003_powerhouse_consumption_kwh,A3323400121225003,332340,Nome,2020-07-01,2020,7,powerhouse_consumption_kwh,195374,outlier_check,100779,105724,99923,110053,NA,raw_value,NA,TRUE
 A3323400324225003_peak_consumption_kw,A3323400324225003,332340,Nome,2023-09-01,2023,9,peak_consumption_kw,8169,outlier_check,3629,4328,3934,3956,NA,avg_preceding_proceeding,NA,TRUE
@@ -6126,7 +6126,7 @@ A3315200626225003_most_recent_fuel_purch_price,A3315200626225003,331520,Nulato,2
 A3315200726225003_commercial_sold_to,A3315200726225003,331520,Nulato,2026-01-01,2026,1,commercial_sold_to,11763,outlier_check,8948,7430,9398,0,NA,raw_value,NA,TRUE
 A3315200726225003_most_recent_fuel_purch_price,A3315200726225003,331520,Nulato,2026-01-01,2026,1,most_recent_fuel_purch_price,0,quality_check,3.7986,NA,4,3,NA,carry_forward,NA,TRUE
 A3315200826225003_most_recent_fuel_purch_price,A3315200826225003,331520,Nulato,2026-02-01,2026,2,most_recent_fuel_purch_price,0,quality_check,3.7986,NA,4,3,NA,carry_forward,NA,TRUE
-A3315200926225003_pce_eligible_residential_kwh,A3315200926225003,331520,Nulato,2026-03-01,2026,3,pce_eligible_residential_kwh,49382,outlier_check,42498,37665,40322,35863,NA,NA,NA,FALSE
+A3315200926225003_pce_eligible_residential_kwh,A3315200926225003,331520,Nulato,2026-03-01,2026,3,pce_eligible_residential_kwh,49382,outlier_check,42498,37665,40322,35863,NA,raw_value,NA,TRUE
 A3315200926225003_commercial_sold_to,A3315200926225003,331520,Nulato,2026-03-01,2026,3,commercial_sold_to,11849,outlier_check,9849,7430,9554,0,NA,raw_value,NA,TRUE
 A3315200926225003_most_recent_fuel_purch_price,A3315200926225003,331520,Nulato,2026-03-01,2026,3,most_recent_fuel_purch_price,0,quality_check,3.7986,NA,4,3,NA,carry_forward,NA,TRUE
 A3315201026225003_most_recent_fuel_purch_price,A3315201026225003,331520,Nulato,2026-04-01,2026,4,most_recent_fuel_purch_price,0,quality_check,3.7986,NA,4,3,NA,carry_forward,NA,TRUE
@@ -6300,7 +6300,7 @@ A3315400623225003_fuel_used_gallons,A3315400623225003,331540,Old Harbor,2022-12-
 A3315400823225003_fuel_used_gallons,A3315400823225003,331540,Old Harbor,2023-02-01,2023,2,fuel_used_gallons,195,outlier_check,5080,4899,4805,4861,NA,avg_preceding_proceeding,NA,TRUE
 A3315401223225003_fuel_used_gallons,A3315401223225003,331540,Old Harbor,2023-06-01,2023,6,fuel_used_gallons,0,outlier_check,5088,4899,5182,4309,NA,avg_preceding_proceeding,NA,TRUE
 A3315400625225003_fuel_cost,A3315400625225003,331540,Old Harbor,2024-12-01,2024,12,fuel_cost,35002.34,outlier_check,16100.27,18123,17156,8917,NA,avg_preceding_proceeding,NA,TRUE
-A3315400426225003_commercial_sold_to,A3315400426225003,331540,Old Harbor,2025-10-01,2025,10,commercial_sold_to,13500,outlier_check,0,1681,4774,577,NA,NA,NA,FALSE
+A3315400426225003_commercial_sold_to,A3315400426225003,331540,Old Harbor,2025-10-01,2025,10,commercial_sold_to,13500,outlier_check,0,1681,4774,577,NA,raw_value,NA,TRUE
 A3315400426225003_most_recent_fuel_purch_price,A3315400426225003,331540,Old Harbor,2025-10-01,2025,10,most_recent_fuel_purch_price,0,quality_check,3.683,4,4,4,NA,carry_forward,NA,TRUE
 A3315400526225003_most_recent_fuel_purch_price,A3315400526225003,331540,Old Harbor,2025-11-01,2025,11,most_recent_fuel_purch_price,0,quality_check,3.683,4,4,4,NA,carry_forward,NA,TRUE
 A3315400626225003_fuel_used_gallons,A3315400626225003,331540,Old Harbor,2025-12-01,2025,12,fuel_used_gallons,7076,outlier_check,6441,4321,6210,4536,NA,raw_value,NA,TRUE
@@ -6310,13 +6310,13 @@ A3315400726225003_most_recent_fuel_purch_price,A3315400726225003,331540,Old Harb
 A3315400826225003_most_recent_fuel_purch_price,A3315400826225003,331540,Old Harbor,2026-02-01,2026,2,most_recent_fuel_purch_price,0,quality_check,3.683,NA,4,4,NA,carry_forward,NA,TRUE
 A3315400926225003_most_recent_fuel_purch_price,A3315400926225003,331540,Old Harbor,2026-03-01,2026,3,most_recent_fuel_purch_price,0,quality_check,3.683,NA,4,4,NA,carry_forward,NA,TRUE
 A3315401026225003_most_recent_fuel_purch_price,A3315401026225003,331540,Old Harbor,2026-04-01,2026,4,most_recent_fuel_purch_price,0,quality_check,3.683,NA,4,4,NA,carry_forward,NA,TRUE
-A3315401126225003_commercial_sold_to,A3315401126225003,331540,Old Harbor,2026-05-01,2026,5,commercial_sold_to,11853,outlier_check,8885,9232,8885,0,NA,NA,NA,FALSE
+A3315401126225003_commercial_sold_to,A3315401126225003,331540,Old Harbor,2026-05-01,2026,5,commercial_sold_to,11853,outlier_check,8885,9232,8885,0,NA,raw_value,NA,TRUE
 A3315401126225003_most_recent_fuel_purch_price,A3315401126225003,331540,Old Harbor,2026-05-01,2026,5,most_recent_fuel_purch_price,0,quality_check,3.683,NA,4,4,NA,carry_forward,NA,TRUE
 A3315401226225003_commercial_sold_to,A3315401226225003,331540,Old Harbor,2026-06-01,2026,6,commercial_sold_to,13053,outlier_check,8885,9232,8885,0,NA,raw_value,NA,TRUE
 A3315401226225003_most_recent_fuel_purch_price,A3315401226225003,331540,Old Harbor,2026-06-01,2026,6,most_recent_fuel_purch_price,0,quality_check,3.683,NA,4,4,NA,carry_forward,NA,TRUE
 A3315400127225003_commercial_sold_to,A3315400127225003,331540,Old Harbor,2026-07-01,2026,7,commercial_sold_to,13923,outlier_check,8885,9232,8885,0,NA,raw_value,NA,TRUE
 A3315400127225003_most_recent_fuel_purch_price,A3315400127225003,331540,Old Harbor,2026-07-01,2026,7,most_recent_fuel_purch_price,0,quality_check,3.683,NA,4,4,NA,carry_forward,NA,TRUE
-A3315400227225003_commercial_sold_to,A3315400227225003,331540,Old Harbor,2026-08-01,2026,8,commercial_sold_to,13320,outlier_check,8885,9232,8885,0,NA,NA,NA,FALSE
+A3315400227225003_commercial_sold_to,A3315400227225003,331540,Old Harbor,2026-08-01,2026,8,commercial_sold_to,13320,outlier_check,8885,9232,8885,0,NA,raw_value,NA,TRUE
 A3315400227225003_most_recent_fuel_purch_price,A3315400227225003,331540,Old Harbor,2026-08-01,2026,8,most_recent_fuel_purch_price,0,quality_check,3.683,NA,4,4,NA,carry_forward,NA,TRUE
 A3324400819225003_govt_facil_sold_to,A3324400819225003,332440,Ouzinkie,2019-02-01,2019,2,govt_facil_sold_to,2025,outlier_check,926,781,1192,1074,NA,raw_value,NA,TRUE
 A3324401223225003_residential_rate,A3324401223225003,332440,Ouzinkie,2023-06-01,2023,6,residential_rate,9.99,quality_check,0.9999,1,1,0,NA,carry_forward,NA,TRUE
@@ -6559,7 +6559,7 @@ A3315501026225003_most_recent_fuel_purch_price,A3315501026225003,331550,Pilot St
 A3315501126225003_most_recent_fuel_purch_price,A3315501126225003,331550,Pilot Station,2026-05-01,2026,5,most_recent_fuel_purch_price,0,quality_check,3.6525,NA,4,3,NA,carry_forward,NA,TRUE
 A3315501226225003_most_recent_fuel_purch_price,A3315501226225003,331550,Pilot Station,2026-06-01,2026,6,most_recent_fuel_purch_price,0,quality_check,3.6525,NA,4,3,NA,carry_forward,NA,TRUE
 A3315500127225003_most_recent_fuel_purch_price,A3315500127225003,331550,Pilot Station,2026-07-01,2026,7,most_recent_fuel_purch_price,0,quality_check,3.6525,NA,4,3,NA,carry_forward,NA,TRUE
-A3315500227225003_powerhouse_consumption_kwh,A3315500227225003,331550,Pilot Station,2026-08-01,2026,8,powerhouse_consumption_kwh,7635,outlier_check,4342,3844,4342,3082,NA,NA,NA,FALSE
+A3315500227225003_powerhouse_consumption_kwh,A3315500227225003,331550,Pilot Station,2026-08-01,2026,8,powerhouse_consumption_kwh,7635,outlier_check,4342,3844,4342,3082,NA,raw_value,NA,TRUE
 A3315500227225003_most_recent_fuel_purch_price,A3315500227225003,331550,Pilot Station,2026-08-01,2026,8,most_recent_fuel_purch_price,0,quality_check,3.6525,NA,4,3,NA,carry_forward,NA,TRUE
 A3315600516225003_most_recent_fuel_purch_price,A3315600516225003,331560,Pitkas Point,2015-11-01,2015,11,most_recent_fuel_purch_price,0,quality_check,NA,NA,NA,3,NA,carry_forward,NA,TRUE
 A3315600616225003_most_recent_fuel_purch_price,A3315600616225003,331560,Pitkas Point,2015-12-01,2015,12,most_recent_fuel_purch_price,0,quality_check,NA,NA,NA,3,NA,carry_forward,NA,TRUE
@@ -6963,7 +6963,7 @@ A3315800823225003_fuel_used_gallons,A3315800823225003,331580,Russian Mission,202
 A3315801223225003_fuel_used_gallons,A3315801223225003,331580,Russian Mission,2023-06-01,2023,6,fuel_used_gallons,0,outlier_check,6338,6312,6198,5016,NA,avg_preceding_proceeding,NA,TRUE
 A3315800725225003_pce_eligible_residential_kwh,A3315800725225003,331580,Russian Mission,2025-01-01,2025,1,pce_eligible_residential_kwh,41148,outlier_check,33811,33146,33294,33053,NA,raw_value,NA,TRUE
 A3315800725225003_residential_sold_to,A3315800725225003,331580,Russian Mission,2025-01-01,2025,1,residential_sold_to,48929,outlier_check,35200,33935,34648,38754,NA,raw_value,NA,TRUE
-A3315800426225003_commercial_sold_to,A3315800426225003,331580,Russian Mission,2025-10-01,2025,10,commercial_sold_to,7491,outlier_check,3555,2758,3555,2863,NA,NA,NA,FALSE
+A3315800426225003_commercial_sold_to,A3315800426225003,331580,Russian Mission,2025-10-01,2025,10,commercial_sold_to,7491,outlier_check,3555,2758,3555,2863,NA,raw_value,NA,TRUE
 A3315800426225003_most_recent_fuel_purch_price,A3315800426225003,331580,Russian Mission,2025-10-01,2025,10,most_recent_fuel_purch_price,0,quality_check,3.4973,4,3,3,NA,carry_forward,NA,TRUE
 A3315800526225003_commercial_sold_to,A3315800526225003,331580,Russian Mission,2025-11-01,2025,11,commercial_sold_to,6692,outlier_check,3555,2758,3555,2884,NA,raw_value,NA,TRUE
 A3315800526225003_most_recent_fuel_purch_price,A3315800526225003,331580,Russian Mission,2025-11-01,2025,11,most_recent_fuel_purch_price,0,quality_check,3.4973,4,3,3,NA,carry_forward,NA,TRUE
@@ -6978,13 +6978,13 @@ A3315800926225003_commercial_sold_to,A3315800926225003,331580,Russian Mission,20
 A3315800926225003_most_recent_fuel_purch_price,A3315800926225003,331580,Russian Mission,2026-03-01,2026,3,most_recent_fuel_purch_price,0,quality_check,3.4973,NA,3,3,NA,carry_forward,NA,TRUE
 A3315801026225003_commercial_sold_to,A3315801026225003,331580,Russian Mission,2026-04-01,2026,4,commercial_sold_to,8033,outlier_check,3555,NA,3555,2896,NA,raw_value,NA,TRUE
 A3315801026225003_most_recent_fuel_purch_price,A3315801026225003,331580,Russian Mission,2026-04-01,2026,4,most_recent_fuel_purch_price,0,quality_check,3.4973,NA,3,3,NA,carry_forward,NA,TRUE
-A3315801126225003_commercial_sold_to,A3315801126225003,331580,Russian Mission,2026-05-01,2026,5,commercial_sold_to,7505,outlier_check,3555,NA,3555,2924,NA,avg_same_month_other_years,NA,TRUE
+A3315801126225003_commercial_sold_to,A3315801126225003,331580,Russian Mission,2026-05-01,2026,5,commercial_sold_to,7505,outlier_check,3555,NA,3555,2924,NA,raw_value,NA,TRUE
 A3315801126225003_most_recent_fuel_purch_price,A3315801126225003,331580,Russian Mission,2026-05-01,2026,5,most_recent_fuel_purch_price,0,quality_check,3.4973,NA,3,3,NA,carry_forward,NA,TRUE
 A3315801226225003_commercial_sold_to,A3315801226225003,331580,Russian Mission,2026-06-01,2026,6,commercial_sold_to,7312,outlier_check,3555,NA,3555,2931,NA,raw_value,NA,TRUE
 A3315801226225003_most_recent_fuel_purch_price,A3315801226225003,331580,Russian Mission,2026-06-01,2026,6,most_recent_fuel_purch_price,0,quality_check,3.4973,NA,3,3,NA,carry_forward,NA,TRUE
 A3315800127225003_commercial_sold_to,A3315800127225003,331580,Russian Mission,2026-07-01,2026,7,commercial_sold_to,7038,outlier_check,3555,NA,3555,3006,NA,raw_value,NA,TRUE
 A3315800127225003_most_recent_fuel_purch_price,A3315800127225003,331580,Russian Mission,2026-07-01,2026,7,most_recent_fuel_purch_price,0,quality_check,3.4973,NA,3,3,NA,carry_forward,NA,TRUE
-A3315800227225003_commercial_sold_to,A3315800227225003,331580,Russian Mission,2026-08-01,2026,8,commercial_sold_to,6629,outlier_check,3555,NA,3555,2883,NA,NA,NA,FALSE
+A3315800227225003_commercial_sold_to,A3315800227225003,331580,Russian Mission,2026-08-01,2026,8,commercial_sold_to,6629,outlier_check,3555,NA,3555,2883,NA,raw_value,NA,TRUE
 A3315800227225003_most_recent_fuel_purch_price,A3315800227225003,331580,Russian Mission,2026-08-01,2026,8,most_recent_fuel_purch_price,0,quality_check,3.4973,NA,3,3,NA,carry_forward,NA,TRUE
 A3325500216225003_fuel_used_gallons,A3325500216225003,332550,Saint George,2015-08-01,2015,8,fuel_used_gallons,6757,outlier_check,3812,4139,4206,3349,NA,raw_value,NA,TRUE
 A3325500316225003_powerhouse_consumption_kwh,A3325500316225003,332550,Saint George,2015-09-01,2015,9,powerhouse_consumption_kwh,4656,outlier_check,3865,3185,3548,2838,NA,raw_value,NA,TRUE
@@ -7167,7 +7167,7 @@ A3316701222225003_most_recent_fuel_purch_price,A3316701222225003,331670,Saint Mi
 A3316700123225003_most_recent_fuel_purch_price,A3316700123225003,331670,Saint Michael,2022-07-01,2022,7,most_recent_fuel_purch_price,0,quality_check,3.1458,3,3,4,NA,carry_forward,NA,TRUE
 A3316700223225003_most_recent_fuel_purch_price,A3316700223225003,331670,Saint Michael,2022-08-01,2022,8,most_recent_fuel_purch_price,0,quality_check,3.1458,3,3,4,NA,carry_forward,NA,TRUE
 A3316700525225003_amount,A3316700525225003,331670,Saint Michael,2024-11-01,2024,11,amount,52641.84,outlier_check,26314.8,25482,22224,18538,NA,raw_value,NA,TRUE
-A3316700426225003_commercial_sold_to,A3316700426225003,331670,Saint Michael,2025-10-01,2025,10,commercial_sold_to,41913,outlier_check,15488,15400,15488,17410,NA,NA,NA,FALSE
+A3316700426225003_commercial_sold_to,A3316700426225003,331670,Saint Michael,2025-10-01,2025,10,commercial_sold_to,41913,outlier_check,15488,15400,15488,17410,NA,raw_value,NA,TRUE
 A3316700426225003_most_recent_fuel_purch_price,A3316700426225003,331670,Saint Michael,2025-10-01,2025,10,most_recent_fuel_purch_price,0,quality_check,4.4722,5,4,4,NA,carry_forward,NA,TRUE
 A3316700526225003_commercial_sold_to,A3316700526225003,331670,Saint Michael,2025-11-01,2025,11,commercial_sold_to,43033,outlier_check,15488,15400,15488,16828,NA,raw_value,NA,TRUE
 A3316700526225003_most_recent_fuel_purch_price,A3316700526225003,331670,Saint Michael,2025-11-01,2025,11,most_recent_fuel_purch_price,0,quality_check,4.4722,5,4,4,NA,carry_forward,NA,TRUE
@@ -7356,7 +7356,7 @@ A3315900724225003_amount,A3315900724225003,331590,Savoonga,2024-01-01,2024,1,amo
 A3315900225225003_powerhouse_consumption_kwh,A3315900225225003,331590,Savoonga,2024-08-01,2024,8,powerhouse_consumption_kwh,5533,outlier_check,2779,2727,3900,3136,NA,raw_value,NA,TRUE
 A3315900725225003_amount,A3315900725225003,331590,Savoonga,2025-01-01,2025,1,amount,56329.23,outlier_check,50947.57,42612,50948,28678,NA,raw_value,NA,TRUE
 A3315900825225003_amount,A3315900825225003,331590,Savoonga,2025-02-01,2025,2,amount,51987.99,outlier_check,50947.57,42612,50974,29791,NA,raw_value,NA,TRUE
-A3315900426225003_commercial_sold_to,A3315900426225003,331590,Savoonga,2025-10-01,2025,10,commercial_sold_to,49574,outlier_check,3824,2567,3824,3621,NA,NA,NA,FALSE
+A3315900426225003_commercial_sold_to,A3315900426225003,331590,Savoonga,2025-10-01,2025,10,commercial_sold_to,49574,outlier_check,3824,2567,3824,3621,NA,raw_value,NA,TRUE
 A3315900426225003_most_recent_fuel_purch_price,A3315900426225003,331590,Savoonga,2025-10-01,2025,10,most_recent_fuel_purch_price,0,quality_check,4.3919,5,4,4,NA,carry_forward,NA,TRUE
 A3315900526225003_commercial_sold_to,A3315900526225003,331590,Savoonga,2025-11-01,2025,11,commercial_sold_to,43840,outlier_check,3824,2567,3824,3412,NA,raw_value,NA,TRUE
 A3315900526225003_most_recent_fuel_purch_price,A3315900526225003,331590,Savoonga,2025-11-01,2025,11,most_recent_fuel_purch_price,0,quality_check,4.3919,5,4,4,NA,carry_forward,NA,TRUE
@@ -7371,14 +7371,14 @@ A3315900926225003_commercial_sold_to,A3315900926225003,331590,Savoonga,2026-03-0
 A3315900926225003_most_recent_fuel_purch_price,A3315900926225003,331590,Savoonga,2026-03-01,2026,3,most_recent_fuel_purch_price,0,quality_check,4.3919,NA,4,4,NA,carry_forward,NA,TRUE
 A3315901026225003_commercial_sold_to,A3315901026225003,331590,Savoonga,2026-04-01,2026,4,commercial_sold_to,44162,outlier_check,3824,NA,3824,2527,NA,raw_value,NA,TRUE
 A3315901026225003_most_recent_fuel_purch_price,A3315901026225003,331590,Savoonga,2026-04-01,2026,4,most_recent_fuel_purch_price,0,quality_check,4.3919,NA,4,4,NA,carry_forward,NA,TRUE
-A3315901126225003_commercial_sold_to,A3315901126225003,331590,Savoonga,2026-05-01,2026,5,commercial_sold_to,42918,outlier_check,3824,NA,3824,3061,NA,NA,NA,FALSE
+A3315901126225003_commercial_sold_to,A3315901126225003,331590,Savoonga,2026-05-01,2026,5,commercial_sold_to,42918,outlier_check,3824,NA,3824,3061,NA,raw_value,NA,TRUE
 A3315901126225003_most_recent_fuel_purch_price,A3315901126225003,331590,Savoonga,2026-05-01,2026,5,most_recent_fuel_purch_price,0,quality_check,4.3919,NA,4,4,NA,carry_forward,NA,TRUE
 A3315901226225003_commercial_sold_to,A3315901226225003,331590,Savoonga,2026-06-01,2026,6,commercial_sold_to,36330,outlier_check,3824,NA,3824,2053,NA,raw_value,NA,TRUE
 A3315901226225003_most_recent_fuel_purch_price,A3315901226225003,331590,Savoonga,2026-06-01,2026,6,most_recent_fuel_purch_price,0,quality_check,4.3919,NA,4,4,NA,carry_forward,NA,TRUE
 A3315900127225003_commercial_sold_to,A3315900127225003,331590,Savoonga,2026-07-01,2026,7,commercial_sold_to,37344,outlier_check,3824,NA,3824,4094,NA,raw_value,NA,TRUE
 A3315900127225003_most_recent_fuel_purch_price,A3315900127225003,331590,Savoonga,2026-07-01,2026,7,most_recent_fuel_purch_price,0,quality_check,4.3919,NA,4,4,NA,carry_forward,NA,TRUE
-A3315900227225003_fuel_used_gallons,A3315900227225003,331590,Savoonga,2026-08-01,2026,8,fuel_used_gallons,2793,outlier_check,13168,14580,13168,12043,NA,NA,NA,FALSE
-A3315900227225003_commercial_sold_to,A3315900227225003,331590,Savoonga,2026-08-01,2026,8,commercial_sold_to,36674,outlier_check,3824,NA,3824,5283,NA,NA,NA,FALSE
+A3315900227225003_fuel_used_gallons,A3315900227225003,331590,Savoonga,2026-08-01,2026,8,fuel_used_gallons,2793,outlier_check,13168,14580,13168,12043,NA,avg_preceding_proceeding,NA,TRUE
+A3315900227225003_commercial_sold_to,A3315900227225003,331590,Savoonga,2026-08-01,2026,8,commercial_sold_to,36674,outlier_check,3824,NA,3824,5283,NA,raw_value,NA,TRUE
 A3315900227225003_most_recent_fuel_purch_price,A3315900227225003,331590,Savoonga,2026-08-01,2026,8,most_recent_fuel_purch_price,0,quality_check,4.3919,NA,4,4,NA,carry_forward,NA,TRUE
 A3316000116225003_commercial_sold_to,A3316000116225003,331600,Scammon Bay,2015-07-01,2015,7,commercial_sold_to,13355,outlier_check,NA,NA,NA,6853,NA,raw_value,NA,TRUE
 A3316000216225003_commercial_sold_to,A3316000216225003,331600,Scammon Bay,2015-08-01,2015,8,commercial_sold_to,13256,outlier_check,NA,NA,NA,6796,NA,raw_value,NA,TRUE
@@ -7435,7 +7435,7 @@ A3316001023225003_powerhouse_consumption_kwh,A3316001023225003,331600,Scammon Ba
 A3316001223225003_fuel_used_gallons,A3316001223225003,331600,Scammon Bay,2023-06-01,2023,6,fuel_used_gallons,0,outlier_check,12303,11844,10952,8828,NA,avg_preceding_proceeding,NA,TRUE
 A3316000226225003_powerhouse_consumption_kwh,A3316000226225003,331600,Scammon Bay,2025-08-01,2025,8,powerhouse_consumption_kwh,6402,outlier_check,4397,3734,5050,3270,NA,raw_value,NA,TRUE
 A3316000426225003_powerhouse_consumption_kwh,A3316000426225003,331600,Scammon Bay,2025-10-01,2025,10,powerhouse_consumption_kwh,6404,outlier_check,5704,3734,5086,3208,NA,raw_value,NA,TRUE
-A3316000426225003_commercial_sold_to,A3316000426225003,331600,Scammon Bay,2025-10-01,2025,10,commercial_sold_to,16129,outlier_check,5713,5201,5713,6512,NA,NA,NA,FALSE
+A3316000426225003_commercial_sold_to,A3316000426225003,331600,Scammon Bay,2025-10-01,2025,10,commercial_sold_to,16129,outlier_check,5713,5201,5713,6512,NA,raw_value,NA,TRUE
 A3316000426225003_most_recent_fuel_purch_price,A3316000426225003,331600,Scammon Bay,2025-10-01,2025,10,most_recent_fuel_purch_price,0,quality_check,4.2304,5,4,4,NA,carry_forward,NA,TRUE
 A3316000526225003_commercial_sold_to,A3316000526225003,331600,Scammon Bay,2025-11-01,2025,11,commercial_sold_to,14356,outlier_check,5713,5201,5713,6095,NA,raw_value,NA,TRUE
 A3316000526225003_most_recent_fuel_purch_price,A3316000526225003,331600,Scammon Bay,2025-11-01,2025,11,most_recent_fuel_purch_price,0,quality_check,4.2304,5,4,4,NA,carry_forward,NA,TRUE
@@ -7450,13 +7450,13 @@ A3316000926225003_commercial_sold_to,A3316000926225003,331600,Scammon Bay,2026-0
 A3316000926225003_most_recent_fuel_purch_price,A3316000926225003,331600,Scammon Bay,2026-03-01,2026,3,most_recent_fuel_purch_price,0,quality_check,4.2304,NA,4,4,NA,carry_forward,NA,TRUE
 A3316001026225003_commercial_sold_to,A3316001026225003,331600,Scammon Bay,2026-04-01,2026,4,commercial_sold_to,19092,outlier_check,5713,NA,5713,5909,NA,raw_value,NA,TRUE
 A3316001026225003_most_recent_fuel_purch_price,A3316001026225003,331600,Scammon Bay,2026-04-01,2026,4,most_recent_fuel_purch_price,0,quality_check,4.2304,NA,4,4,NA,carry_forward,NA,TRUE
-A3316001126225003_commercial_sold_to,A3316001126225003,331600,Scammon Bay,2026-05-01,2026,5,commercial_sold_to,16702,outlier_check,5713,NA,5713,6058,NA,avg_preceding_proceeding,NA,TRUE
+A3316001126225003_commercial_sold_to,A3316001126225003,331600,Scammon Bay,2026-05-01,2026,5,commercial_sold_to,16702,outlier_check,5713,NA,5713,6058,NA,raw_value,NA,TRUE
 A3316001126225003_most_recent_fuel_purch_price,A3316001126225003,331600,Scammon Bay,2026-05-01,2026,5,most_recent_fuel_purch_price,0,quality_check,4.2304,NA,4,4,NA,carry_forward,NA,TRUE
 A3316001226225003_commercial_sold_to,A3316001226225003,331600,Scammon Bay,2026-06-01,2026,6,commercial_sold_to,13303,outlier_check,5713,NA,5713,6294,NA,raw_value,NA,TRUE
 A3316001226225003_most_recent_fuel_purch_price,A3316001226225003,331600,Scammon Bay,2026-06-01,2026,6,most_recent_fuel_purch_price,0,quality_check,4.2304,NA,4,4,NA,carry_forward,NA,TRUE
 A3316000127225003_commercial_sold_to,A3316000127225003,331600,Scammon Bay,2026-07-01,2026,7,commercial_sold_to,14213,outlier_check,5713,NA,5713,6853,NA,raw_value,NA,TRUE
 A3316000127225003_most_recent_fuel_purch_price,A3316000127225003,331600,Scammon Bay,2026-07-01,2026,7,most_recent_fuel_purch_price,0,quality_check,4.2304,NA,4,4,NA,carry_forward,NA,TRUE
-A3316000227225003_commercial_sold_to,A3316000227225003,331600,Scammon Bay,2026-08-01,2026,8,commercial_sold_to,11025,outlier_check,5713,NA,5713,6796,NA,NA,NA,FALSE
+A3316000227225003_commercial_sold_to,A3316000227225003,331600,Scammon Bay,2026-08-01,2026,8,commercial_sold_to,11025,outlier_check,5713,NA,5713,6796,NA,raw_value,NA,TRUE
 A3316000227225003_most_recent_fuel_purch_price,A3316000227225003,331600,Scammon Bay,2026-08-01,2026,8,most_recent_fuel_purch_price,0,quality_check,4.2304,NA,4,4,NA,carry_forward,NA,TRUE
 A3316100216225003_wind_kwh_generated,A3316100216225003,331610,Selawik,2015-08-01,2015,8,wind_kwh_generated,7872,outlier_check,4010,4088,4010,336,NA,raw_value,NA,TRUE
 A3316100316225003_wind_kwh_generated,A3316100316225003,331610,Selawik,2015-09-01,2015,9,wind_kwh_generated,6153,outlier_check,4010,4088,4088,530,NA,raw_value,NA,TRUE
@@ -7488,7 +7488,7 @@ A3316100918225003_most_recent_fuel_purch_price,A3316100918225003,331610,Selawik,
 A3316101018225003_most_recent_fuel_purch_price,A3316101018225003,331610,Selawik,2018-04-01,2018,4,most_recent_fuel_purch_price,0,quality_check,2.99,3,3,4,NA,carry_forward,NA,TRUE
 A3316101118225003_most_recent_fuel_purch_price,A3316101118225003,331610,Selawik,2018-05-01,2018,5,most_recent_fuel_purch_price,0,quality_check,2.99,3,3,4,NA,carry_forward,NA,TRUE
 A3316101218225003_most_recent_fuel_purch_price,A3316101218225003,331610,Selawik,2018-06-01,2018,6,most_recent_fuel_purch_price,0,quality_check,2.99,3,3,4,NA,carry_forward,NA,TRUE
-A3316100720225003_powerhouse_consumption_kwh,A3316100720225003,331610,Selawik,2020-01-01,2020,1,powerhouse_consumption_kwh,6211,outlier_check,4918,3402,5328,3746,NA,NA,NA,FALSE
+A3316100720225003_powerhouse_consumption_kwh,A3316100720225003,331610,Selawik,2020-01-01,2020,1,powerhouse_consumption_kwh,6211,outlier_check,4918,3402,5328,3746,NA,raw_value,NA,TRUE
 A3316100121225003_most_recent_fuel_purch_price,A3316100121225003,331610,Selawik,2020-07-01,2020,7,most_recent_fuel_purch_price,0,quality_check,3.3416,3,3,4,NA,carry_forward,NA,TRUE
 A3316100221225003_most_recent_fuel_purch_price,A3316100221225003,331610,Selawik,2020-08-01,2020,8,most_recent_fuel_purch_price,0,quality_check,3.3416,3,3,4,NA,carry_forward,NA,TRUE
 A3316100321225003_most_recent_fuel_purch_price,A3316100321225003,331610,Selawik,2020-09-01,2020,9,most_recent_fuel_purch_price,0,quality_check,3.3416,3,3,4,NA,carry_forward,NA,TRUE
@@ -7584,7 +7584,7 @@ A3316200426225003_most_recent_fuel_purch_price,A3316200426225003,331620,Shageluk
 A3316200526225003_most_recent_fuel_purch_price,A3316200526225003,331620,Shageluk,2025-11-01,2025,11,most_recent_fuel_purch_price,0,quality_check,3.7661,4,4,3,NA,carry_forward,NA,TRUE
 A3316200626225003_pce_eligible_residential_kwh,A3316200626225003,331620,Shageluk,2025-12-01,2025,12,pce_eligible_residential_kwh,17690,outlier_check,16773,13061,16773,11138,NA,raw_value,NA,TRUE
 A3316200626225003_powerhouse_consumption_kwh,A3316200626225003,331620,Shageluk,2025-12-01,2025,12,powerhouse_consumption_kwh,2886,outlier_check,2442,1532,2052,962,NA,raw_value,NA,TRUE
-A3316200626225003_residential_sold_to,A3316200626225003,331620,Shageluk,2025-12-01,2025,12,residential_sold_to,23040,outlier_check,19716,15007,19716,13776,NA,NA,NA,FALSE
+A3316200626225003_residential_sold_to,A3316200626225003,331620,Shageluk,2025-12-01,2025,12,residential_sold_to,23040,outlier_check,19716,15007,19716,13776,NA,raw_value,NA,TRUE
 A3316200626225003_most_recent_fuel_purch_price,A3316200626225003,331620,Shageluk,2025-12-01,2025,12,most_recent_fuel_purch_price,0,quality_check,3.7661,4,4,3,NA,carry_forward,NA,TRUE
 A3316200726225003_pce_eligible_residential_kwh,A3316200726225003,331620,Shageluk,2026-01-01,2026,1,pce_eligible_residential_kwh,18962,outlier_check,16773,11801,16670,9840,NA,raw_value,NA,TRUE
 A3316200726225003_residential_sold_to,A3316200726225003,331620,Shageluk,2026-01-01,2026,1,residential_sold_to,23749,outlier_check,19716,14461,20356,13914,NA,raw_value,NA,TRUE
@@ -7648,7 +7648,7 @@ A3316301223225003_fuel_used_gallons,A3316301223225003,331630,Shaktoolik,2023-06-
 A3316300624225003_fuel_cost,A3316300624225003,331630,Shaktoolik,2023-12-01,2023,12,fuel_cost,50437.02,outlier_check,25236.14,20643,28091,19082,NA,avg_preceding_proceeding,NA,TRUE
 A3316300724225003_pce_eligible_residential_kwh,A3316300724225003,331630,Shaktoolik,2024-01-01,2024,1,pce_eligible_residential_kwh,39162,outlier_check,34948,34502,35140,27251,NA,raw_value,NA,TRUE
 A3316300725225003_pce_eligible_residential_kwh,A3316300725225003,331630,Shaktoolik,2025-01-01,2025,1,pce_eligible_residential_kwh,38803,outlier_check,36335,34256,35791,27251,NA,raw_value,NA,TRUE
-A3316300426225003_commercial_sold_to,A3316300426225003,331630,Shaktoolik,2025-10-01,2025,10,commercial_sold_to,25664,outlier_check,13069,13268,13069,13063,NA,NA,NA,FALSE
+A3316300426225003_commercial_sold_to,A3316300426225003,331630,Shaktoolik,2025-10-01,2025,10,commercial_sold_to,25664,outlier_check,13069,13268,13069,13063,NA,raw_value,NA,TRUE
 A3316300426225003_most_recent_fuel_purch_price,A3316300426225003,331630,Shaktoolik,2025-10-01,2025,10,most_recent_fuel_purch_price,0,quality_check,4.2645,5,4,4,NA,carry_forward,NA,TRUE
 A3316300526225003_commercial_sold_to,A3316300526225003,331630,Shaktoolik,2025-11-01,2025,11,commercial_sold_to,27197,outlier_check,13069,13268,13069,12536,NA,raw_value,NA,TRUE
 A3316300526225003_most_recent_fuel_purch_price,A3316300526225003,331630,Shaktoolik,2025-11-01,2025,11,most_recent_fuel_purch_price,0,quality_check,4.2645,5,4,4,NA,carry_forward,NA,TRUE
@@ -7664,14 +7664,14 @@ A3316300926225003_commercial_sold_to,A3316300926225003,331630,Shaktoolik,2026-03
 A3316300926225003_most_recent_fuel_purch_price,A3316300926225003,331630,Shaktoolik,2026-03-01,2026,3,most_recent_fuel_purch_price,0,quality_check,4.2645,NA,4,4,NA,carry_forward,NA,TRUE
 A3316301026225003_commercial_sold_to,A3316301026225003,331630,Shaktoolik,2026-04-01,2026,4,commercial_sold_to,30237,outlier_check,13069,NA,13069,12666,NA,raw_value,NA,TRUE
 A3316301026225003_most_recent_fuel_purch_price,A3316301026225003,331630,Shaktoolik,2026-04-01,2026,4,most_recent_fuel_purch_price,0,quality_check,4.2645,NA,4,4,NA,carry_forward,NA,TRUE
-A3316301126225003_commercial_sold_to,A3316301126225003,331630,Shaktoolik,2026-05-01,2026,5,commercial_sold_to,25693,outlier_check,13069,NA,13069,12956,NA,avg_same_month_other_years,NA,TRUE
+A3316301126225003_commercial_sold_to,A3316301126225003,331630,Shaktoolik,2026-05-01,2026,5,commercial_sold_to,25693,outlier_check,13069,NA,13069,12956,NA,raw_value,NA,TRUE
 A3316301126225003_most_recent_fuel_purch_price,A3316301126225003,331630,Shaktoolik,2026-05-01,2026,5,most_recent_fuel_purch_price,0,quality_check,4.2645,NA,4,4,NA,carry_forward,NA,TRUE
 A3316301226225003_commercial_sold_to,A3316301226225003,331630,Shaktoolik,2026-06-01,2026,6,commercial_sold_to,23806,outlier_check,13069,NA,13069,13597,NA,raw_value,NA,TRUE
 A3316301226225003_most_recent_fuel_purch_price,A3316301226225003,331630,Shaktoolik,2026-06-01,2026,6,most_recent_fuel_purch_price,0,quality_check,4.2645,NA,4,4,NA,carry_forward,NA,TRUE
 A3316300127225003_commercial_sold_to,A3316300127225003,331630,Shaktoolik,2026-07-01,2026,7,commercial_sold_to,25554,outlier_check,13069,NA,13069,14962,NA,raw_value,NA,TRUE
 A3316300127225003_most_recent_fuel_purch_price,A3316300127225003,331630,Shaktoolik,2026-07-01,2026,7,most_recent_fuel_purch_price,0,quality_check,4.2645,NA,4,4,NA,carry_forward,NA,TRUE
-A3316300227225003_fuel_used_gallons,A3316300227225003,331630,Shaktoolik,2026-08-01,2026,8,fuel_used_gallons,8538,outlier_check,5047,5929,5047,4945,NA,NA,NA,FALSE
-A3316300227225003_commercial_sold_to,A3316300227225003,331630,Shaktoolik,2026-08-01,2026,8,commercial_sold_to,25113,outlier_check,13069,NA,13069,14685,NA,NA,NA,FALSE
+A3316300227225003_fuel_used_gallons,A3316300227225003,331630,Shaktoolik,2026-08-01,2026,8,fuel_used_gallons,8538,outlier_check,5047,5929,5047,4945,NA,raw_value,NA,TRUE
+A3316300227225003_commercial_sold_to,A3316300227225003,331630,Shaktoolik,2026-08-01,2026,8,commercial_sold_to,25113,outlier_check,13069,NA,13069,14685,NA,raw_value,NA,TRUE
 A3316300227225003_most_recent_fuel_purch_price,A3316300227225003,331630,Shaktoolik,2026-08-01,2026,8,most_recent_fuel_purch_price,0,quality_check,4.2645,NA,4,4,NA,carry_forward,NA,TRUE
 A3316400616225003_fuel_used_gallons,A3316400616225003,331640,Shishmaref,2015-12-01,2015,12,fuel_used_gallons,1026,outlier_check,11988,10065,12528,12792,NA,avg_preceding_proceeding,NA,TRUE
 A3316400217225003_residential_customers,A3316400217225003,331640,Shishmaref,2016-08-01,2016,8,residential_customers,89,outlier_check,145,146,144,149,144,manual_override,NA,TRUE
@@ -7711,7 +7711,7 @@ A3316400322225003_most_recent_fuel_purch_price,A3316400322225003,331640,Shishmar
 A3316400422225003_most_recent_fuel_purch_price,A3316400422225003,331640,Shishmaref,2021-10-01,2021,10,most_recent_fuel_purch_price,0,quality_check,3.4444,NA,3,4,NA,carry_forward,NA,TRUE
 A3316400522225003_most_recent_fuel_purch_price,A3316400522225003,331640,Shishmaref,2021-11-01,2021,11,most_recent_fuel_purch_price,0,quality_check,3.4444,NA,3,4,NA,carry_forward,NA,TRUE
 A3316400622225003_most_recent_fuel_purch_price,A3316400622225003,331640,Shishmaref,2021-12-01,2021,12,most_recent_fuel_purch_price,0,quality_check,3.4444,NA,3,4,NA,carry_forward,NA,TRUE
-A3316400722225003_com_facil_sold_to,A3316400722225003,331640,Shishmaref,2022-01-01,2022,1,com_facil_sold_to,58736,outlier_check,27908,29813,33236,26371,NA,NA,NA,FALSE
+A3316400722225003_com_facil_sold_to,A3316400722225003,331640,Shishmaref,2022-01-01,2022,1,com_facil_sold_to,58736,outlier_check,27908,29813,33236,26371,NA,raw_value,NA,TRUE
 A3316400722225003_most_recent_fuel_purch_price,A3316400722225003,331640,Shishmaref,2022-01-01,2022,1,most_recent_fuel_purch_price,0,quality_check,3.4444,3,3,4,NA,carry_forward,NA,TRUE
 A3316400822225003_most_recent_fuel_purch_price,A3316400822225003,331640,Shishmaref,2022-02-01,2022,2,most_recent_fuel_purch_price,0,quality_check,3.4444,3,3,4,NA,carry_forward,NA,TRUE
 A3316400922225003_most_recent_fuel_purch_price,A3316400922225003,331640,Shishmaref,2022-03-01,2022,3,most_recent_fuel_purch_price,0,quality_check,3.4444,3,3,4,NA,carry_forward,NA,TRUE
@@ -7722,12 +7722,12 @@ A3316400123225003_most_recent_fuel_purch_price,A3316400123225003,331640,Shishmar
 A3316400223225003_most_recent_fuel_purch_price,A3316400223225003,331640,Shishmaref,2022-08-01,2022,8,most_recent_fuel_purch_price,0,quality_check,3.4444,3,3,4,NA,carry_forward,NA,TRUE
 A3316400823225003_fuel_used_gallons,A3316400823225003,331640,Shishmaref,2023-02-01,2023,2,fuel_used_gallons,33823,outlier_check,13213,11546,12788,12009,NA,avg_preceding_proceeding,NA,TRUE
 A3316401223225003_fuel_used_gallons,A3316401223225003,331640,Shishmaref,2023-06-01,2023,6,fuel_used_gallons,0,outlier_check,12182,11546,11363,9080,NA,avg_preceding_proceeding,NA,TRUE
-A3316400624225003_fuel_cost,A3316400624225003,331640,Shishmaref,2023-12-01,2023,12,fuel_cost,91469.58,outlier_check,53111.96,43850,63450,35631,NA,avg_preceding_proceeding,NA,TRUE
+A3316400624225003_fuel_cost,A3316400624225003,331640,Shishmaref,2023-12-01,2023,12,fuel_cost,91469.58,outlier_check,53111.96,43850,63450,35631,NA,raw_value,NA,TRUE
 A3316400426225003_most_recent_fuel_purch_price,A3316400426225003,331640,Shishmaref,2025-10-01,2025,10,most_recent_fuel_purch_price,0,quality_check,4.6436,5,5,4,NA,carry_forward,NA,TRUE
 A3316400526225003_most_recent_fuel_purch_price,A3316400526225003,331640,Shishmaref,2025-11-01,2025,11,most_recent_fuel_purch_price,0,quality_check,4.6436,5,5,4,NA,carry_forward,NA,TRUE
 A3316400626225003_most_recent_fuel_purch_price,A3316400626225003,331640,Shishmaref,2025-12-01,2025,12,most_recent_fuel_purch_price,0,quality_check,4.6436,5,5,4,NA,carry_forward,NA,TRUE
 A3316400726225003_most_recent_fuel_purch_price,A3316400726225003,331640,Shishmaref,2026-01-01,2026,1,most_recent_fuel_purch_price,0,quality_check,4.6436,NA,5,4,NA,carry_forward,NA,TRUE
-A3316400826225003_powerhouse_consumption_kwh,A3316400826225003,331640,Shishmaref,2026-02-01,2026,2,powerhouse_consumption_kwh,8596,outlier_check,5361,4704,5403,4705,NA,NA,NA,FALSE
+A3316400826225003_powerhouse_consumption_kwh,A3316400826225003,331640,Shishmaref,2026-02-01,2026,2,powerhouse_consumption_kwh,8596,outlier_check,5361,4704,5403,4705,NA,raw_value,NA,TRUE
 A3316400826225003_most_recent_fuel_purch_price,A3316400826225003,331640,Shishmaref,2026-02-01,2026,2,most_recent_fuel_purch_price,0,quality_check,4.6436,NA,5,4,NA,carry_forward,NA,TRUE
 A3316400926225003_most_recent_fuel_purch_price,A3316400926225003,331640,Shishmaref,2026-03-01,2026,3,most_recent_fuel_purch_price,0,quality_check,4.6436,NA,5,4,NA,carry_forward,NA,TRUE
 A3316401026225003_most_recent_fuel_purch_price,A3316401026225003,331640,Shishmaref,2026-04-01,2026,4,most_recent_fuel_purch_price,0,quality_check,4.6436,NA,5,4,NA,carry_forward,NA,TRUE
@@ -7792,7 +7792,7 @@ A3316500324225003_commercial_sold_to,A3316500324225003,331650,Shungnak,2023-09-0
 A3316500524225003_commercial_sold_to,A3316500524225003,331650,Shungnak,2023-11-01,2023,11,commercial_sold_to,3245,outlier_check,3401,6347,3401,7212,NA,raw_value,NA,TRUE
 A3316500624225003_commercial_sold_to,A3316500624225003,331650,Shungnak,2023-12-01,2023,12,commercial_sold_to,23163,outlier_check,3401,6347,6452,7548,NA,raw_value,NA,TRUE
 A3316500624225003_fuel_cost,A3316500624225003,331650,Shungnak,2023-12-01,2023,12,fuel_cost,463826.58,outlier_check,100082.06,74150,114421,53713,NA,avg_preceding_proceeding,NA,TRUE
-A3316500426225003_commercial_sold_to,A3316500426225003,331650,Shungnak,2025-10-01,2025,10,commercial_sold_to,13134,outlier_check,7918,7802,7918,7322,NA,NA,NA,FALSE
+A3316500426225003_commercial_sold_to,A3316500426225003,331650,Shungnak,2025-10-01,2025,10,commercial_sold_to,13134,outlier_check,7918,7802,7918,7322,NA,raw_value,NA,TRUE
 A3316500426225003_most_recent_fuel_purch_price,A3316500426225003,331650,Shungnak,2025-10-01,2025,10,most_recent_fuel_purch_price,0,quality_check,5.6997,8,6,6,NA,carry_forward,NA,TRUE
 A3316500526225003_commercial_sold_to,A3316500526225003,331650,Shungnak,2025-11-01,2025,11,commercial_sold_to,13217,outlier_check,7918,7802,7918,7212,NA,raw_value,NA,TRUE
 A3316500526225003_most_recent_fuel_purch_price,A3316500526225003,331650,Shungnak,2025-11-01,2025,11,most_recent_fuel_purch_price,0,quality_check,5.6997,8,6,6,NA,carry_forward,NA,TRUE
@@ -7811,7 +7811,7 @@ A3316500926225003_commercial_sold_to,A3316500926225003,331650,Shungnak,2026-03-0
 A3316500926225003_most_recent_fuel_purch_price,A3316500926225003,331650,Shungnak,2026-03-01,2026,3,most_recent_fuel_purch_price,0,quality_check,5.6997,NA,6,6,NA,carry_forward,NA,TRUE
 A3316501026225003_commercial_sold_to,A3316501026225003,331650,Shungnak,2026-04-01,2026,4,commercial_sold_to,12711,outlier_check,7918,8231,7918,7128,NA,raw_value,NA,TRUE
 A3316501026225003_most_recent_fuel_purch_price,A3316501026225003,331650,Shungnak,2026-04-01,2026,4,most_recent_fuel_purch_price,0,quality_check,5.6997,NA,6,6,NA,carry_forward,NA,TRUE
-A3316501126225003_commercial_sold_to,A3316501126225003,331650,Shungnak,2026-05-01,2026,5,commercial_sold_to,12506,outlier_check,7918,8231,8116,7541,NA,avg_same_month_other_years,NA,TRUE
+A3316501126225003_commercial_sold_to,A3316501126225003,331650,Shungnak,2026-05-01,2026,5,commercial_sold_to,12506,outlier_check,7918,8231,8116,7541,NA,raw_value,NA,TRUE
 A3316501126225003_most_recent_fuel_purch_price,A3316501126225003,331650,Shungnak,2026-05-01,2026,5,most_recent_fuel_purch_price,0,quality_check,5.6997,NA,6,6,NA,carry_forward,NA,TRUE
 A3316501226225003_most_recent_fuel_purch_price,A3316501226225003,331650,Shungnak,2026-06-01,2026,6,most_recent_fuel_purch_price,0,quality_check,5.6997,NA,6,7,NA,carry_forward,NA,TRUE
 A3316500127225003_most_recent_fuel_purch_price,A3316500127225003,331650,Shungnak,2026-07-01,2026,7,most_recent_fuel_purch_price,0,quality_check,5.6997,NA,6,7,NA,carry_forward,NA,TRUE
@@ -7984,7 +7984,7 @@ A3316800724225003_amount,A3316800724225003,331680,Stebbins,2024-01-01,2024,1,amo
 A3316800625225003_com_facil_sold_to,A3316800625225003,331680,Stebbins,2024-12-01,2024,12,com_facil_sold_to,75981,outlier_check,65868,40811,65868,26349,NA,raw_value,NA,TRUE
 A3316800725225003_com_facil_sold_to,A3316800725225003,331680,Stebbins,2025-01-01,2025,1,com_facil_sold_to,81638,outlier_check,65868,34621,63174,27829,NA,raw_value,NA,TRUE
 A3316800426225003_powerhouse_consumption_kwh,A3316800426225003,331680,Stebbins,2025-10-01,2025,10,powerhouse_consumption_kwh,19228,outlier_check,10620,11921,10620,6868,NA,carry_forward,NA,TRUE
-A3316800426225003_commercial_sold_to,A3316800426225003,331680,Stebbins,2025-10-01,2025,10,commercial_sold_to,35747,outlier_check,1465,2086,1465,14692,NA,NA,NA,FALSE
+A3316800426225003_commercial_sold_to,A3316800426225003,331680,Stebbins,2025-10-01,2025,10,commercial_sold_to,35747,outlier_check,1465,2086,1465,14692,NA,raw_value,NA,TRUE
 A3316800426225003_most_recent_fuel_purch_price,A3316800426225003,331680,Stebbins,2025-10-01,2025,10,most_recent_fuel_purch_price,0,quality_check,4.4722,5,4,3,NA,carry_forward,NA,TRUE
 A3316800526225003_powerhouse_consumption_kwh,A3316800526225003,331680,Stebbins,2025-11-01,2025,11,powerhouse_consumption_kwh,20140,outlier_check,10620,11921,14308,7156,NA,raw_value,NA,TRUE
 A3316800526225003_commercial_sold_to,A3316800526225003,331680,Stebbins,2025-11-01,2025,11,commercial_sold_to,36475,outlier_check,1465,2086,1465,14923,NA,raw_value,NA,TRUE
@@ -8042,7 +8042,7 @@ A3322701021225003_govt_facil_sold_to,A3322701021225003,332270,Stony River,2021-0
 A3322700522225003_govt_facil_sold_to,A3322700522225003,332270,Stony River,2021-11-01,2021,11,govt_facil_sold_to,623,outlier_check,36,6,36,59,NA,raw_value,NA,TRUE
 A3322700622225003_govt_facil_sold_to,A3322700622225003,332270,Stony River,2021-12-01,2021,12,govt_facil_sold_to,582,outlier_check,36,6,36,269,NA,raw_value,NA,TRUE
 A3322700722225003_govt_facil_sold_to,A3322700722225003,332270,Stony River,2022-01-01,2022,1,govt_facil_sold_to,631,outlier_check,36,62,36,NA,NA,raw_value,NA,TRUE
-A3322700822225003_govt_facil_sold_to,A3322700822225003,332270,Stony River,2022-02-01,2022,2,govt_facil_sold_to,297,outlier_check,36,62,106,NA,NA,NA,NA,FALSE
+A3322700822225003_govt_facil_sold_to,A3322700822225003,332270,Stony River,2022-02-01,2022,2,govt_facil_sold_to,297,outlier_check,36,62,106,NA,NA,raw_value,NA,TRUE
 A3322700523225003_fuel_used_gallons,A3322700523225003,332270,Stony River,2022-11-01,2022,11,fuel_used_gallons,3481,outlier_check,2303,1378,1217,1344,NA,raw_value,NA,TRUE
 A3322700523225003_fuel_cost,A3322700523225003,332270,Stony River,2022-11-01,2022,11,fuel_cost,14817.92,outlier_check,6646,3642,3602,4820,NA,avg_same_month_other_years,NA,TRUE
 A3322700723225003_fuel_used_gallons,A3322700723225003,332270,Stony River,2023-01-01,2023,1,fuel_used_gallons,2631,outlier_check,131,1331,720,1547,NA,raw_value,NA,TRUE
@@ -8170,8 +8170,8 @@ A3316850223225003_most_recent_fuel_purch_price,A3316850223225003,331685,Teller,2
 A3316850623225003_fuel_used_gallons,A3316850623225003,331685,Teller,2022-12-01,2022,12,fuel_used_gallons,11673,outlier_check,5688,5213,6239,5959,NA,avg_preceding_proceeding,NA,TRUE
 A3316850623225003_fuel_cost,A3316850623225003,331685,Teller,2022-12-01,2022,12,fuel_cost,46003.3,outlier_check,22416.41,15869,25673,16647,NA,avg_preceding_proceeding,NA,TRUE
 A3316851223225003_fuel_used_gallons,A3316851223225003,331685,Teller,2023-06-01,2023,6,fuel_used_gallons,0,outlier_check,5223,5046,4748,4267,NA,avg_preceding_proceeding,NA,TRUE
-A3316850426225003_commercial_sold_to,A3316850426225003,331685,Teller,2025-10-01,2025,10,commercial_sold_to,17872,outlier_check,4024,3790,4024,3613,NA,NA,NA,FALSE
-A3316850426225003_com_facil_sold_to,A3316850426225003,331685,Teller,2025-10-01,2025,10,com_facil_sold_to,3381,outlier_check,17722,15551,17722,16085,NA,NA,NA,FALSE
+A3316850426225003_commercial_sold_to,A3316850426225003,331685,Teller,2025-10-01,2025,10,commercial_sold_to,17872,outlier_check,4024,3790,4024,3613,NA,raw_value,NA,TRUE
+A3316850426225003_com_facil_sold_to,A3316850426225003,331685,Teller,2025-10-01,2025,10,com_facil_sold_to,3381,outlier_check,17722,15551,17722,16085,NA,raw_value,NA,TRUE
 A3316850426225003_most_recent_fuel_purch_price,A3316850426225003,331685,Teller,2025-10-01,2025,10,most_recent_fuel_purch_price,0,quality_check,4.2617,5,4,4,NA,carry_forward,NA,TRUE
 A3316850526225003_commercial_sold_to,A3316850526225003,331685,Teller,2025-11-01,2025,11,commercial_sold_to,16099,outlier_check,4024,3790,4024,3492,NA,raw_value,NA,TRUE
 A3316850526225003_com_facil_sold_to,A3316850526225003,331685,Teller,2025-11-01,2025,11,com_facil_sold_to,3168,outlier_check,17722,15551,17722,15800,NA,raw_value,NA,TRUE
@@ -8191,8 +8191,8 @@ A3316850926225003_most_recent_fuel_purch_price,A3316850926225003,331685,Teller,2
 A3316851026225003_commercial_sold_to,A3316851026225003,331685,Teller,2026-04-01,2026,4,commercial_sold_to,16886,outlier_check,4024,NA,4024,3682,NA,raw_value,NA,TRUE
 A3316851026225003_com_facil_sold_to,A3316851026225003,331685,Teller,2026-04-01,2026,4,com_facil_sold_to,4038,outlier_check,17722,NA,17722,15257,NA,raw_value,NA,TRUE
 A3316851026225003_most_recent_fuel_purch_price,A3316851026225003,331685,Teller,2026-04-01,2026,4,most_recent_fuel_purch_price,0,quality_check,4.2617,NA,4,4,NA,carry_forward,NA,TRUE
-A3316851126225003_commercial_sold_to,A3316851126225003,331685,Teller,2026-05-01,2026,5,commercial_sold_to,15067,outlier_check,4024,NA,4024,3641,NA,avg_same_month_other_years,NA,TRUE
-A3316851126225003_com_facil_sold_to,A3316851126225003,331685,Teller,2026-05-01,2026,5,com_facil_sold_to,3504,outlier_check,17722,NA,17722,14047,4000,manual_override,NA,TRUE
+A3316851126225003_commercial_sold_to,A3316851126225003,331685,Teller,2026-05-01,2026,5,commercial_sold_to,15067,outlier_check,4024,NA,4024,3641,NA,raw_value,NA,TRUE
+A3316851126225003_com_facil_sold_to,A3316851126225003,331685,Teller,2026-05-01,2026,5,com_facil_sold_to,3504,outlier_check,17722,NA,17722,14047,NA,raw_value,NA,TRUE
 A3316851126225003_most_recent_fuel_purch_price,A3316851126225003,331685,Teller,2026-05-01,2026,5,most_recent_fuel_purch_price,0,quality_check,4.2617,NA,4,4,NA,carry_forward,NA,TRUE
 A3316851226225003_commercial_sold_to,A3316851226225003,331685,Teller,2026-06-01,2026,6,commercial_sold_to,13877,outlier_check,4024,NA,4024,3692,NA,raw_value,NA,TRUE
 A3316851226225003_com_facil_sold_to,A3316851226225003,331685,Teller,2026-06-01,2026,6,com_facil_sold_to,2791,outlier_check,17722,NA,17722,13572,NA,raw_value,NA,TRUE
@@ -8200,8 +8200,8 @@ A3316851226225003_most_recent_fuel_purch_price,A3316851226225003,331685,Teller,2
 A3316850127225003_commercial_sold_to,A3316850127225003,331685,Teller,2026-07-01,2026,7,commercial_sold_to,13814,outlier_check,4024,NA,4024,3740,NA,raw_value,NA,TRUE
 A3316850127225003_com_facil_sold_to,A3316850127225003,331685,Teller,2026-07-01,2026,7,com_facil_sold_to,2953,outlier_check,17722,NA,17722,14296,NA,raw_value,NA,TRUE
 A3316850127225003_most_recent_fuel_purch_price,A3316850127225003,331685,Teller,2026-07-01,2026,7,most_recent_fuel_purch_price,0,quality_check,4.2617,NA,4,4,NA,carry_forward,NA,TRUE
-A3316850227225003_commercial_sold_to,A3316850227225003,331685,Teller,2026-08-01,2026,8,commercial_sold_to,29364,outlier_check,4024,NA,4024,3714,NA,NA,NA,FALSE
-A3316850227225003_com_facil_sold_to,A3316850227225003,331685,Teller,2026-08-01,2026,8,com_facil_sold_to,2598,outlier_check,17722,NA,17722,14083,NA,NA,NA,FALSE
+A3316850227225003_commercial_sold_to,A3316850227225003,331685,Teller,2026-08-01,2026,8,commercial_sold_to,29364,outlier_check,4024,NA,4024,3714,NA,raw_value,NA,TRUE
+A3316850227225003_com_facil_sold_to,A3316850227225003,331685,Teller,2026-08-01,2026,8,com_facil_sold_to,2598,outlier_check,17722,NA,17722,14083,NA,raw_value,NA,TRUE
 A3316850227225003_most_recent_fuel_purch_price,A3316850227225003,331685,Teller,2026-08-01,2026,8,most_recent_fuel_purch_price,0,quality_check,4.2617,NA,4,4,NA,carry_forward,NA,TRUE
 A3326300217225003_govt_facil_sold_to,A3326300217225003,332630,Tenakee Springs,2016-08-01,2016,8,govt_facil_sold_to,58,outlier_check,147,161,147,153,NA,raw_value,NA,TRUE
 A3326300317225003_govt_facil_sold_to,A3326300317225003,332630,Tenakee Springs,2016-09-01,2016,9,govt_facil_sold_to,43,outlier_check,147,161,157,157,NA,raw_value,NA,TRUE
@@ -8292,13 +8292,13 @@ A3316900526225003_most_recent_fuel_purch_price,A3316900526225003,331690,Togiak,2
 A3316900626225003_most_recent_fuel_purch_price,A3316900626225003,331690,Togiak,2025-12-01,2025,12,most_recent_fuel_purch_price,0,quality_check,4.4153,4,4,3,NA,carry_forward,NA,TRUE
 A3316900726225003_most_recent_fuel_purch_price,A3316900726225003,331690,Togiak,2026-01-01,2026,1,most_recent_fuel_purch_price,0,quality_check,4.4153,NA,4,4,NA,carry_forward,NA,TRUE
 A3316900826225003_most_recent_fuel_purch_price,A3316900826225003,331690,Togiak,2026-02-01,2026,2,most_recent_fuel_purch_price,0,quality_check,4.4153,NA,4,4,NA,carry_forward,NA,TRUE
-A3316900926225003_fuel_used_gallons,A3316900926225003,331690,Togiak,2026-03-01,2026,3,fuel_used_gallons,7066,outlier_check,18836,17831,18466,18022,NA,avg_same_month_other_years,NA,TRUE
+A3316900926225003_fuel_used_gallons,A3316900926225003,331690,Togiak,2026-03-01,2026,3,fuel_used_gallons,7066,outlier_check,18836,17831,18466,18022,NA,avg_preceding_proceeding,NA,TRUE
 A3316900926225003_most_recent_fuel_purch_price,A3316900926225003,331690,Togiak,2026-03-01,2026,3,most_recent_fuel_purch_price,0,quality_check,4.4153,NA,4,4,NA,carry_forward,NA,TRUE
 A3316901026225003_most_recent_fuel_purch_price,A3316901026225003,331690,Togiak,2026-04-01,2026,4,most_recent_fuel_purch_price,0,quality_check,4.4153,NA,4,4,NA,carry_forward,NA,TRUE
 A3316901126225003_most_recent_fuel_purch_price,A3316901126225003,331690,Togiak,2026-05-01,2026,5,most_recent_fuel_purch_price,0,quality_check,4.4153,NA,4,4,NA,carry_forward,NA,TRUE
 A3316901226225003_most_recent_fuel_purch_price,A3316901226225003,331690,Togiak,2026-06-01,2026,6,most_recent_fuel_purch_price,0,quality_check,4.4153,NA,4,4,NA,carry_forward,NA,TRUE
 A3316900127225003_most_recent_fuel_purch_price,A3316900127225003,331690,Togiak,2026-07-01,2026,7,most_recent_fuel_purch_price,0,quality_check,4.4153,NA,4,4,NA,carry_forward,NA,TRUE
-A3316900227225003_fuel_used_gallons,A3316900227225003,331690,Togiak,2026-08-01,2026,8,fuel_used_gallons,3900,outlier_check,16336,17831,16336,19191,NA,NA,NA,FALSE
+A3316900227225003_fuel_used_gallons,A3316900227225003,331690,Togiak,2026-08-01,2026,8,fuel_used_gallons,3900,outlier_check,16336,17831,16336,19191,NA,avg_preceding_proceeding,NA,TRUE
 A3316900227225003_most_recent_fuel_purch_price,A3316900227225003,331690,Togiak,2026-08-01,2026,8,most_recent_fuel_purch_price,0,quality_check,4.4153,NA,4,4,NA,carry_forward,NA,TRUE
 A3312200723225003_pce_eligible_community_kwh,A3312200723225003,331220,"Tok, Tanacross",2023-01-01,2023,1,pce_eligible_community_kwh,74674,outlier_check,67083,58966,67561,32480,NA,raw_value,NA,TRUE
 A3312200723225003_com_facil_sold_to,A3312200723225003,331220,"Tok, Tanacross",2023-01-01,2023,1,com_facil_sold_to,74674,outlier_check,67083,58966,67561,32497,NA,raw_value,NA,TRUE
@@ -8362,7 +8362,7 @@ A3317001223225003_fuel_used_gallons,A3317001223225003,331700,Toksook Bay,2023-06
 A3317000624225003_fuel_cost,A3317000624225003,331700,Toksook Bay,2023-12-01,2023,12,fuel_cost,155717.56,outlier_check,103692.18,77887,111476,72997,NA,raw_value,NA,TRUE
 A3317000724225003_wind_kwh_generated,A3317000724225003,331700,Toksook Bay,2024-01-01,2024,1,wind_kwh_generated,327102,outlier_check,59334,39200,43844,50907,NA,raw_value,NA,TRUE
 A3317000625225003_fuel_cost,A3317000625225003,331700,Toksook Bay,2024-12-01,2024,12,fuel_cost,183974.06,outlier_check,80917.48,89638,93408,72997,NA,avg_preceding_proceeding,NA,TRUE
-A3317000426225003_commercial_sold_to,A3317000426225003,331700,Toksook Bay,2025-10-01,2025,10,commercial_sold_to,22680,outlier_check,5348,4227,5348,4439,NA,NA,NA,FALSE
+A3317000426225003_commercial_sold_to,A3317000426225003,331700,Toksook Bay,2025-10-01,2025,10,commercial_sold_to,22680,outlier_check,5348,4227,5348,4439,NA,raw_value,NA,TRUE
 A3317000426225003_most_recent_fuel_purch_price,A3317000426225003,331700,Toksook Bay,2025-10-01,2025,10,most_recent_fuel_purch_price,0,quality_check,4.1904,4,4,4,NA,carry_forward,NA,TRUE
 A3317000526225003_commercial_sold_to,A3317000526225003,331700,Toksook Bay,2025-11-01,2025,11,commercial_sold_to,24287,outlier_check,5348,4227,5348,4693,NA,raw_value,NA,TRUE
 A3317000526225003_most_recent_fuel_purch_price,A3317000526225003,331700,Toksook Bay,2025-11-01,2025,11,most_recent_fuel_purch_price,0,quality_check,4.1904,4,4,4,NA,carry_forward,NA,TRUE
@@ -8376,13 +8376,13 @@ A3317000926225003_commercial_sold_to,A3317000926225003,331700,Toksook Bay,2026-0
 A3317000926225003_most_recent_fuel_purch_price,A3317000926225003,331700,Toksook Bay,2026-03-01,2026,3,most_recent_fuel_purch_price,0,quality_check,4.1904,NA,4,4,NA,carry_forward,NA,TRUE
 A3317001026225003_commercial_sold_to,A3317001026225003,331700,Toksook Bay,2026-04-01,2026,4,commercial_sold_to,22556,outlier_check,5348,NA,5348,4525,NA,raw_value,NA,TRUE
 A3317001026225003_most_recent_fuel_purch_price,A3317001026225003,331700,Toksook Bay,2026-04-01,2026,4,most_recent_fuel_purch_price,0,quality_check,4.1904,NA,4,4,NA,carry_forward,NA,TRUE
-A3317001126225003_commercial_sold_to,A3317001126225003,331700,Toksook Bay,2026-05-01,2026,5,commercial_sold_to,21241,outlier_check,5348,NA,5348,4354,NA,avg_same_month_other_years,NA,TRUE
+A3317001126225003_commercial_sold_to,A3317001126225003,331700,Toksook Bay,2026-05-01,2026,5,commercial_sold_to,21241,outlier_check,5348,NA,5348,4354,NA,raw_value,NA,TRUE
 A3317001126225003_most_recent_fuel_purch_price,A3317001126225003,331700,Toksook Bay,2026-05-01,2026,5,most_recent_fuel_purch_price,0,quality_check,4.1904,NA,4,4,NA,carry_forward,NA,TRUE
 A3317001226225003_commercial_sold_to,A3317001226225003,331700,Toksook Bay,2026-06-01,2026,6,commercial_sold_to,15973,outlier_check,5348,NA,5348,4367,NA,raw_value,NA,TRUE
 A3317001226225003_most_recent_fuel_purch_price,A3317001226225003,331700,Toksook Bay,2026-06-01,2026,6,most_recent_fuel_purch_price,0,quality_check,4.1904,NA,4,4,NA,carry_forward,NA,TRUE
 A3317000127225003_commercial_sold_to,A3317000127225003,331700,Toksook Bay,2026-07-01,2026,7,commercial_sold_to,15417,outlier_check,5348,NA,5348,4446,NA,raw_value,NA,TRUE
 A3317000127225003_most_recent_fuel_purch_price,A3317000127225003,331700,Toksook Bay,2026-07-01,2026,7,most_recent_fuel_purch_price,0,quality_check,4.1904,NA,4,4,NA,carry_forward,NA,TRUE
-A3317000227225003_commercial_sold_to,A3317000227225003,331700,Toksook Bay,2026-08-01,2026,8,commercial_sold_to,15916,outlier_check,5348,NA,5348,4567,NA,NA,NA,FALSE
+A3317000227225003_commercial_sold_to,A3317000227225003,331700,Toksook Bay,2026-08-01,2026,8,commercial_sold_to,15916,outlier_check,5348,NA,5348,4567,NA,raw_value,NA,TRUE
 A3317000227225003_most_recent_fuel_purch_price,A3317000227225003,331700,Toksook Bay,2026-08-01,2026,8,most_recent_fuel_purch_price,0,quality_check,4.1904,NA,4,4,NA,carry_forward,NA,TRUE
 A3327100124225003_residential_sold_to,A3327100124225003,332710,Tuluksak,2023-07-01,2023,7,residential_sold_to,66235,outlier_check,15254,35536,18197,19250,NA,raw_value,NA,TRUE
 A3327100124225003_unbilled_sold_to,A3327100124225003,332710,Tuluksak,2023-07-01,2023,7,unbilled_sold_to,5229,outlier_check,526,1532,918,1158,NA,raw_value,NA,TRUE
@@ -8448,7 +8448,7 @@ A3327201226225003_powerhouse_consumption_kwh,A3327201226225003,332720,Tuntutulia
 A3327200127225003_powerhouse_consumption_kwh,A3327200127225003,332720,Tuntutuliak,2026-07-01,2026,7,powerhouse_consumption_kwh,6574,outlier_check,3555,3582,3555,2674,NA,raw_value,NA,TRUE
 A3327200227225003_powerhouse_consumption_kwh,A3327200227225003,332720,Tuntutuliak,2026-08-01,2026,8,powerhouse_consumption_kwh,7472,outlier_check,3555,3582,3555,2723,NA,raw_value,NA,TRUE
 A3327200327225003_powerhouse_consumption_kwh,A3327200327225003,332720,Tuntutuliak,2026-09-01,2026,9,powerhouse_consumption_kwh,7122,outlier_check,3555,3582,3555,2702,NA,raw_value,NA,TRUE
-A3327200427225003_powerhouse_consumption_kwh,A3327200427225003,332720,Tuntutuliak,2026-10-01,2026,10,powerhouse_consumption_kwh,8206,outlier_check,3555,3582,3555,2426,NA,NA,NA,FALSE
+A3327200427225003_powerhouse_consumption_kwh,A3327200427225003,332720,Tuntutuliak,2026-10-01,2026,10,powerhouse_consumption_kwh,8206,outlier_check,3555,3582,3555,2426,NA,raw_value,NA,TRUE
 A3317100516225003_commercial_sold_to,A3317100516225003,331710,Tununak,2015-11-01,2015,11,commercial_sold_to,15502,outlier_check,NA,NA,NA,0,NA,raw_value,NA,TRUE
 A3317100516225003_most_recent_fuel_purch_price,A3317100516225003,331710,Tununak,2015-11-01,2015,11,most_recent_fuel_purch_price,0,quality_check,NA,NA,NA,4,NA,carry_forward,NA,TRUE
 A3317100616225003_commercial_sold_to,A3317100616225003,331710,Tununak,2015-12-01,2015,12,commercial_sold_to,17061,outlier_check,NA,NA,NA,0,NA,raw_value,NA,TRUE
@@ -8522,8 +8522,8 @@ A3317101122225003_most_recent_fuel_purch_price,A3317101122225003,331710,Tununak,
 A3317101222225003_most_recent_fuel_purch_price,A3317101222225003,331710,Tununak,2022-06-01,2022,6,most_recent_fuel_purch_price,0,quality_check,3.1987,3,3,4,NA,carry_forward,NA,TRUE
 A3317100123225003_most_recent_fuel_purch_price,A3317100123225003,331710,Tununak,2022-07-01,2022,7,most_recent_fuel_purch_price,0,quality_check,3.1987,3,3,4,NA,carry_forward,NA,TRUE
 A3317100223225003_most_recent_fuel_purch_price,A3317100223225003,331710,Tununak,2022-08-01,2022,8,most_recent_fuel_purch_price,0,quality_check,3.1987,3,3,4,NA,carry_forward,NA,TRUE
-A3317101125225003_fuel_used_gallons,A3317101125225003,331710,Tununak,2025-05-01,2025,5,fuel_used_gallons,18334,outlier_check,0,0,0,0,NA,NA,NA,FALSE
-A3317100426225003_commercial_sold_to,A3317100426225003,331710,Tununak,2025-10-01,2025,10,commercial_sold_to,16313,outlier_check,0,0,0,0,NA,NA,NA,FALSE
+A3317101125225003_fuel_used_gallons,A3317101125225003,331710,Tununak,2025-05-01,2025,5,fuel_used_gallons,18334,outlier_check,0,0,0,0,NA,carry_forward,NA,TRUE
+A3317100426225003_commercial_sold_to,A3317100426225003,331710,Tununak,2025-10-01,2025,10,commercial_sold_to,16313,outlier_check,0,0,0,0,NA,raw_value,NA,TRUE
 A3317100426225003_most_recent_fuel_purch_price,A3317100426225003,331710,Tununak,2025-10-01,2025,10,most_recent_fuel_purch_price,0,quality_check,4.1904,4,4,4,NA,carry_forward,NA,TRUE
 A3317100526225003_commercial_sold_to,A3317100526225003,331710,Tununak,2025-11-01,2025,11,commercial_sold_to,18389,outlier_check,0,0,0,0,NA,raw_value,NA,TRUE
 A3317100526225003_most_recent_fuel_purch_price,A3317100526225003,331710,Tununak,2025-11-01,2025,11,most_recent_fuel_purch_price,0,quality_check,4.1904,4,4,4,NA,carry_forward,NA,TRUE
@@ -8537,13 +8537,13 @@ A3317100926225003_commercial_sold_to,A3317100926225003,331710,Tununak,2026-03-01
 A3317100926225003_most_recent_fuel_purch_price,A3317100926225003,331710,Tununak,2026-03-01,2026,3,most_recent_fuel_purch_price,0,quality_check,4.1904,NA,4,4,NA,carry_forward,NA,TRUE
 A3317101026225003_commercial_sold_to,A3317101026225003,331710,Tununak,2026-04-01,2026,4,commercial_sold_to,18663,outlier_check,0,NA,0,0,NA,raw_value,NA,TRUE
 A3317101026225003_most_recent_fuel_purch_price,A3317101026225003,331710,Tununak,2026-04-01,2026,4,most_recent_fuel_purch_price,0,quality_check,4.1904,NA,4,4,NA,carry_forward,NA,TRUE
-A3317101126225003_commercial_sold_to,A3317101126225003,331710,Tununak,2026-05-01,2026,5,commercial_sold_to,17031,outlier_check,0,NA,0,0,NA,NA,NA,FALSE
+A3317101126225003_commercial_sold_to,A3317101126225003,331710,Tununak,2026-05-01,2026,5,commercial_sold_to,17031,outlier_check,0,NA,0,0,NA,raw_value,NA,TRUE
 A3317101126225003_most_recent_fuel_purch_price,A3317101126225003,331710,Tununak,2026-05-01,2026,5,most_recent_fuel_purch_price,0,quality_check,4.1904,NA,4,4,NA,carry_forward,NA,TRUE
 A3317101226225003_commercial_sold_to,A3317101226225003,331710,Tununak,2026-06-01,2026,6,commercial_sold_to,15533,outlier_check,0,NA,0,0,NA,raw_value,NA,TRUE
 A3317101226225003_most_recent_fuel_purch_price,A3317101226225003,331710,Tununak,2026-06-01,2026,6,most_recent_fuel_purch_price,0,quality_check,4.1904,NA,4,4,NA,carry_forward,NA,TRUE
 A3317100127225003_commercial_sold_to,A3317100127225003,331710,Tununak,2026-07-01,2026,7,commercial_sold_to,16927,outlier_check,0,NA,0,0,NA,raw_value,NA,TRUE
 A3317100127225003_most_recent_fuel_purch_price,A3317100127225003,331710,Tununak,2026-07-01,2026,7,most_recent_fuel_purch_price,0,quality_check,4.1904,NA,4,4,NA,carry_forward,NA,TRUE
-A3317100227225003_commercial_sold_to,A3317100227225003,331710,Tununak,2026-08-01,2026,8,commercial_sold_to,16645,outlier_check,0,NA,0,0,NA,NA,NA,FALSE
+A3317100227225003_commercial_sold_to,A3317100227225003,331710,Tununak,2026-08-01,2026,8,commercial_sold_to,16645,outlier_check,0,NA,0,0,NA,raw_value,NA,TRUE
 A3317100227225003_most_recent_fuel_purch_price,A3317100227225003,331710,Tununak,2026-08-01,2026,8,most_recent_fuel_purch_price,0,quality_check,4.1904,NA,4,4,NA,carry_forward,NA,TRUE
 A3327300219225003_fuel_cost,A3327300219225003,332730,Twin Hills,2018-08-01,2018,8,fuel_cost,17070.76,outlier_check,7404.6,7854,7634,3444,NA,raw_value,NA,TRUE
 A3327300520225003_fuel_cost,A3327300520225003,332730,Twin Hills,2019-11-01,2019,11,fuel_cost,11247.29,outlier_check,9991.92,8800,9992,2485,NA,raw_value,NA,TRUE
@@ -8623,7 +8623,7 @@ A3327300626225003_govt_facil_sold_to,A3327300626225003,332730,Twin Hills,2025-12
 A3327300626225003_most_recent_fuel_purch_price,A3327300626225003,332730,Twin Hills,2025-12-01,2025,12,most_recent_fuel_purch_price,0,quality_check,4.4153,4,4,3,NA,carry_forward,NA,TRUE
 A3327300726225003_pce_eligible_residential_kwh,A3327300726225003,332730,Twin Hills,2026-01-01,2026,1,pce_eligible_residential_kwh,0,outlier_check,11934,10608,11291,9762,NA,avg_preceding_proceeding,NA,TRUE
 A3327300726225003_residential_sold_to,A3327300726225003,332730,Twin Hills,2026-01-01,2026,1,residential_sold_to,53782,outlier_check,13005,11231,12192,12342,NA,avg_preceding_proceeding,NA,TRUE
-A3327300726225003_govt_facil_sold_to,A3327300726225003,332730,Twin Hills,2026-01-01,2026,1,govt_facil_sold_to,36884,outlier_check,4108,NA,4108,1304,NA,avg_preceding_proceeding,NA,TRUE
+A3327300726225003_govt_facil_sold_to,A3327300726225003,332730,Twin Hills,2026-01-01,2026,1,govt_facil_sold_to,36884,outlier_check,4108,NA,4108,1304,8145,manual_override,Average pre and post months,TRUE
 A3327300726225003_residential_customers,A3327300726225003,332730,Twin Hills,2026-01-01,2026,1,residential_customers,92,outlier_check,33,32,32,33,NA,avg_preceding_proceeding,NA,TRUE
 A3327300726225003_most_recent_fuel_purch_price,A3327300726225003,332730,Twin Hills,2026-01-01,2026,1,most_recent_fuel_purch_price,0,quality_check,4.4153,NA,4,3,NA,carry_forward,NA,TRUE
 A3327300826225003_govt_facil_sold_to,A3327300826225003,332730,Twin Hills,2026-02-01,2026,2,govt_facil_sold_to,8535,outlier_check,4108,NA,4108,892,NA,raw_value,NA,TRUE
@@ -8633,13 +8633,13 @@ A3327300926225003_govt_facil_sold_to,A3327300926225003,332730,Twin Hills,2026-03
 A3327300926225003_most_recent_fuel_purch_price,A3327300926225003,332730,Twin Hills,2026-03-01,2026,3,most_recent_fuel_purch_price,0,quality_check,4.4153,NA,4,3,NA,carry_forward,NA,TRUE
 A3327301026225003_govt_facil_sold_to,A3327301026225003,332730,Twin Hills,2026-04-01,2026,4,govt_facil_sold_to,7954,outlier_check,4108,NA,4108,515,NA,raw_value,NA,TRUE
 A3327301026225003_most_recent_fuel_purch_price,A3327301026225003,332730,Twin Hills,2026-04-01,2026,4,most_recent_fuel_purch_price,0,quality_check,4.4153,NA,4,3,NA,carry_forward,NA,TRUE
-A3327301126225003_govt_facil_sold_to,A3327301126225003,332730,Twin Hills,2026-05-01,2026,5,govt_facil_sold_to,7625,outlier_check,4108,NA,4108,514,NA,NA,NA,FALSE
+A3327301126225003_govt_facil_sold_to,A3327301126225003,332730,Twin Hills,2026-05-01,2026,5,govt_facil_sold_to,7625,outlier_check,4108,NA,4108,514,NA,raw_value,NA,TRUE
 A3327301126225003_most_recent_fuel_purch_price,A3327301126225003,332730,Twin Hills,2026-05-01,2026,5,most_recent_fuel_purch_price,0,quality_check,4.4153,NA,4,3,NA,carry_forward,NA,TRUE
 A3327301226225003_govt_facil_sold_to,A3327301226225003,332730,Twin Hills,2026-06-01,2026,6,govt_facil_sold_to,5961,outlier_check,4108,NA,4108,732,NA,raw_value,NA,TRUE
 A3327301226225003_most_recent_fuel_purch_price,A3327301226225003,332730,Twin Hills,2026-06-01,2026,6,most_recent_fuel_purch_price,0,quality_check,4.4153,NA,4,3,NA,carry_forward,NA,TRUE
 A3327300127225003_govt_facil_sold_to,A3327300127225003,332730,Twin Hills,2026-07-01,2026,7,govt_facil_sold_to,7125,outlier_check,4108,NA,4108,785,NA,raw_value,NA,TRUE
 A3327300127225003_most_recent_fuel_purch_price,A3327300127225003,332730,Twin Hills,2026-07-01,2026,7,most_recent_fuel_purch_price,0,quality_check,4.4153,NA,4,3,NA,carry_forward,NA,TRUE
-A3327300227225003_govt_facil_sold_to,A3327300227225003,332730,Twin Hills,2026-08-01,2026,8,govt_facil_sold_to,7276,outlier_check,4108,NA,4108,362,NA,NA,NA,FALSE
+A3327300227225003_govt_facil_sold_to,A3327300227225003,332730,Twin Hills,2026-08-01,2026,8,govt_facil_sold_to,7276,outlier_check,4108,NA,4108,362,NA,raw_value,NA,TRUE
 A3327300227225003_most_recent_fuel_purch_price,A3327300227225003,332730,Twin Hills,2026-08-01,2026,8,most_recent_fuel_purch_price,0,quality_check,4.4153,NA,4,3,NA,carry_forward,NA,TRUE
 A3328500117225003_peak_consumption_kw,A3328500117225003,332850,Unalakleet,2016-07-01,2016,7,peak_consumption_kw,0,outlier_check,945,1004,945,1011,NA,avg_preceding_proceeding,NA,TRUE
 A3328500217225003_peak_consumption_kw,A3328500217225003,332850,Unalakleet,2016-08-01,2016,8,peak_consumption_kw,0,outlier_check,945,1004,983,1089,NA,avg_preceding_proceeding,NA,TRUE
@@ -8647,7 +8647,7 @@ A3328500219225003_unbilled_sold_to,A3328500219225003,332850,Unalakleet,2018-08-0
 A3328500319225003_unbilled_sold_to,A3328500319225003,332850,Unalakleet,2018-09-01,2018,9,unbilled_sold_to,1818,outlier_check,90,314,81,95,NA,raw_value,NA,TRUE
 A3328500619225003_unbilled_sold_to,A3328500619225003,332850,Unalakleet,2018-12-01,2018,12,unbilled_sold_to,1944,outlier_check,72,314,189,409,NA,raw_value,NA,TRUE
 A3328500819225003_unbilled_sold_to,A3328500819225003,332850,Unalakleet,2019-02-01,2019,2,unbilled_sold_to,1548,outlier_check,306,121,288,616,NA,raw_value,NA,TRUE
-A3328500723225003_pce_eligible_residential_kwh,A3328500723225003,332850,Unalakleet,2023-01-01,2023,1,pce_eligible_residential_kwh,112229,outlier_check,98142,90629,102636,94974,NA,NA,NA,FALSE
+A3328500723225003_pce_eligible_residential_kwh,A3328500723225003,332850,Unalakleet,2023-01-01,2023,1,pce_eligible_residential_kwh,112229,outlier_check,98142,90629,102636,94974,NA,raw_value,NA,TRUE
 A3328501023225003_unbilled_sold_to,A3328501023225003,332850,Unalakleet,2023-04-01,2023,4,unbilled_sold_to,1440,outlier_check,1206,326,648,348,NA,raw_value,NA,TRUE
 A3328500625225003_com_facil_sold_to,A3328500625225003,332850,Unalakleet,2024-12-01,2024,12,com_facil_sold_to,113903,outlier_check,59524,46986,59524,48439,NA,raw_value,NA,TRUE
 A3328500725225003_com_facil_sold_to,A3328500725225003,332850,Unalakleet,2025-01-01,2025,1,com_facil_sold_to,101276,outlier_check,59524,48998,58635,52251,NA,raw_value,NA,TRUE
@@ -8680,9 +8680,9 @@ A3328600526225003_pce_eligible_community_kwh,A3328600526225003,332860,Unalaska,2
 A3328600127225003_pce_eligible_community_kwh,A3328600127225003,332860,Unalaska,2026-07-01,2026,7,pce_eligible_community_kwh,34775,outlier_check,86480,94413,86480,226207,NA,raw_value,NA,TRUE
 A3328600227225003_pce_eligible_community_kwh,A3328600227225003,332860,Unalaska,2026-08-01,2026,8,pce_eligible_community_kwh,0,outlier_check,86480,94413,86480,252574,NA,raw_value,NA,TRUE
 A3328600327225003_pce_eligible_community_kwh,A3328600327225003,332860,Unalaska,2026-09-01,2026,9,pce_eligible_community_kwh,29106,outlier_check,86480,94413,86480,259165,NA,raw_value,NA,TRUE
-A3328600427225003_pce_eligible_community_kwh,A3328600427225003,332860,Unalaska,2026-10-01,2026,10,pce_eligible_community_kwh,40740,outlier_check,86480,94413,86480,249934,NA,NA,NA,FALSE
+A3328600427225003_pce_eligible_community_kwh,A3328600427225003,332860,Unalaska,2026-10-01,2026,10,pce_eligible_community_kwh,40740,outlier_check,86480,94413,86480,249934,NA,raw_value,NA,TRUE
 A3328800416225003_govt_facil_sold_to,A3328800416225003,332880,Venetie,2015-10-01,2015,10,govt_facil_sold_to,2291,outlier_check,1145,820,972,470,NA,raw_value,NA,TRUE
-A3328800417225003_govt_facil_sold_to,A3328800417225003,332880,Venetie,2016-10-01,2016,10,govt_facil_sold_to,1522,outlier_check,716,587,988,470,NA,NA,NA,FALSE
+A3328800417225003_govt_facil_sold_to,A3328800417225003,332880,Venetie,2016-10-01,2016,10,govt_facil_sold_to,1522,outlier_check,716,587,988,470,NA,raw_value,NA,TRUE
 A3328800618225003_diesel_kwh_generated,A3328800618225003,332880,Venetie,2017-12-01,2017,12,diesel_kwh_generated,143300,outlier_check,54300,55170,27150,52930,NA,raw_value,NA,TRUE
 A3328800618225003_commercial_sold_to,A3328800618225003,332880,Venetie,2017-12-01,2017,12,commercial_sold_to,40550,outlier_check,24013,14486,20470,13946,NA,raw_value,NA,TRUE
 A3328800720225003_commercial_sold_to,A3328800720225003,332880,Venetie,2020-01-01,2020,1,commercial_sold_to,48852,outlier_check,27980,15015,27980,12530,NA,raw_value,NA,TRUE
@@ -8830,13 +8830,13 @@ A3317300926225003_most_recent_fuel_purch_price,A3317300926225003,331730,Wales,20
 A3317301026225003_powerhouse_consumption_kwh,A3317301026225003,331730,Wales,2026-04-01,2026,4,powerhouse_consumption_kwh,6926,outlier_check,3537,4564,4444,2396,NA,raw_value,NA,TRUE
 A3317301026225003_commercial_sold_to,A3317301026225003,331730,Wales,2026-04-01,2026,4,commercial_sold_to,26714,outlier_check,6706,NA,6706,4146,NA,raw_value,NA,TRUE
 A3317301026225003_most_recent_fuel_purch_price,A3317301026225003,331730,Wales,2026-04-01,2026,4,most_recent_fuel_purch_price,0,quality_check,4.6241,NA,5,4,NA,carry_forward,NA,TRUE
-A3317301126225003_commercial_sold_to,A3317301126225003,331730,Wales,2026-05-01,2026,5,commercial_sold_to,20218,outlier_check,6706,NA,6706,4270,NA,NA,NA,FALSE
+A3317301126225003_commercial_sold_to,A3317301126225003,331730,Wales,2026-05-01,2026,5,commercial_sold_to,20218,outlier_check,6706,NA,6706,4270,NA,raw_value,NA,TRUE
 A3317301126225003_most_recent_fuel_purch_price,A3317301126225003,331730,Wales,2026-05-01,2026,5,most_recent_fuel_purch_price,0,quality_check,4.6241,NA,5,4,NA,carry_forward,NA,TRUE
 A3317301226225003_commercial_sold_to,A3317301226225003,331730,Wales,2026-06-01,2026,6,commercial_sold_to,17878,outlier_check,6706,NA,6706,4370,NA,raw_value,NA,TRUE
 A3317301226225003_most_recent_fuel_purch_price,A3317301226225003,331730,Wales,2026-06-01,2026,6,most_recent_fuel_purch_price,0,quality_check,4.6241,NA,5,4,NA,carry_forward,NA,TRUE
 A3317300127225003_commercial_sold_to,A3317300127225003,331730,Wales,2026-07-01,2026,7,commercial_sold_to,17479,outlier_check,6706,NA,6706,4200,NA,raw_value,NA,TRUE
 A3317300127225003_most_recent_fuel_purch_price,A3317300127225003,331730,Wales,2026-07-01,2026,7,most_recent_fuel_purch_price,0,quality_check,4.6241,NA,5,4,NA,carry_forward,NA,TRUE
-A3317300227225003_commercial_sold_to,A3317300227225003,331730,Wales,2026-08-01,2026,8,commercial_sold_to,17783,outlier_check,6706,NA,6706,4116,NA,NA,NA,FALSE
+A3317300227225003_commercial_sold_to,A3317300227225003,331730,Wales,2026-08-01,2026,8,commercial_sold_to,17783,outlier_check,6706,NA,6706,4116,NA,raw_value,NA,TRUE
 A3317300227225003_most_recent_fuel_purch_price,A3317300227225003,331730,Wales,2026-08-01,2026,8,most_recent_fuel_purch_price,0,quality_check,4.6241,NA,5,4,NA,carry_forward,NA,TRUE
 A3312300616225003_peak_consumption_kw,A3312300616225003,331230,Whale Pass,2015-12-01,2015,12,peak_consumption_kw,219,outlier_check,0,24,0,92,NA,raw_value,NA,TRUE
 A3312300716225003_peak_consumption_kw,A3312300716225003,331230,Whale Pass,2016-01-01,2016,1,peak_consumption_kw,219,outlier_check,0,NA,0,87,NA,raw_value,NA,TRUE
@@ -8884,7 +8884,7 @@ A3328900919225003_peak_consumption_kw,A3328900919225003,332890,White Mountain,20
 A3328900721225003_com_facil_sold_to,A3328900721225003,332890,White Mountain,2021-01-01,2021,1,com_facil_sold_to,18046,outlier_check,10171,8783,10171,10806,NA,raw_value,NA,TRUE
 A3328900626225003_govt_facil_sold_to,A3328900626225003,332890,White Mountain,2025-12-01,2025,12,govt_facil_sold_to,7459,outlier_check,1435,1139,2039,2340,NA,avg_same_month_other_years,NA,TRUE
 A3328900227225003_pce_eligible_community_kwh,A3328900227225003,332890,White Mountain,2026-08-01,2026,8,pce_eligible_community_kwh,0,outlier_check,7413,10368,7413,8176,NA,avg_preceding_proceeding,NA,TRUE
-A3328900327225003_pce_eligible_community_kwh,A3328900327225003,332890,White Mountain,2026-09-01,2026,9,pce_eligible_community_kwh,0,outlier_check,7413,10368,7413,8663,NA,NA,NA,FALSE
+A3328900327225003_pce_eligible_community_kwh,A3328900327225003,332890,White Mountain,2026-09-01,2026,9,pce_eligible_community_kwh,0,outlier_check,7413,10368,7413,8663,NA,avg_preceding_proceeding,NA,TRUE
 A3329000517225003_pce_eligible_residential_kwh,A3329000517225003,332900,Yakutat,2016-11-01,2016,11,pce_eligible_residential_kwh,40509,outlier_check,88834,84937,87650,95428,NA,avg_preceding_proceeding,NA,TRUE
 A3329001217225003_most_recent_fuel_purch_price,A3329001217225003,332900,Yakutat,2017-06-01,2017,6,most_recent_fuel_purch_price,0,quality_check,2.5105,3,3,4,NA,carry_forward,NA,TRUE
 A3329000118225003_most_recent_fuel_purch_price,A3329000118225003,332900,Yakutat,2017-07-01,2017,7,most_recent_fuel_purch_price,0,quality_check,2.5105,3,3,3,NA,carry_forward,NA,TRUE
@@ -8938,5 +8938,5 @@ A3329001026225003_most_recent_fuel_purch_price,A3329001026225003,332900,Yakutat,
 A3329001126225003_most_recent_fuel_purch_price,A3329001126225003,332900,Yakutat,2026-05-01,2026,5,most_recent_fuel_purch_price,0,quality_check,3.0267,NA,3,3,NA,carry_forward,NA,TRUE
 A3329001226225003_most_recent_fuel_purch_price,A3329001226225003,332900,Yakutat,2026-06-01,2026,6,most_recent_fuel_purch_price,0,quality_check,3.0267,NA,3,4,NA,carry_forward,NA,TRUE
 A3329000127225003_most_recent_fuel_purch_price,A3329000127225003,332900,Yakutat,2026-07-01,2026,7,most_recent_fuel_purch_price,0,quality_check,3.0267,NA,3,3,NA,carry_forward,NA,TRUE
-A3329000227225003_residential_customers,A3329000227225003,332900,Yakutat,2026-08-01,2026,8,residential_customers,325,outlier_check,324,321,324,276,NA,NA,NA,FALSE
+A3329000227225003_residential_customers,A3329000227225003,332900,Yakutat,2026-08-01,2026,8,residential_customers,325,outlier_check,324,321,324,276,NA,raw_value,NA,TRUE
 A3329000227225003_most_recent_fuel_purch_price,A3329000227225003,332900,Yakutat,2026-08-01,2026,8,most_recent_fuel_purch_price,0,quality_check,3.0267,NA,3,3,NA,carry_forward,NA,TRUE
