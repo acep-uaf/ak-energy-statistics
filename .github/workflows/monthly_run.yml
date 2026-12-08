@@ -4,9 +4,6 @@ on:
   push:
     branches:
       - main
-  schedule:
-    # data arrives on day 7, runs on day 10 of every month
-    # - cron: '0 0 10 * *'
   workflow_dispatch:
 
 permissions:
