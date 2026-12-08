@@ -4,12 +4,9 @@ on:
   push:
     branches:
       - main
-    # ignore changes to the data folder so you don't trigger infinite loops
-    paths-ignore:
-      - 'data/**'
   schedule:
-    # Fresh data arrives on day 7, runs on day 10 of every month
-    - cron: '0 0 10 * *'
+    # data arrives on day 7, runs on day 10 of every month
+    # - cron: '0 0 10 * *'
   workflow_dispatch:
 
 permissions:
@@ -19,6 +16,7 @@ permissions:
 
 jobs:
   run-pipeline-and-publish:
+    if: github.event_name != 'push' || github.actor != 'github-actions[bot]'
     runs-on: ubuntu-latest
 
     env:
@@ -71,7 +69,6 @@ jobs:
           else
             echo "No data changes detected. Keeping repository clean."
           fi
-
 
       - name: Publish to GitHub Pages (and render)
         uses: quarto-dev/quarto-actions/publish@v2
