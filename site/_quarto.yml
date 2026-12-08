@@ -17,9 +17,9 @@ website:
     left:
       - href: index.qmd
         text: Home
-      - href: process.qmd
+      # - href: process.qmd
       - href: data.qmd
-      - href: quality_and_outliers.qmd
+      # - href: quality_and_outliers.qmd
       - href: outlier_review.qmd
     right:
       - icon: github
