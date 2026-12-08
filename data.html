@@ -105,16 +105,8 @@ ul.task-list li input[type="checkbox"] {
 <span class="menu-text">Home</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="./process.html"> 
-<span class="menu-text">Process</span></a>
-  </li>  
-  <li class="nav-item">
     <a class="nav-link active" href="./data.html" aria-current="page"> 
 <span class="menu-text">Data</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="./quality_and_outliers.html"> 
-<span class="menu-text">Quality and Outliers</span></a>
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="./outlier_review.html"> 
@@ -146,15 +138,7 @@ ul.task-list li input[type="checkbox"] {
   <ul>
   <li><a href="#level-3-data" id="toc-level-3-data" class="nav-link active" data-scroll-target="#level-3-data">Level 3 Data</a>
   <ul class="collapse">
-  <li><a href="#pce" id="toc-pce" class="nav-link" data-scroll-target="#pce">PCE</a></li>
-  </ul></li>
-  <li><a href="#level-2-data" id="toc-level-2-data" class="nav-link" data-scroll-target="#level-2-data">Level 2 Data</a>
-  <ul class="collapse">
-  <li><a href="#pce-1" id="toc-pce-1" class="nav-link" data-scroll-target="#pce-1">PCE</a></li>
-  </ul></li>
-  <li><a href="#level-1-data" id="toc-level-1-data" class="nav-link" data-scroll-target="#level-1-data">Level 1 Data</a>
-  <ul class="collapse">
-  <li><a href="#pce-2" id="toc-pce-2" class="nav-link" data-scroll-target="#pce-2">PCE</a></li>
+  <li><a href="#cleaned-and-imputed-monthly-pce" id="toc-cleaned-and-imputed-monthly-pce" class="nav-link" data-scroll-target="#cleaned-and-imputed-monthly-pce">Cleaned and imputed monthly PCE</a></li>
   </ul></li>
   <li><a href="#raw-data" id="toc-raw-data" class="nav-link" data-scroll-target="#raw-data">Raw Data</a>
   <ul class="collapse">
@@ -187,119 +171,9 @@ ul.task-list li input[type="checkbox"] {
 
 <section id="level-3-data" class="level1">
 <h1>Level 3 Data</h1>
-<section id="pce" class="level3">
-<h3 class="anchored" data-anchor-id="pce">PCE</h3>
-<p>Level 3 data applies statistical outlier checks in order to screen values for statistical anomalies. <a href="https://en.wikipedia.org/wiki/Median_absolute_deviation">Mean Absolute Deviation (MAD)</a> was calculated for the following columns, then strong and extreme outliers were flagged/removed from the data.</p>
-<p><strong>Outlier Detection (MAD)</strong></p>
-<ul>
-<li><strong>Method:</strong> Median Absolute Deviation (MAD)</li>
-<li><strong>Threshold Multiplier:</strong> <code>3</code> MADs from the median</li>
-</ul>
-<table class="caption-top table">
-<thead>
-<tr class="header">
-<th style="text-align: left;">Columns checked for outliers</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td style="text-align: left;"><code>residential_rate</code></td>
-</tr>
-<tr class="even">
-<td style="text-align: left;"><code>effective_residential_rate</code></td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;"><code>pce_rate</code></td>
-</tr>
-<tr class="even">
-<td style="text-align: left;"><code>pce_eligible_residential_kwh</code></td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;"><code>pce_eligible_community_kwh</code></td>
-</tr>
-<tr class="even">
-<td style="text-align: left;"><code>amount</code></td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;"><code>most_recent_fuel_purch_price</code></td>
-</tr>
-<tr class="even">
-<td style="text-align: left;"><code>fuel_used_gallons</code></td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;"><code>diesel_efficiency</code></td>
-</tr>
-<tr class="even">
-<td style="text-align: left;"><code>diesel_kwh_generated</code></td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;"><code>hydro_kwh_generated</code></td>
-</tr>
-<tr class="even">
-<td style="text-align: left;"><code>natural_gas_kwh_generated</code></td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;"><code>wind_kwh_generated</code></td>
-</tr>
-<tr class="even">
-<td style="text-align: left;"><code>solar_kwh_generated</code></td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;"><code>total_kwh_purchased</code></td>
-</tr>
-<tr class="even">
-<td style="text-align: left;"><code>powerhouse_consumption_kwh</code></td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;"><code>peak_consumption_kw</code></td>
-</tr>
-<tr class="even">
-<td style="text-align: left;"><code>residential_sold_to</code></td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;"><code>commercial_sold_to</code></td>
-</tr>
-<tr class="even">
-<td style="text-align: left;"><code>com_facil_sold_to</code></td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;"><code>govt_facil_sold_to</code></td>
-</tr>
-<tr class="even">
-<td style="text-align: left;"><code>unbilled_sold_to</code></td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;"><code>residential_customers</code></td>
-</tr>
-<tr class="even">
-<td style="text-align: left;"><code>commercial_customers</code></td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;"><code>com_facil_customers</code></td>
-</tr>
-<tr class="even">
-<td style="text-align: left;"><code>govt_facil_customers</code></td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;"><code>unbilled_customers</code></td>
-</tr>
-<tr class="even">
-<td style="text-align: left;"><code>other_customers</code></td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;"><code>fuel_price</code></td>
-</tr>
-<tr class="even">
-<td style="text-align: left;"><code>pro_rata_rate</code></td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;"><code>fuel_cost</code></td>
-</tr>
-<tr class="even">
-<td style="text-align: left;"><code>diesel_efficiency</code></td>
-</tr>
-</tbody>
-</table>
+<section id="cleaned-and-imputed-monthly-pce" class="level3">
+<h3 class="anchored" data-anchor-id="cleaned-and-imputed-monthly-pce">Cleaned and imputed monthly PCE</h3>
+<p>Level 3 data was created by applying statistical outlier checks to screen values for anomalies. Outliers were detected and flagged, then imputed using the <a href="./outlier_review.html">Outlier Review</a> tool.</p>
 <section id="downloads" class="level4">
 <h4 class="anchored" data-anchor-id="downloads">Downloads</h4>
 <table class="caption-top table">
@@ -337,135 +211,11 @@ ul.task-list li input[type="checkbox"] {
 </section>
 </section>
 </section>
-<section id="level-2-data" class="level1">
-<h1>Level 2 Data</h1>
-<p>Level 2 data processing applies basic transformations to create or modify columns.</p>
-<section id="pce-1" class="level3">
-<h3 class="anchored" data-anchor-id="pce-1">PCE</h3>
-<table class="caption-top table">
-<colgroup>
-<col style="width: 33%">
-<col style="width: 33%">
-<col style="width: 33%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>File Name</th>
-<th>Size</th>
-<th>Download</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td><code>l2_pce.csv</code></td>
-<td>8.81M</td>
-<td><a href="data/l2/consolidated/l2_pce.csv" download="l2_pce.csv">Download CSV</a></td>
-</tr>
-</tbody>
-</table>
-<p><br> <br></p>
-</section>
-</section>
-<section id="level-1-data" class="level1">
-<h1>Level 1 Data</h1>
-<p>Level 1 data is created by running basic data quality checks against the data and overwriting with NULL for values outside the boundaries. For instance, the column <code>most_recent_fuel_purch_price</code> requires values to be greater than $0.50 and less than $10.00. If a record contains a value of $0.20 or $50.00, the value is discarded. A list of records with out-of-bound values can be seen on <a href="./quality_and_outliers.html">Quality and Outliers</a></p>
-<section id="pce-2" class="level3">
-<h3 class="anchored" data-anchor-id="pce-2">PCE</h3>
-<pre><code>Warning in readLines(file, warn = readLines.warn): incomplete final line found
-on '../config/check_data/l1_pce_quality_check.yml'</code></pre>
-<p><strong>Data Quality Bounds</strong></p>
-<table class="caption-top table">
-<thead>
-<tr class="header">
-<th style="text-align: left;">Column</th>
-<th style="text-align: left;">Allowed Range / Bounds</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td style="text-align: left;"><code>non_fuel_expenses</code></td>
-<td style="text-align: left;">≥ 0 (No Zeros)</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;"><code>powerhouse_consumption_kwh</code></td>
-<td style="text-align: left;">≥ 0 (No Zeros)</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;"><code>peak_consumption_kw</code></td>
-<td style="text-align: left;">≥ 0 (No Zeros)</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;"><code>most_recent_fuel_purch_price</code></td>
-<td style="text-align: left;">0.5 to 15</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;"><code>diesel_kwh_generated</code></td>
-<td style="text-align: left;">≥ 0 (No Zeros)</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;"><code>residential_sold_to</code></td>
-<td style="text-align: left;">≥ 0 (No Zeros)</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;"><code>commercial_sold_to</code></td>
-<td style="text-align: left;">≥ 0 (No Zeros)</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;"><code>com_facil_sold_to</code></td>
-<td style="text-align: left;">≥ 0 (No Zeros)</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;"><code>govt_facil_sold_to</code></td>
-<td style="text-align: left;">≥ 0 (No Zeros)</td>
-</tr>
-<tr class="even">
-<td style="text-align: left;"><code>unbilled_sold_to</code></td>
-<td style="text-align: left;">≥ 0 (No Zeros)</td>
-</tr>
-</tbody>
-</table>
-<section id="downloads-1" class="level4">
-<h4 class="anchored" data-anchor-id="downloads-1">Downloads</h4>
-<table class="caption-top table">
-<colgroup>
-<col style="width: 33%">
-<col style="width: 33%">
-<col style="width: 33%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>File Name</th>
-<th>Size</th>
-<th>Download</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td><code>l1_pce.csv</code></td>
-<td>8.86M</td>
-<td><a href="data/l1/consolidated/l1_pce.csv" download="l1_pce.csv">Download CSV</a></td>
-</tr>
-<tr class="even">
-<td><code>l1_pce_rate_line.csv</code></td>
-<td>1.74M</td>
-<td><a href="data/l1/consolidated/l1_pce_rate_line.csv" download="l1_pce_rate_line.csv">Download CSV</a></td>
-</tr>
-<tr class="odd">
-<td><code>l1_pce_header.csv</code></td>
-<td>4.31M</td>
-<td><a href="data/l1/consolidated/l1_pce_header.csv" download="l1_pce_header.csv">Download CSV</a></td>
-</tr>
-</tbody>
-</table>
-<p><br> <br></p>
-</section>
-</section>
-</section>
 <section id="raw-data" class="level1">
 <h1>Raw Data</h1>
 <section id="monthly-power-cost-equalization-pce" class="level3">
 <h3 class="anchored" data-anchor-id="monthly-power-cost-equalization-pce">Monthly Power Cost Equalization (PCE)</h3>
-<p>Below are links to download archived copies of raw monthly data exported by the Alaska Energy Authority in XLSX format. These files are unprocessed and may contain errors. Use with caution.</p>
+<p>Below are links to download raw monthly PCE data exported by the Alaska Energy Authority. These monthly exports were consolidated into singular files but are otherwise unprocessed and may contain errors. Use with caution.</p>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 33%">
@@ -481,39 +231,14 @@ on '../config/check_data/l1_pce_quality_check.yml'</code></pre>
 </thead>
 <tbody>
 <tr class="odd">
-<td><code>raw_pce_2026-12.xlsx</code></td>
-<td>99.8K</td>
-<td><a href="../data/raw/raw_pce_2026-12.xlsx" download="raw_pce_2026-12.xlsx">Download XLSX</a></td>
+<td><code>l0_pce_rate_line.csv</code></td>
+<td>2.41M</td>
+<td><a href="data/l0/consolidated/l0_pce_rate_line.csv" download="l0_pce_rate_line.csv">Download CSV</a></td>
 </tr>
 <tr class="even">
-<td><code>raw_pce_2026-11.xlsx</code></td>
-<td>74.1K</td>
-<td><a href="../data/raw/raw_pce_2026-11.xlsx" download="raw_pce_2026-11.xlsx">Download XLSX</a></td>
-</tr>
-<tr class="odd">
-<td><code>raw_pce_2026-10.xlsx</code></td>
-<td>61.1K</td>
-<td><a href="../data/raw/raw_pce_2026-10.xlsx" download="raw_pce_2026-10.xlsx">Download XLSX</a></td>
-</tr>
-<tr class="even">
-<td><code>raw_pce_2026-09.xlsx</code></td>
-<td>153K</td>
-<td><a href="../data/raw/raw_pce_2026-09.xlsx" download="raw_pce_2026-09.xlsx">Download XLSX</a></td>
-</tr>
-<tr class="odd">
-<td><code>raw_pce_2026-08.xlsx</code></td>
-<td>49.9K</td>
-<td><a href="../data/raw/raw_pce_2026-08.xlsx" download="raw_pce_2026-08.xlsx">Download XLSX</a></td>
-</tr>
-<tr class="even">
-<td><code>raw_pce_2026-07.xlsx</code></td>
-<td>49.8K</td>
-<td><a href="../data/raw/raw_pce_2026-07.xlsx" download="raw_pce_2026-07.xlsx">Download XLSX</a></td>
-</tr>
-<tr class="odd">
-<td><code>raw_pce_2026-06.xlsx</code></td>
-<td>6.75M</td>
-<td><a href="../data/raw/raw_pce_2026-06.xlsx" download="raw_pce_2026-06.xlsx">Download XLSX</a></td>
+<td><code>l0_pce_header.csv</code></td>
+<td>3.94M</td>
+<td><a href="data/l0/consolidated/l0_pce_header.csv" download="l0_pce_header.csv">Download CSV</a></td>
 </tr>
 </tbody>
 </table>
